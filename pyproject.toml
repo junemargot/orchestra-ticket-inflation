@@ -1,0 +1,15 @@
+[project]
+name = "orchestra-ticket-inflation"
+version = "0.1.0"
+description = "KOPIS 기반 내한 오케스트라 티켓값 분석"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "xmltodict>=0.13",
+    "python-dotenv>=1.0",
+    "pandas>=2.2",
+    "duckdb>=1.0",
+]
+
+[dependency-groups]
+dev = ["jupyterlab>=4", "matplotlib>=3.8"]
