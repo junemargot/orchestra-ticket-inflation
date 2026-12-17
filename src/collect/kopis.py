@@ -57,9 +57,10 @@ class KopisClient:
                 time.sleep(SLEEP_SEC)
                 return parsed
             except KopisApiError:
-                raise  # 키 오류 같은 건 재시도해도 소용없다
+                raise  # 키 오류, 잘못된 파라미터 등은 재시도해도 똑같이 실패하므로 예외 전파
             except (requests.RequestException, Exception) as e:  # noqa: BLE001
-                # 에러 메시지의 URL에 서비스키가 들어가므로 가린다
+                # 일시적 네트워크 끊김, 타임아웃, XML 파싱 실패 등을 잡음
+                # 예외 메시지 안에 요청 URL과 함께 API 키가 그대로 찍힐 수 있으므로 마스킹 작업
                 msg = str(e).replace(self.api_key, "***")
                 if attempt == retries:
                     raise RuntimeError(f"{path} 요청 실패: {msg}") from None
@@ -104,7 +105,10 @@ class KopisClient:
 
 
 def month_ranges(start: date, end: date):
-    """KOPIS 목록 API는 조회 기간이 짧아야 해서 월 단위로 자른다."""
+    """수집 기간을 월 단위로 자른다.
+    캐시 파일을 작게 나누고, 중간에 끊겨도 받은 달은 건너뛰고 이어 받기 위해서.
+    주의: 월 경계에 걸친 공연은 두 달 목록에 모두 나오므로 합친 뒤 mt20id로 중복을 제거해야 함.
+    """
     cur = start.replace(day=1)
     while cur <= end:
         nxt = (cur + timedelta(days=32)).replace(day=1)
