@@ -1,11 +1,13 @@
 # 데이터 사전
 
 ## KOPIS (공연예술통합전산망)
-- 키: `KOPIS_API_KEY` — ⚠️ 2026-12-15 현재 `02 SERVICE KEY IS NOT REGISTERED`, 문의 중
+- 키: `KOPIS_API_KEY` ✅ 2026-12-16 새로 발급, 동작 확인
 - 기본 주소: `http://www.kopis.or.kr/openApi/restful`
 - 주의: 파이썬 기본 User-Agent는 방화벽에 막힘 → 브라우저 UA 지정
 - 클래식 장르 코드: `CCCA` (서양음악)
-- 필드 상세는 Phase 0 탐색 후 채운다
+- 목록 필드: mt20id, prfnm, prfpdfrom, prfpdto, fcltynm, poster, area(시도), genrenm, openrun, prfstate
+- 상세 주요 필드: pcseguidance(가격 텍스트), prfcast(출연진), visit(해외 아티스트 포함 여부, 해외 악단 여부 아님), mt10id(공연시설), prfage(관람 가능 연령), sty(프로그램), dtguidance(공연 시간)
+- 자세한 탐색 결과: `docs/phase0.md`
 
 ## ECOS (한국은행) — 환율, H2
 - 키: `ECOS_API_KEY` ✅ 2026-12-15 동작 확인
