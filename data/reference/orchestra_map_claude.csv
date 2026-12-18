@@ -1,0 +1,320 @@
+﻿raw_name,count,example,is_foreign,canonical_name,country,currency,note,confidence,labeled_by
+KBS교향악단,52,KBS교향악단 초청 연주회 [용인],N,,,,,high,claude
+국립심포니,28,"통영국제음악제, 국립심포니오케스트라 with 마티아스 괴르네",N,,,,,high,claude
+빈 필하모닉,26,빈 필하모닉 앙상블 신년음악회,Y,Vienna Philharmonic,Austria,EUR,앙상블 공연 섞임,high,claude
+월드오케스트라,23,"월드오케스트라시리즈, 신포니에타 크라코비아",-,,,,"시리즈 이름, 실제 악단은 공연마다 다름",high,claude
+드레스덴 슈타츠카펠레,15,정명훈 & 드레스덴 슈타츠카펠레,Y,Staatskapelle Dresden,Germany,EUR,,high,claude
+통영페스티벌오케스트라,11,"통영국제음악제, 통영페스티벌오케스트라 Ⅰ",N,,,,통영국제음악제가 꾸린 축제 악단,high,claude
+필하모닉스 내한공연,11,필하모닉스 내한공연 [서울],-,,,,빈·베를린 필 단원 앙상블 (Philharmonix),high,claude
+대구시립교향악단,10,제505회 대구시립교향악단 정기연주회: 세기의 낭만,N,,,,,high,claude
+뮌헨 필하모닉,10,뮌헨 필하모닉 & 임윤찬,Y,Munich Philharmonic,Germany,EUR,,high,claude
+부천필하모닉,9,"한화와 함께하는 교향악축제, 부천필하모닉오케스트라 (6.21)",N,,,,,high,claude
+베르사유 궁전 왕립 오페라 오케스트라,9,베르사유 궁전 왕립 오페라 오케스트라 내한공연 3 카운터테너 콘서트 [군포],Y,Orchestre de l'Opéra Royal de Versailles,France,EUR,,check,claude
+빈 베를린 체임버 오케스트라,9,빈 베를린 체임버 오케스트라,Y,Vienna Berlin Chamber Orchestra,International,EUR,빈·베를린 필 단원 연합 체임버 오케스트라,check,claude
+베를린 필하모닉,8,"SAC on SCREEN, 베를린 필하모닉 카메라타",Y,Berlin Philharmonic,Germany,EUR,카메라타·스트링 콰르텟 등 앙상블 섞임,high,claude
+경기필하모닉,8,"경기필하모닉 마스터즈 시리즈 Ⅰ, 베토벤 교향곡 3번 [서울]",N,,,,,high,claude
+월드 오케스트라,8,"월드 오케스트라 시리즈, 무직콜레기움 빈터투어",-,,,,시리즈 이름 (띄어쓰기만 다름),high,claude
+루체른 심포니,7,루체른 심포니 오케스트라 내한공연 [안동],Y,Lucerne Symphony Orchestra,Switzerland,CHF,,high,claude
+뉴욕 필하모닉,7,뉴욕 필하모닉 스트링 콰르텟 [제주],Y,New York Philharmonic,USA,USD,스트링 콰르텟 공연 섞임,high,claude
+우크라이나 유니온 챔버 오케스트라,7,"찾아가는 힐링콘서트, 우크라이나 유니온 챔버 오케스트라 초청 음악회 [제천]",Y,Ukraine Union Chamber Orchestra,Ukraine,UAH,,check,claude
+성남시립교향악단,7,제201회 성남시립교향악단 정기연주회,N,,,,,high,claude
+서울시립교향악단,7,"한화와 함께하는 교향악축제, 서울시립교향악단 (6.17)",N,,,,,high,claude
+룩셈부르크 필하모닉,6,룩셈부르크 필하모닉 [인천],Y,Luxembourg Philharmonic Orchestra,Luxembourg,EUR,,high,claude
+런던 심포니,6,사이먼 래틀 & 런던 심포니 오케스트라 piano 조성진,Y,London Symphony Orchestra,UK,GBP,,high,claude
+유럽 챔버 오케스트라,6,김선욱 & 유럽 챔버 오케스트라 (11.05),Y,Chamber Orchestra of Europe,International,,다국적 단원. 통화 판단 필요,check,claude
+도이치 캄머필하모닉,6,파보 예르비 & 도이치 캄머필하모닉,Y,Deutsche Kammerphilharmonie Bremen,Germany,EUR,,high,claude
+대전시립교향악단,6,"대전시립교향악단 챔버시리즈 1, 바이올린과 실내악 Ⅰ",N,,,,,high,claude
+빈필하모닉,6,세종시문화재단 신년음악회: 빈필하모닉멤버앙상블,Y,Vienna Philharmonic,Austria,EUR,앙상블 공연 섞임,high,claude
+빈 심포니,6,빈 심포니 & 장한나 내한 공연,Y,Vienna Symphony,Austria,EUR,,high,claude
+잘츠부르크 모차르테움 오케스트라,6,잘츠부르크 모차르테움 오케스트라 내한공연 [수원],Y,Mozarteum Orchestra Salzburg,Austria,EUR,,high,claude
+로열 콘세르트헤바우,5,클라우스 메켈레 & 로열 콘세르트헤바우 오케스트라 (11.06),Y,Royal Concertgebouw Orchestra,Netherlands,EUR,,high,claude
+밤베르크 심포니,5,명연주시리즈: 밤베르크 심포니 [대구],Y,Bamberg Symphony,Germany,EUR,,high,claude
+에스토니안 페스티벌 오케스트라,5,에스토니안 페스티벌 오케스트라 & 파보 예르비 [수원],Y,Estonian Festival Orchestra,Estonia,EUR,,high,claude
+한경arte필하모닉,5,"한경arte필하모닉 더 클래식 시리즈6, 소피 데르보",N,,,,,high,claude
+필하모닉 앙상블 신년음악회,5,필하모닉 앙상블 신년음악회 [의정부],-,,,,앙상블,high,claude
+BBC 심포니,5,손열음 & BBC 심포니 오케스트라 with 사카리 오라모 [대전],Y,BBC Symphony Orchestra,UK,GBP,,high,claude
+프랑스 오베르뉴론알프 국립 오케스트라,5,"제21회 평창대관령음악제, 찾아가는 음악회 #1 프랑스 오베르뉴론알프 국립 오케스트라",Y,Orchestre national d'Auvergne-Rhône-Alpes,France,EUR,,check,claude
+바이에른 방송교향악단,4,사이먼 래틀 경 & 바이에른 방송교향악단 (11.21),Y,Bavarian Radio Symphony Orchestra,Germany,EUR,,high,claude
+파리 오케스트라,4,"현대차증권과 함께하는 클라우스 메켈레 & 파리 오케스트라, 협연 임윤찬 (06.15)",Y,Orchestre de Paris,France,EUR,,high,claude
+라 페니체 오케스트라,4,정명훈 & 라 페니체 오케스트라 [세종시],Y,Orchestra del Teatro La Fenice,Italy,EUR,,check,claude
+부산시립교향악단,4,"부산시립교향악단 기획음악회, 미완성 음악회 Ⅰ",N,,,,,high,claude
+덴마크 로열 오케스트라,4,덴마크 로열 오케스트라 & 선우예권 [울산],Y,Royal Danish Orchestra,Denmark,DKK,,high,claude
+프라이부르크 바로크 오케스트라,4,"프라이부르크 바로크 오케스트라, 마태 수난곡",Y,Freiburg Baroque Orchestra,Germany,EUR,,high,claude
+뮌헨 체임버 오케스트라,4,"뮌헨 체임버 오케스트라 & 신지아, 윤홍천 [강릉]",Y,Munich Chamber Orchestra,Germany,EUR,,high,claude
+체코 필하모닉,4,체코 필하모닉,Y,Czech Philharmonic,Czech Republic,CZK,,high,claude
+BBC 필하모닉,4,욘 스토르고르스 & BBC 필하모닉,Y,BBC Philharmonic,UK,GBP,,high,claude
+도이치방송오케스트라,4,도이치방송오케스트라 With 손열음 [부천],Y,Deutsche Radio Philharmonie Saarbrücken Kaiserslautern,Germany,EUR,손열음 협연 투어. 악단 정체 확인 필요,check,claude
+수원시립교향악단,4,제294회 수원시립교향악단 정기연주회,N,,,,,high,claude
+도쿄 필하모닉,4,정명훈 & 도쿄 필하모닉 오케스트라 [익산],Y,Tokyo Philharmonic Orchestra,Japan,JPY,,high,claude
+코리안챔버오케스트라,4,코리안챔버오케스트라(KCO) 송년음악회,N,,,,,high,claude
+런던 필하모닉,4,런던 필하모닉 [부천],Y,London Philharmonic Orchestra,UK,GBP,,high,claude
+몬트리올 심포니,3,"통영국제음악제, 몬트리올 심포니 오케스트라 with 힐러리한",Y,Montreal Symphony Orchestra,Canada,CAD,,high,claude
+마드리드 솔로이스츠 챔버 오케스트라,3,마드리드 솔로이스츠 챔버 오케스트라 내한공연,Y,Madrid Soloists Chamber Orchestra,Spain,EUR,,check,claude
+카메라타 로열 콘세르트헤바우,3,카메라타 로열 콘세르트헤바우 (카메라타 RCO) [의정부],-,,,,RCO 단원 실내악 앙상블,high,claude
+미샤 마이스키 with 디토 오케스트라,3,장한나 & 미샤 마이스키 with 디토 오케스트라 [경주],N,,,,디토 프로젝트 악단,high,claude
+주년 기념 빈 심포니,3,한오수교 130주년 기념 빈 심포니 내한공연 [인천],Y,Vienna Symphony,Austria,EUR,,high,claude
+벨기에 국립 오케스트라,3,벨기에 국립 오케스트라 앙상블 [서울 중구],Y,Belgian National Orchestra,Belgium,EUR,앙상블 공연,high,claude
+베르비에 페스티벌 체임버 오케스트라,3,"통영국제음악제, 베르비에 페스티벌 체임버 오케스트라 with 파비앵 가벨",Y,Verbier Festival Chamber Orchestra,Switzerland,CHF,,high,claude
+베를린 슈타츠카펠레,3,크리스티안 틸레만 & 베를린 슈타츠카펠레,Y,Staatskapelle Berlin,Germany,EUR,,high,claude
+베를린필하모닉,3,베를린필하모닉 스트링 콰르텟 [제주 서귀포],Y,Berlin Philharmonic,Germany,EUR,카메라타·스트링 콰르텟 등 앙상블 섞임,high,claude
+부다페스트 페스티벌 오케스트라,3,조성진＆부다페스트 페스티벌 오케스트라,Y,Budapest Festival Orchestra,Hungary,HUF,,high,claude
+브레멘 필하모닉,3,"명연주시리즈, 브레멘 필하모닉 오케스트라 [대구]",Y,Bremen Philharmonic Orchestra,Germany,EUR,,high,claude
+비엔나 바로크 오케스트라,3,신년 음악회: 비엔나 바로크 오케스트라 [창원],Y,Vienna Baroque Orchestra,Austria,EUR,신년 투어 악단,check,claude
+비엔나 왈츠 오케스트라,3,비엔나 왈츠 오케스트라,Y,Vienna Waltz Orchestra,Austria,EUR,신년 투어 악단,check,claude
+월드 유니온 오케스트라,3,월드 유니온 오케스트라 슈퍼 클래식: 김호중 & 프리마돈나,N,,,,,high,claude
+울산시립교향악단,3,제238회 울산시립교향악단 정기연주회: 슈만과 브람스 [울산],N,,,,,high,claude
+홍콩필하모닉,3,양인모 & 홍콩필하모닉오케스트라,Y,Hong Kong Philharmonic Orchestra,Hong Kong,HKD,,high,claude
+스위스 취리히 유스 심포니,3,스위스 취리히 유스 심포니 오케스트라 내한 공연 [안동],Y,Zurich Youth Symphony Orchestra,Switzerland,CHF,유스(학생) 악단,check,claude
+"신년음악회, 필하모닉 앙상블",3,"신년음악회, 필하모닉 앙상블",-,,,,앙상블,high,claude
+야나첵 필하모닉,3,야나첵 필하모닉 오케스트라 [서귀포],Y,Janáček Philharmonic Ostrava,Czech Republic,CZK,,high,claude
+라 필하모니,3,라 필하모니카 첫 내한공연 [서울],?,,,,'라 필하모니카' 정체 확인 필요,check,claude
+바르샤바 필하모닉,3,바르샤바 필하모닉 챔버 오케스트라,Y,Warsaw Philharmonic,Poland,PLN,챔버 오케스트라 공연,high,claude
+더 필하모닉,3,"수성아트피아 명품시리즈 Ⅰ, 더 필하모닉 브라스 첫 내한공연 [대구]",-,,,,브라스 앙상블,high,claude
+SIMF오케스트라,3,"서울국제음악제 폐막음악회, SIMF오케스트라 with 바실리 페트렌코: 낭만에 관하여",N,,,,서울국제음악제 축제 악단,high,claude
+프랑스 국립 오케스트라,3,프랑스 국립 오케스트라 내한공연 (04.29) [서울],Y,Orchestre National de France,France,EUR,,high,claude
+필라델피아 오케스트라,3,필라델피아 오케스트라 & 조성진 [인천],Y,Philadelphia Orchestra,USA,USD,,high,claude
+국립 슬로박 필하모닉,3,국립 슬로박 필하모닉 오케스트라 with 선우예권 [제주 서귀포],Y,Slovak Philharmonic,Slovakia,EUR,,high,claude
+드레스덴 필하모닉,3,드레스덴 필하모닉 & 율리아 피셔,Y,Dresden Philharmonic,Germany,EUR,,high,claude
+KNN방송교향악단,2,"제15회 마루국제음악제, KNN방송교향악단 특별음악회: All That Mozart",N,,,,,high,claude
+제네시스와 함께하는 필라델피아 오케스트라,2,제네시스와 함께하는 필라델피아 오케스트라 & 마린 알솝,Y,Philadelphia Orchestra,USA,USD,,high,claude
+베를린 방송교향악단,2,블라디미르 유롭스키 & 베를린 방송교향악단 [세종],Y,Berlin Radio Symphony Orchestra,Germany,EUR,,high,claude
+주년 기념 프랑스 메스 그랑테스트 국립 오케스트라,2,한불 수교 140주년 기념 프랑스 메스 그랑테스트 국립 오케스트라 내한공연 [수원],Y,Orchestre national de Metz Grand Est,France,EUR,,check,claude
+베를린 체임버 오케스트라,2,빈&베를린 체임버 오케스트라,Y,Vienna Berlin Chamber Orchestra,International,EUR,빈·베를린 필 단원 연합 체임버 오케스트라,check,claude
+빈 요한 슈트라우스 오케스트라,2,"빈 요한 슈트라우스 오케스트라, 신년음악회 [강릉]",Y,Vienna Johann Strauss Orchestra,Austria,EUR,신년 투어 악단,check,claude
+다이나믹 K 심포니,2,다이나믹 K 심포니 시리즈 2: 베토벤 교향곡 제3번 영웅,?,,,,시리즈 이름인지 악단인지 확인 필요,check,claude
+뉴욕필하모닉,2,뉴욕필하모닉 오케스트라 초청 공연: 뉴욕필하모닉 스트링 콰르텟 (현악 4중주) [완도],Y,New York Philharmonic,USA,USD,스트링 콰르텟 공연 섞임,high,claude
+브랜든 색소폰 오케스트라,2,제2회 브랜든 색소폰 오케스트라 정기연주회,-,,,,색소폰 앙상블,high,claude
+잉글리시 체임버 오케스트라,2,한수진 & 잉글리시 체임버 오케스트라 [인천],Y,English Chamber Orchestra,UK,GBP,,high,claude
+그랜드 오케스트라,2,"그랜드 오케스트라 위크, 일본 TPSO 스트링 앙상블 특별공연 [광주]",-,,,,시리즈 이름 (일본 TPSO 스트링 앙상블),high,claude
+군산시립교향악단,2,제72회 군산시립교향악단 특별기획연주회: 해설이 있는 교과서 음악회,N,,,,,high,claude
+국립슬로박필하모닉,2,선우예권 & 국립슬로박필하모닉 오케스트라,Y,Slovak Philharmonic,Slovakia,EUR,,high,claude
+평창페스티벌오케스트라,2,"제19회 평창대관령음악제, 평창페스티벌오케스트라 Ⅰ: 모차르트 협주곡의 밤",N,,,,평창대관령음악제 축제 악단,high,claude
+하버드 래드클리프 오케스트라,2,하버드 래드클리프 오케스트라 내한공연 [전주],Y,Harvard-Radcliffe Orchestra,USA,USD,대학 악단,high,claude
+도이치 방송 오케스트라,2,도이치 방송 오케스트라 with 손열음 내한공연 [광주],Y,Deutsche Radio Philharmonie Saarbrücken Kaiserslautern,Germany,EUR,손열음 협연 투어. 악단 정체 확인 필요,check,claude
+우즈베키스탄 국립교향악단,2,우즈베키스탄 국립교향악단 오케스트라 내한공연 [고창],Y,Uzbekistan National Symphony Orchestra,Uzbekistan,UZS,,check,claude
+프랑스 메츠 국립오케스트라,2,프랑스 메츠 국립오케스트라 내한공연 [익산],Y,Orchestre national de Metz Grand Est,France,EUR,,check,claude
+오슬로 필하모닉,2,오슬로 필하모닉,Y,Oslo Philharmonic,Norway,NOK,,high,claude
+프랑스 메스 그랑테스트 국립 오케스트라,2,"한국-프랑스 수교140주년 기념, 프랑스 메스 그랑테스트 국립 오케스트라 초청공연 [부산]",Y,Orchestre national de Metz Grand Est,France,EUR,,check,claude
+요한슈트라우스 오케스트라,2,"충청남도문화예술회관 신년음악회, 요한슈트라우스 오케스트라 with 조수미 [예산]",Y,Vienna Johann Strauss Orchestra,Austria,EUR,조수미·임선혜 협연 신년 공연. 같은 악단인지 확인 필요,check,claude
+슬로베니안 필하모닉,2,손민수 & 슬로베니안 필하모닉 [고양],Y,Slovenian Philharmonic Orchestra,Slovenia,EUR,,high,claude
+우즈베키스탄 국립 심포니,2,"한.우즈벡 문화교류 시리즈1, 우즈베키스탄 국립 심포니 오케스트라",Y,Uzbekistan National Symphony Orchestra,Uzbekistan,UZS,,check,claude
+스위스 로잔 챔버 오케스트라,2,"명연주시리즈, 르노 카퓌송 & 스위스 로잔 챔버 오케스트라 [대구]",Y,Orchestre de Chambre de Lausanne,Switzerland,CHF,,high,claude
+BBC 스코틀랜드 심포니,2,"Last Night of the Proms, BBC 스코틀랜드 심포니 오케스트라 & 힐러리 한, 김태한",Y,BBC Scottish Symphony Orchestra,UK,GBP,,high,claude
+솔라시안 유스 오케스트라,2,솔라시안 유스 오케스트라 with 손민수 [통영],?,,,,정체 확인 필요,check,claude
+헬싱키 필하모닉,2,양인모 & 헬싱키 필하모닉 오케스트라 [대전],Y,Helsinki Philharmonic Orchestra,Finland,EUR,,high,claude
+프란츠 리스트 체임버 오케스트라,2,프란츠 리스트 체임버 오케스트라 내한공연 [인천],Y,Franz Liszt Chamber Orchestra,Hungary,HUF,,high,claude
+월드닥터스오케스트라,2,월드닥터스오케스트라 월드투어 콘서트 [부천],Y,World Doctors Orchestra,International,,의사 아마추어 악단. 통화 판단 필요,check,claude
+샹젤리제 오케스트라,2,"부천아트센터 개관 페스티벌, 필리프 헤레베허 & 샹젤리제 오케스트라",Y,Orchestre des Champs-Élysées,France,EUR,,high,claude
+유토피아 오케스트라,2,테오도르 쿠렌치스 & 유토피아 오케스트라 (11.17),Y,Utopia Orchestra,International,,쿠렌치스 창단 다국적 악단. 통화 판단 필요,check,claude
+프라하 심포니,2,프라하 심포니 오케스트라 [대구],Y,Prague Symphony Orchestra,Czech Republic,CZK,,high,claude
+프랑스 스트라스부르 국립 오케스트라,2,프랑스 스트라스부르 국립 오케스트라 내한공연 [안동],Y,Strasbourg Philharmonic Orchestra,France,EUR,,check,claude
+카펠라 안드레아 바르카 오케스트라,2,안드라스 쉬프 & 카펠라 안드레아 바르카 오케스트라 [인천],Y,Cappella Andrea Barca,International,,안드라스 쉬프 악단. 통화 판단 필요,check,claude
+필하모닉 다스콰르텟 내한공연,2,필하모닉 다스콰르텟 내한공연 [울산],-,,,,현악 4중주,high,claude
+뮌헨 심포니,2,뮌헨 심포니 오케스트라 [인천],Y,Munich Symphony Orchestra,Germany,EUR,,check,claude
+Rock 오케스트라,2,"르네 야콥스와 B'Rock 오케스트라, 헨델의 오라토리오: 시간과 깨달음의 승리",Y,B'Rock Orchestra,Belgium,EUR,,high,claude
+취리히 톤할레 오케스트라,2,취리히 톤할레 오케스트라 호른수석 미샤 그로일과 친구들이 함께하는 사운드 오브 윈즈,Y,Tonhalle Orchestra Zurich,Switzerland,CHF,호른 수석과 친구들 앙상블 공연,high,claude
+카타르 필하모닉,2,카타르 필하모닉 오케스트라 초청공연 with 박재홍,Y,Qatar Philharmonic Orchestra,Qatar,QAR,,high,claude
+런던필하모닉,2,손열음 & 런던필하모닉 오케스트라 (지휘 에드워드 가드너) [수원],Y,London Philharmonic Orchestra,UK,GBP,,high,claude
+모스크바 국립 심포니,2,모스크바 국립 심포니 오케스트라 나눔 초청공연,Y,Moscow State Symphony Orchestra,Russia,RUB,,check,claude
+캐나다 국립 아트센터 오케스트라,2,캐나다 국립 아트센터 오케스트라 with 손열음,Y,National Arts Centre Orchestra,Canada,CAD,,high,claude
+에스토니아 국립 오케스트라,2,에스토니아 국립 오케스트라 with 선우예권 [부천],Y,Estonian National Symphony Orchestra,Estonia,EUR,,high,claude
+타이베이 심포니,2,"BAC 프라임클래식 Ⅵ, 타이베이 심포니 오케스트라 [부천]",Y,Taipei Symphony Orchestra,Taiwan,TWD,,high,claude
+라흐마니노프 인터네셔널 오케스트라,2,"클래시컬 브릿지 국제 음악 페스티벌, 고티에 카퓌송, 엘렌 메르시에, 다니엘 로자코비치, 미하일 플레트네프 & 라흐마니노프 인터네셔널 오케스트라",Y,Rachmaninoff International Orchestra,International,,플레트네프 악단. 통화 판단 필요,check,claude
+라이프치히 게반트하우스,2,안드리스 넬손스 & 라이프치히 게반트하우스 오케스트라 (11.16),Y,Gewandhaus Orchestra,Germany,EUR,,high,claude
+우크라이나 체르니우치 필하모니,1,우크라이나 체르니우치 필하모니 쳄버 오케스트라 [안동],Y,Chernivtsi Philharmonic Chamber Orchestra,Ukraine,UAH,,check,claude
+우크라이나 유니온 쳄버 오케스트라,1,우크라이나 유니온 쳄버 오케스트라 내한공연: 희망의 울림 콘서트 [안동],Y,Ukraine Union Chamber Orchestra,Ukraine,UAH,,check,claude
+우크라이나 이바노프랭키 필하모니,1,우크라이나 이바노프랭키 필하모니 챔버 오케스트라 초청 음악회,Y,Ivano-Frankivsk Philharmonic Chamber Orchestra,Ukraine,UAH,,check,claude
+트론헤임 심포니,1,장한나 & 트론헤임 심포니 오케스트라 [익산],Y,Trondheim Symphony Orchestra,Norway,NOK,,high,claude
+우크라이나 평화기원 체르니우치 챔버 필하모니,1,우크라이나 평화기원 체르니우치 챔버 필하모니 오케스트라 초청 콘서트,Y,Chernivtsi Philharmonic Chamber Orchestra,Ukraine,UAH,,check,claude
+쾰른   방송 오케스트라,1,쾰른 (WDR) 방송 오케스트라 내한 공연 [서울 서초구],Y,WDR Symphony Orchestra Cologne,Germany,EUR,,high,claude
+프란츠리스트체임버오케스트라,1,프란츠리스트체임버오케스트라 내한공연,Y,Franz Liszt Chamber Orchestra,Hungary,HUF,,high,claude
+원 코리아 유스 오케스트라,1,원 코리아 유스 오케스트라 패컬티 콘서트,N,,,,,high,claude
+"원주문화재단 신년음악회, 필하모닉 앙상블",1,"원주문화재단 신년음악회, 필하모닉 앙상블 [원주]",-,,,,앙상블,high,claude
+홍콩 차이니즈 오케스트라,1,"홍콩위크, 홍콩 차이니즈 오케스트라",Y,Hong Kong Chinese Orchestra,Hong Kong,HKD,중국 전통악기 악단,high,claude
+코리안팝스오케스트라,1,"코리안팝스오케스트라 Again, The Amazing Orchestra Series",N,,,,,high,claude
+타펠무지크 바로크 오케스트라,1,"제35회 이건음악회, 타펠무지크 바로크 오케스트라 & 레이첼 포저 초청 연주회",Y,Tafelmusik Baroque Orchestra,Canada,CAD,,high,claude
+프랑스 국립오케스트라,1,"BAC 프라임클래식 Ⅱ, 프랑스 국립오케스트라",Y,Orchestre National de France,France,EUR,,high,claude
+우즈베키스탄 국립 챔버 필하모닉,1,"우즈베키스탄 국립 챔버 필하모닉 오케스트라 내한공연, 클래식 & 락 심포니 [대구]",Y,Uzbekistan National Chamber Philharmonic,Uzbekistan,UZS,,check,claude
+우크라이나 오데사 필하모닉,1,우크라이나 오데사 필하모닉 오케스트라 with 피아니스트 김준희 [고양],Y,Odessa Philharmonic Orchestra,Ukraine,UAH,,high,claude
+프랑스 메스 국립오케스트라,1,프랑스 메스 국립오케스트라 챔버 앙상블 [부산],Y,Orchestre national de Metz Grand Est,France,EUR,체임버 앙상블 공연,check,claude
+에스토니안 필하모닉,1,에스토니안 필하모닉 챔버 콰이어,-,,,,챔버 콰이어 (합창단),high,claude
+영남필하모니,1,영남필하모니오케스트라 창작관현악축제: CONCERT 1,N,,,,,high,claude
+오르테미스 오케스트라,1,"오르테미스 오케스트라 (Orthemis Orchestra) , 데스콘세르토: 클래식의 유쾌한 반전 [평택]",-,,,,공연 형식 (에든버러 프린지 작품),high,claude
+클라라 주미 강 with 미국 내셔널 유스 오케스트라,1,"예술의전당 국제음악제, 자난드레아 노세다 & 클라라 주미 강 with 미국 내셔널 유스 오케스트라",Y,National Youth Orchestra of the USA,USA,USD,유스(학생) 악단,high,claude
+오카리나의 장인 소지로 제야음악회 with 대구오카리나오케스트라,1,오카리나의 장인 소지로 제야음악회 with 대구오카리나오케스트라,N,,,,,high,claude
+오케스트라 드 챔버 드 파리 with 선우예권,1,오케스트라 드 챔버 드 파리 with 선우예권 [서울],Y,Orchestre de chambre de Paris,France,EUR,,high,claude
+오케스트라 판 정기연주회,1,제5회 오케스트라 판 정기연주회 [전주],N,,,,,high,claude
+오케스트라챔버누벨유럽,1,오케스트라챔버누벨유럽,Y,Orchestre de Chambre Nouvelle Europe,France,EUR,,check,claude
+요한 슈트라우스 X 필하모닉,1,요한 슈트라우스 X 필하모닉앙상블 (빈필하모닉 13인 멤버) 신년음악회 [과천],Y,Vienna Philharmonic,Austria,EUR,빈 필 13인 멤버 앙상블,high,claude
+요한 슈트라우스 오케스트라,1,"천안예술의전당 신년음악회, 요한 슈트라우스 오케스트라 with 소프라노 임선혜",Y,Vienna Johann Strauss Orchestra,Austria,EUR,조수미·임선혜 협연 신년 공연. 같은 악단인지 확인 필요,check,claude
+쾰른 서독일 방송 교향악단,1,쾰른 서독일 방송 교향악단 마렉 야노프스키 & 김선욱 [성남],Y,WDR Symphony Orchestra Cologne,Germany,EUR,,high,claude
+요한슈트라우스오케스트라,1,조수미 & 요한슈트라우스오케스트라 내한공연 [울산],Y,Vienna Johann Strauss Orchestra,Austria,EUR,조수미·임선혜 협연 신년 공연. 같은 악단인지 확인 필요,check,claude
+용인필하모닉,1,"용인필하모닉오케스트라, 라흐마니노프 [용인]",N,,,,,high,claude
+우즈베크 국립교향악단,1,우즈베크 국립교향악단 초청 갈라 콘서트 [김제],Y,Uzbekistan National Symphony Orchestra,Uzbekistan,UZS,,check,claude
+쾰른   방송오케스트라,1,"낙동아트센터 개관 페스티벌, 쾰른 (WDR) 방송오케스트라 내한공연 [부산]",Y,WDR Symphony Orchestra Cologne,Germany,EUR,,high,claude
+월드유니온 오케스트라,1,월드유니온 오케스트라 슈퍼클래식 [수원],N,,,,,high,claude
+필하모닉 스트링 퀸텟 베를린,1,필하모닉 스트링 퀸텟 베를린,-,,,,베를린 필 단원 5중주,high,claude
+해운대구립 청소년 오케스트라,1,제22회 해운대구립 청소년 오케스트라 정기연주회: 바로크와 스페인춤곡,N,,,,,high,claude
+유나이티드 코리안 오케스트라,1,"제64회 유나이티드 코리안 오케스트라, 창단 18주년 기념 베를리오즈 환상교향곡 [부산]",N,,,,,high,claude
+윈드오케스트라,1,"제24회 대전국제음악제 DCMF, 윈드오케스트라: 보통 사람을 위한 팡파레",N,,,,,high,claude
+코리아윈드필하모니,1,코리아윈드필하모니 콘서트 [대구],N,,,,,high,claude
+튀르키예 대통령 심포니,1,"제21회 평창대관령음악제, 4색 콘서트: 튀르키예 대통령 심포니 오케스트라 & 피아니스트 김홍기 [춘천]",Y,Presidential Symphony Orchestra,Turkey,TRY,,high,claude
+전주시립교향악단,1,"예술의전당 교향악축제, 전주시립교향악단 (04.13)",N,,,,,high,claude
+체코 브르노필하모닉,1,체코 브르노필하모닉오케스트라 내한공연 [안동],Y,Brno Philharmonic,Czech Republic,CZK,,high,claude
+하나 윈드 오케스트라,1,하나 윈드 오케스트라 창단 연주회,N,,,,,high,claude
+체코 브르노 필하모닉,1,체코 브르노 필하모닉 내한공연,Y,Brno Philharmonic,Czech Republic,CZK,,high,claude
+체임버 오케스트라,1,"제2회 DMZ OPEN 국제음악제, 체임버 오케스트라: 진지한!",?,,,,"DMZ 국제음악제 공연, 악단 정체 확인 필요",check,claude
+천안예술의전당 회원음악회 Summer Vacance with 국립심포니,1,천안예술의전당 회원음악회 Summer Vacance with 국립심포니오케스트라 [천안],N,,,,,high,claude
+정명훈x임윤찬x뮌헨 필하모닉,1,정명훈x임윤찬x뮌헨 필하모닉 오케스트라 [대전],Y,Munich Philharmonic,Germany,EUR,,high,claude
+필하모닉스,1,필하모닉스 [통영],-,,,,빈·베를린 필 단원 앙상블 (Philharmonix),high,claude
+평창페스티벌 오케스트라,1,"제21회 평창대관령음악제, 찾아가는 음악회 #7 평창페스티벌 오케스트라",N,,,,,high,claude
+조수미 X 베를린 필하모닉,1,조수미 X 베를린 필하모닉 12첼리스트,-,,,,베를린 필 12첼리스트 (앙상블),high,claude
+창녕오케스트라,1,창녕오케스트라와 떠나는 클래식 여행,N,,,,,high,claude
+페스티벌 오케스트라,1,"부산문화회관 챔버페스티벌 Ⅱ, 페스티벌 오케스트라",N,,,,,high,claude
+필하모니코리아 정기연주회,1,필하모니코리아 정기연주회,N,,,,,high,claude
+프랑스 오베르뉴 국립 오케스트라,1,토마스 체헤트마이어 & 프랑스 오베르뉴 국립 오케스트라,Y,Orchestre national d'Auvergne-Rhône-Alpes,France,EUR,,check,claude
+중국 국가대극원 오케스트라,1,"교향악축제, 중국 국가대극원 오케스트라",Y,China NCPA Orchestra,China,CNY,,high,claude
+주년기념 비엔나 바로크 오케스트라,1,한오수교130주년기념 비엔나 바로크 오케스트라 내한공연 [울산],Y,Vienna Baroque Orchestra,Austria,EUR,신년 투어 악단,check,claude
+피아노 배틀 위드 오케스트라,1,피아노 배틀 위드 오케스트라,?,,,,"공연 형식, 악단 정체 확인 필요",check,claude
+장한나x미샤 마이스키x디토 오케스트라,1,장한나x미샤 마이스키x디토 오케스트라 [대전],N,,,,,high,claude
+클라라 주미 강 with 서울시립교향악단,1,얍 판 츠베덴&클라라 주미 강 with 서울시립교향악단 [부산],N,,,,,high,claude
+이바노 프란키브스크 필하모닉,1,"이바노 프란키브스크 필하모닉 쳄버, 콰트로 코르데",Y,Ivano-Frankivsk Philharmonic Chamber Orchestra,Ukraine,UAH,,check,claude
+윌슨 응과 함께하는 아시안 현대 심포니,1,BAC × 홍콩예술발전국: 윌슨 응과 함께하는 아시안 현대 심포니 오케스트라,?,,,,홍콩 주도 프로젝트 악단인지 확인 필요,check,claude
+주년기념 비엔나바로크오케스트라,1,한오수교130주년기념 비엔나바로크오케스트라 내한공연,Y,Vienna Baroque Orchestra,Austria,EUR,신년 투어 악단,check,claude
+한수진 x 잉글리시 체임버 오케스트라,1,한수진 x 잉글리시 체임버 오케스트라,Y,English Chamber Orchestra,UK,GBP,,high,claude
+유럽 체임버 오케스트라,1,김선욱 & 유럽 체임버 오케스트라,Y,Chamber Orchestra of Europe,International,,다국적 단원. 통화 판단 필요,check,claude
+케빈 첸 with SAC 페스티벌 오케스트라,1,"예술의전당 국제음악제, 이승원 & 케빈 첸 with SAC 페스티벌 오케스트라",N,,,,,high,claude
+캐나다 국립아트센터 오케스트라,1,캐나다 국립아트센터 오케스트라 with 손열음 [구미],Y,National Arts Centre Orchestra,Canada,CAD,,high,claude
+필하모닉 스트링 퀸텟 베를린 내한공연,1,필하모닉 스트링 퀸텟 베를린 내한공연 [성남],-,,,,베를린 필 단원 5중주,high,claude
+이바노프랭키 필하모니,1,이바노프랭키 필하모니 쳄버오케스트라 초청음악회,Y,Ivano-Frankivsk Philharmonic Chamber Orchestra,Ukraine,UAH,,check,claude
+체코필하모닉,1,체코필하모닉 멤버 듀오 리사이틀 [제주 서귀포],Y,Czech Philharmonic,Czech Republic,CZK,멤버 듀오 리사이틀,high,claude
+필하모닉 스트링 퀸텟 베를린: 베를린 필하모닉 공식앙상블,1,필하모닉 스트링 퀸텟 베를린: 베를린 필하모닉 공식앙상블 [울산],-,,,,베를린 필 단원 5중주,high,claude
+이태리 만토바 체임버 오케스트라,1,이태리 만토바 체임버 오케스트라 with 테너 임형주 [서울],Y,Orchestra da Camera di Mantova,Italy,EUR,,check,claude
+인천시립교향악단,1,"한화와 함께하는 교향악축제, 인천시립교향악단 (6.4)",N,,,,,high,claude
+필하모닉 다스 콰르텟,1,필하모닉 다스 콰르텟 [함안],-,,,,현악 4중주,high,claude
+자싱 다차오 필하모닉,1,자싱 다차오 필하모닉 오케스트라 내한공연 [예산],Y,Jiaxing Dachao Philharmonic Orchestra,China,CNY,,check,claude
+한경arte 필하모닉,1,"한경arte 필하모닉 더클래식 시리즈8, 지휘 지중배 & 첼로 카미유 토마",N,,,,,high,claude
+평창페스티벌체임버오케스트라,1,"제22회 평창대관령음악제, Concert #8: 평창페스티벌체임버오케스트라-섬, 제국 그리고 우아함",N,,,,,high,claude
+클래시모필하모닉,1,제13회 클래시모필하모닉 정기연주회 [대전],N,,,,,high,claude
+. 광저우심포니,1,부산국제음악제 메인콘서트 Ⅱ. 광저우심포니오케스트라,Y,Guangzhou Symphony Orchestra,China,CNY,,high,claude
+얀 리시에츠키 with SAC 페스티벌 오케스트라,1,"예술의전당 국제음악제, 로렌스 르네스 & 얀 리시에츠키 with SAC 페스티벌 오케스트라",N,,,,,high,claude
+리투아니아 체임버 오케스트라,1,리투아니아 체임버 오케스트라 with 첼리스트 홍진호 [천안],Y,Lithuanian Chamber Orchestra,Lithuania,EUR,,high,claude
+구미 월드오케스트라,1,구미 월드오케스트라 시리즈: WDR쾰른방송오케스트라 내한 공연 [구미],-,,,,시리즈 이름 (WDR 쾰른 방송 오케스트라 공연),high,claude
+노보필하모닉,1,"수성아트피아 상주단체시리즈 Ⅲ, 노보필하모닉오케스트라 정기연주회: Russian Music Night",N,,,,,high,claude
+뉴서울필하모닉,1,뉴서울필하모닉 오케스트라와 함께하는 유럽라이징성악가 초청 오페라 갈라콘서트,N,,,,,high,claude
+당진시교향악단,1,제24회 당진시교향악단 정기연주회: 영화 아마데우스 속의 모차르트 관현악! [당진],N,,,,,high,claude
+대만 내셔널 심포니,1,"대만 내셔널 심포니 유스 오케스트라 부산 공연: 꿈의 공명, 환상의 랩소디",Y,Taiwan National Symphony Orchestra,Taiwan,TWD,유스 오케스트라 공연,check,claude
+"대전국제음악제 DCMF, 오케스트라: 신세계로부터",1,"제24회 대전국제음악제 DCMF, 오케스트라: 신세계로부터 [대전]",N,,,,,high,claude
+대전아트필하모닉,1,"장한나의 대전그랜드페스티벌, 장한나 & 김계희 & 대전아트필하모닉: 브람스, 음악 속에 숨긴 나",N,,,,,high,claude
+더원심포니,1,더원심포니 오케스트라 & 세르게이 나카리아코프 in Classic Generation [부천],N,,,,,high,claude
+도이치방송교향악단,1,"천안시 승격 60주년 기념공연 Ⅱ, 도이치방송교향악단 [천안]",Y,Deutsche Radio Philharmonie Saarbrücken Kaiserslautern,Germany,EUR,손열음 협연 투어. 악단 정체 확인 필요,check,claude
+도쿄필하모닉,1,정명훈 & 도쿄필하모닉 내한공연,Y,Tokyo Philharmonic Orchestra,Japan,JPY,,high,claude
+독일 슈투트가르트 필하모닉,1,독일 슈투트가르트 필하모닉 오케스트라 첫 내한공연,Y,Stuttgart Philharmonic,Germany,EUR,,high,claude
+드레스덴 슈타츠카펠라 체임버 오케스트라,1,드레스덴 슈타츠카펠라 체임버 오케스트라 [함안],Y,Staatskapelle Dresden,Germany,EUR,단원 체임버 앙상블,check,claude
+라 스칼라 필하모닉,1,정명훈 & 라 스칼라 필하모닉 with 니콜라이 루간스키,Y,Filarmonica della Scala,Italy,EUR,,high,claude
+라 스칼라필하모닉,1,"클래식부산 월드시리즈, 정명훈 & 라 스칼라필하모닉 with 니콜라이 루간스키 [부산]",Y,Filarmonica della Scala,Italy,EUR,,high,claude
+라리아 챔버오케스트라,1,한음&라리아 챔버오케스트라가 함께하는 YS예술단 페스티발,N,,,,,high,claude
+라흐마니노프 인터내셔널 오케스트라,1,"클래시컬 브릿지 국제 음악 페스티벌, 라흐마니노프 인터내셔널 오케스트라 (06.11)",Y,Rachmaninoff International Orchestra,International,,플레트네프 악단. 통화 판단 필요,check,claude
+러시아 국립 스베틀라노프 심포니,1,러시아 국립 스베틀라노프 심포니 & 백건우 [수원],Y,State Academic Symphony Orchestra of Russia,Russia,RUB,,high,claude
+로렌스 르네스 with SAC 페스티벌 오케스트라,1,"예술의전당 국제음악제, 로렌스 르네스 with SAC 페스티벌 오케스트라",N,,,,,high,claude
+로스앤젤레스 필하모닉,1,구스타보 두다멜 & 로스앤젤레스 필하모닉 Ⅱ,Y,Los Angeles Philharmonic,USA,USD,,high,claude
+로얄 콘서트게보 오케스트라,1,로얄 콘서트게보 오케스트라 금관 앙상블 첫 내한공연,Y,Royal Concertgebouw Orchestra,Netherlands,EUR,브라스(금관) 앙상블 공연,high,claude
+로열 콘세르트헤보우,1,로열 콘세르트헤보우 오케스트라 브라스 앙상블 내한공연: 11월에 만나는 크리스마스 콘서트 [울산],Y,Royal Concertgebouw Orchestra,Netherlands,EUR,브라스(금관) 앙상블 공연,high,claude
+로열콘세르트헤바우,1,"클래식부산 월드시리즈, 클라우스 메켈레 & 로열콘세르트헤바우 오케스트라 [부산]",Y,Royal Concertgebouw Orchestra,Netherlands,EUR,,high,claude
+로잔 체임버 오케스트라,1,"로잔 체임버 오케스트라 with 르노 카퓌송, 한재민 & 이진상 [통영]",Y,Orchestre de Chambre de Lausanne,Switzerland,CHF,,high,claude
+로테르담 필하모닉,1,로테르담 필하모닉 오케스트라,Y,Rotterdam Philharmonic Orchestra,Netherlands,EUR,,high,claude
+루카 치알라 솔로 오케스트라,1,루카 치알라 솔로 오케스트라: 우아한 초대,?,,,,1인 공연인지 확인 필요,check,claude
+르노 카퓌송 with 스위스 로잔챔버오케스트라,1,르노 카퓌송 with 스위스 로잔챔버오케스트라 내한공연 [서울],Y,Orchestre de Chambre de Lausanne,Switzerland,CHF,,high,claude
+리여석기타오케스트라,1,제53회 리여석기타오케스트라 정기연주회: 함께해서 멋진 세상,N,,,,,high,claude
+광주시립교향악단,1,"통영국제음악제, 광주시립교향악단 with 에마뉘엘 파위",N,,,,,high,claude
+광저우 심포니,1,대구콘서트하우스 특별음악회: 광저우 심포니 오케스트라 [대구],Y,Guangzhou Symphony Orchestra,China,CNY,,high,claude
+광성필하모닉,1,제25회 광성필하모닉 오케스트라 정기연주회,N,,,,,high,claude
+LA필하모닉,1,구스타보 두다멜&LA필하모닉 오케스트라,Y,Los Angeles Philharmonic,USA,USD,,high,claude
+. 베를린 필하모닉,1,어울아트센터 명작시리즈 Ⅱ. 베를린 필하모닉 스트링 콰르텟 [대구],Y,Berlin Philharmonic,Germany,EUR,카메라타·스트링 콰르텟 등 앙상블 섞임,high,claude
+. 샤먼필하모닉,1,"제16회 부산마루국제음악제: 클래식 초대회, 당신을 위한 공연 vol 2. 샤먼필하모닉오케스트라와 함께하는 클래식 음악 축제",Y,Xiamen Philharmonic Orchestra,China,CNY,,check,claude
+. 오르테미스 오케스트라,1,에든버러 페스티벌 우수작 초청 시리즈Ⅲ. 오르테미스 오케스트라 (Orthemis Orchestra) [구미],-,,,,공연 형식 (에든버러 프린지 작품),high,claude
+. 프랑스 오베르뉴론알프 국립 오케스트라,1,클래식시리즈 2. 프랑스 오베르뉴론알프 국립 오케스트라 with 심준호,Y,Orchestre national d'Auvergne-Rhône-Alpes,France,EUR,,check,claude
+"ACC 슈퍼클래식, 필하모닉 앙상블",1,"ACC 슈퍼클래식, 필하모닉 앙상블",-,,,,앙상블,high,claude
+BMIMF 페스티벌 챔버오케스트라,1,"제16회 부산마루국제음악제, 프롬나드 콘서트Ⅲ: BMIMF 페스티벌 챔버오케스트라",N,,,,,high,claude
+CSUSB 오케스트라,1,CSUSB 오케스트라 첫 내한공연,Y,Cal State San Bernardino Orchestra,USA,USD,대학 악단,check,claude
+Co.와 함께하는 필라델피아 오케스트라,1,Tiffany & Co.와 함께하는 필라델피아 오케스트라 & 마린 알솝 with 임윤찬,Y,Philadelphia Orchestra,USA,USD,,high,claude
+DCMF 오케스트라,1,"제25회 대전국제음악제, 크리스토프 바라티, 정나라 & DCMF 오케스트라",N,,,,,high,claude
+"HAC Choice, 필하모닉 앙상블 신년음악회",1,"HAC Choice, 필하모닉 앙상블 신년음악회 [화성]",-,,,,앙상블,high,claude
+ITALY 만토바챔버오케스트라,1,ITALY 만토바챔버오케스트라 & 임현재 [부안],Y,Orchestra da Camera di Mantova,Italy,EUR,,check,claude
+LA 필하모닉,1,구스타보 두다멜 & LA 필하모닉 오케스트라 Ⅰ,Y,Los Angeles Philharmonic,USA,USD,,high,claude
+NDR 엘프필하모니,1,앨런 길버트 & NDR 엘프필하모니 오케스트라,Y,NDR Elbphilharmonie Orchestra,Germany,EUR,,high,claude
+과천시립교향악단,1,"과천시립교향악단 콘서트시리즈 2, 알레그로 콘 브리오",N,,,,,high,claude
+SAC 페스티벌 오케스트라,1,"예술의전당 여름음악축제, 안토니오 멘데스 & SAC 페스티벌 오케스트라",N,,,,예술의전당 축제 악단,high,claude
+SC브라이트 오케스트라,1,"SC브라이트 오케스트라, 홍콩 아티스트 시리즈: 봄의 선율",?,,,,국내 악단인지 확인 필요,check,claude
+SIMF 오케스트라,1,"제18회 서울국제음악제, SIMF 오케스트라 : 빛과 그림자",N,,,,,high,claude
+WDR 쾰른 방송 오케스트라,1,"BAC 클래식 시리즈, WDR 쾰른 방송 오케스트라 [부천]",Y,WDR Symphony Orchestra Cologne,Germany,EUR,,high,claude
+WDR쾰른방송오케스트라,1,WDR쾰른방송오케스트라 [진주],Y,WDR Symphony Orchestra Cologne,Germany,EUR,,high,claude
+강원영동CBS 비엔나바로크 오케스트라,1,강원영동CBS 비엔나바로크 오케스트라 내한공연,Y,Vienna Baroque Orchestra,Austria,EUR,신년 투어 악단,check,claude
+거제시청소년오케스트라,1,거제시청소년오케스트라 x 울산남구청소년오케스트라 교류음악회: CLASSICAL YOUTH CONCERT,N,,,,,high,claude
+게반트하우스,1,게반트하우스 콰르텟,-,,,,게반트하우스 콰르텟 (4중주),high,claude
+경기광주윈드오케스트라,1,경기광주윈드오케스트라 with 에릭오비에 & 프렌즈,N,,,,,high,claude
+경산시립교향악단,1,제7회 경산시립교향악단 정기연주회,N,,,,,high,claude
+계몽시대 오케스트라,1,레이첼 포저 & 계몽시대 오케스트라,Y,Orchestra of the Age of Enlightenment,UK,GBP,,high,claude
+공주시충남교향악단,1,제199회 공주시충남교향악단 정기연주회: 해피 투게더,N,,,,,high,claude
+리투아니아 국립 필하모닉,1,리투아니아 국립 필하모닉 츄를료니스 콰르텟 내한공연 [대구],-,,,,츄를료니스 콰르텟 (4중주),high,claude
+마린스키 오케스트라,1,발레리 게르기예프 & 마린스키 오케스트라,Y,Mariinsky Theatre Orchestra,Russia,RUB,,high,claude
+야나체크 필하모닉,1,야나체크 필하모닉 오케스트라 [통영],Y,Janáček Philharmonic Ostrava,Czech Republic,CZK,,high,claude
+마카오 오케스트라,1,"마카오 오케스트라, 리오 쿠오크만 & 김계희 [성남]",Y,Macao Orchestra,Macau,MOP,,high,claude
+서울팝스필하모닉,1,제6회 서울팝스필하모닉 오케스트라 정기연주회,N,,,,,high,claude
+선우예권 with 오케스트라,1,선우예권 with 오케스트라 드 챔버 드 파리 [춘천],Y,Orchestre de chambre de Paris,France,EUR,,high,claude
+성남유스챔버오케스트라,1,제11회 성남유스챔버오케스트라 정기연주회,N,,,,,high,claude
+세계 최정상 교향악단,1,"SHINSEGAE Partners Nights, 카메라타 RCO 내한 공연: 세계 최정상 교향악단의 실내악 앙상블",-,,,,카메라타 RCO 실내악 앙상블,high,claude
+세종예술의전당 국립심포니,1,"세종예술의전당 국립심포니오케스트라, 송년음악회",N,,,,,high,claude
+쇼팽 국제 피아노 콩쿠르 위너스 갈라 콘서트 with 바르샤바 필하모닉,1,제19회 쇼팽 국제 피아노 콩쿠르 위너스 갈라 콘서트 with 바르샤바 필하모닉,Y,Warsaw Philharmonic,Poland,PLN,,high,claude
+"수성아트피아 스테이지 S시리즈, 필하모닉스",1,"수성아트피아 스테이지 S시리즈, 필하모닉스 [대구]",-,,,,빈·베를린 필 단원 앙상블 (Philharmonix),high,claude
+슈테른필하모닉,1,"더 노블레스 시리즈Ⅰ, 차이콥스키: 슈테른필하모닉 Ⅹ 권정환 Ⅹ 일리야 라쉬코프스키",?,,,,국내 악단인지 확인 필요,check,claude
+슈투트가르트 필하모닉,1,슈투트가르트 필하모닉 오케스트라 [대전],Y,Stuttgart Philharmonic,Germany,EUR,,high,claude
+스위스 로망드 오케스트라,1,스위스 로망드 오케스트라 & 양인모,Y,Orchestre de la Suisse Romande,Switzerland,CHF,,high,claude
+스위스 로잔 체임버 오케스트라,1,"천안예술의전당 개관기념공연, 스위스 로잔 체임버 오케스트라 with 르노 카퓌송, 한재민, 이진상",Y,Orchestre de Chambre de Lausanne,Switzerland,CHF,,high,claude
+스트라스부르 국립 오케스트라,1,스트라스부르 국립 오케스트라 [성남],Y,Strasbourg Philharmonic Orchestra,France,EUR,,check,claude
+스트라스부르필하모닉,1,스트라스부르필하모닉오케스트라 내한공연 [서울],Y,Strasbourg Philharmonic Orchestra,France,EUR,,check,claude
+스페니쉬 스트링 오케스트라,1,"스페니쉬 스트링 오케스트라, 콘체르토 말라가 [수원]",Y,Spanish String Orchestra,Spain,EUR,,check,claude
+슬로박 챔버 오케스트라,1,"창원국제실내악축제, 슬로박 챔버 오케스트라",Y,Slovak Chamber Orchestra,Slovakia,EUR,,high,claude
+슬로박 필하모닉,1,슬로박 필하모닉 오케스트라 내한공연 with 선우예권 [울산],Y,Slovak Philharmonic,Slovakia,EUR,,high,claude
+시드니 콘서바토리와 서울대학교 음악대학이 함께하는 관악 오케스트라,1,시드니 콘서바토리와 서울대학교 음악대학이 함께하는 관악 오케스트라 합동 연주회,-,,,,학생 합동 관악 연주,high,claude
+시모노 타츠야 & 오케스트라 디 오리지널 with 한수진,1,시모노 타츠야 & 오케스트라 디 오리지널 with 한수진,N,,,,,high,claude
+싱가포르 차이니즈 오케스트라,1,"ACC 슈퍼클래식, 싱가포르 차이니즈 오케스트라",Y,Singapore Chinese Orchestra,Singapore,SGD,중국 전통악기 악단,high,claude
+쓰촨심포니,1,DCH앙상블페스티벌: 쓰촨심포니 체임버앙상블 [대구],Y,Sichuan Symphony Orchestra,China,CNY,체임버 앙상블 공연,check,claude
+아나스타샤 코베키나 with SAC 페스티벌 오케스트라,1,"예술의전당 국제음악제, 이승원 & 아나스타샤 코베키나 with SAC 페스티벌 오케스트라",N,,,,,high,claude
+"아람 로열 클래식 1, 오케스트라 드 챔버 드 파리 with 선우예권",1,"아람 로열 클래식 1, 오케스트라 드 챔버 드 파리 with 선우예권",Y,Orchestre de chambre de Paris,France,EUR,,high,claude
+아르텔 필하모닉,1,"아르텔 필하모닉 오케스트라, My Legendary Pops",?,,,,국내 악단인지 확인 필요,check,claude
+아비브 솔로이스츠 오케스트라,1,"부산마루국제음악제, 텔-아비브 솔로이스츠 오케스트라",Y,Tel Aviv Soloists Ensemble,Israel,ILS,,check,claude
+아시아청년관현악단,1,아시아청년관현악단(AYO) 아시아 투어,Y,Asian Youth Orchestra,International,,유스(학생) 악단. 통화 판단 필요,check,claude
+"앙상블 투데이, 필하모닉 다스 콰르텟",1,"앙상블 투데이, 필하모닉 다스 콰르텟 [과천]",-,,,,현악 4중주,high,claude
+애들레이드 심포니,1,애들레이드 심포니 오케스트라 with 미셸 베로프 [통영],Y,Adelaide Symphony Orchestra,Australia,AUD,,high,claude
+. 밀레니엄심포니,1,제17회 부산국제음악제 메인콘서트 Ⅳ. 밀레니엄심포니오케스트라,?,,,,국내 악단인지 확인 필요,check,claude
+서울솔로이츠플루트오케스트라,1,제14회 서울솔로이츠플루트오케스트라 정기연주회,N,,,,,high,claude
+서울비르투오지 챔버오케스트라,1,서울비르투오지 챔버오케스트라 신년음악회 [인천],N,,,,,high,claude
+벨기에국립오케스트라,1,벨기에국립오케스트라 X 백혜선 내한공연 [안동],Y,Belgian National Orchestra,Belgium,EUR,,high,claude
+만토바 체임버 오케스트라,1,만토바 체임버 오케스트라 [부천],Y,Orchestra da Camera di Mantova,Italy,EUR,,check,claude
+메츠 국립 오케스트라,1,"SHINSEGAE Partners Nights, 메츠 국립 오케스트라 체임버 앙상블: 현의 정원",Y,Orchestre national de Metz Grand Est,France,EUR,체임버 앙상블 공연,check,claude
+메트로폴리탄 오페라 오케스트라,1,메트로폴리탄 오페라 오케스트라,Y,Metropolitan Opera Orchestra,USA,USD,,high,claude
+모차르테움 오케스트라,1,모차르테움 오케스트라 내한 초청 공연 [경기 광주],Y,Mozarteum Orchestra Salzburg,Austria,EUR,,high,claude
+몬트리올심포니,1,"명연주 시리즈, 몬트리올심포니오케스트라 & 힐러리 한",Y,Montreal Symphony Orchestra,Canada,CAD,,high,claude
+뮌헨체임버오케스트라,1,뮌헨체임버오케스트라 with 신지아 & 윤홍천 [통영],Y,Munich Chamber Orchestra,Germany,EUR,,high,claude
+미르 심포니,1,"바리톤 고성현 & 미르 심포니, Autumn Romance",?,,,,국내 악단인지 확인 필요,check,claude
+미샤 마이스키 with 디토오케스트라,1,장한나 & 미샤 마이스키 with 디토오케스트라 [전주],N,,,,,high,claude
+바르샤바필하모닉,1,바르샤바필하모닉 챔버 오케스트라 [계룡],Y,Warsaw Philharmonic,Poland,PLN,챔버 오케스트라 공연,high,claude
+백혜선 X 벨기에국립오케스트라,1,백혜선 X 벨기에국립오케스트라 내한공연 [공주],Y,Belgian National Orchestra,Belgium,EUR,,high,claude
+밴쿠버 인터컬처럴 오케스트라,1,"통영국제음악제, 밴쿠버 인터컬처럴 오케스트라",Y,Vancouver Inter-Cultural Orchestra,Canada,CAD,,check,claude
+베르사유궁전 왕립오페라 오케스트라,1,베르사유궁전 왕립오페라 오케스트라 [제주],Y,Orchestre de l'Opéra Royal de Versailles,France,EUR,,check,claude
+부산체임버오케스트라,1,"부산문화회관 챔버페스티벌 Ⅰ, 부산체임버오케스트라 with Florin Ilescu",N,,,,,high,claude
+서울비르투오지 챔버 오케스트라,1,BAC 클래식: 서울비르투오지 챔버 오케스트라 with 반도네오니스트 J.P. 조프레,N,,,,,high,claude
+브레멘필하모닉,1,"한경arte 더클래식, 브레멘필하모닉 내한공연",Y,Bremen Philharmonic Orchestra,Germany,EUR,,high,claude
+브루크너 오케스트라,1,한국-오스트리아 수교 130주년 기념: 브루크너 오케스트라 린츠 내한공연,Y,Bruckner Orchestra Linz,Austria,EUR,,high,claude
+브르노 필하모닉,1,브르노 필하모닉 & 데니스 러셀 데이비스 with 신창용 [광주],Y,Brno Philharmonic,Czech Republic,CZK,,high,claude
+비엔나 요한 슈트라우스 오케스트라,1,"ACI 신년음악회, 비엔나 요한 슈트라우스 오케스트라",Y,Vienna Johann Strauss Orchestra,Austria,EUR,신년 투어 악단,check,claude
+빈 베를린 챔버 오케스트라,1,"DCH앙상블페스티벌, 라이너 호넥 & 빈 베를린 챔버 오케스트라 [대구]",Y,Vienna Berlin Chamber Orchestra,International,EUR,빈·베를린 필 단원 연합 체임버 오케스트라,check,claude
+빈 베를린 체임버오케스트라,1,"구미 신년음악회, 빈 베를린 체임버오케스트라",Y,Vienna Berlin Chamber Orchestra,International,EUR,빈·베를린 필 단원 연합 체임버 오케스트라,check,claude
+빈 슈트라우스 페스티벌 오케스트라,1,ACI 신년음악회: 빈 슈트라우스 페스티벌 오케스트라 [인천],Y,Strauss Festival Orchestra Vienna,Austria,EUR,신년 투어 악단,check,claude
+사할린 청소년 오케스트라,1,사할린 청소년 오케스트라 내한공연,Y,Sakhalin Youth Orchestra,Russia,RUB,유스(학생) 악단,check,claude
+산타 체칠리아 오케스트라,1,다니엘 하딩 & 산타 체칠리아 오케스트라,Y,Orchestra dell'Accademia Nazionale di Santa Cecilia,Italy,EUR,,high,claude
+산투 마티아스 루발리 & 필하모니아 오케스트라,1,산투 마티아스 루발리 & 필하모니아 오케스트라 [서울],Y,Philharmonia Orchestra,UK,GBP,,high,claude
+상젤리제 오케스트라,1,상젤리제 오케스트라 with 필리프 헤레베허 [통영],Y,Orchestre des Champs-Élysées,France,EUR,,high,claude
+샤먼 필하모닉,1,"제16회 부산마루국제음악제, 프롬나드콘서트 Ⅱ: 샤먼 필하모닉 오케스트라",Y,Xiamen Philharmonic Orchestra,China,CNY,,check,claude
+히사이시 조 X 로열 필하모닉,1,"LOTTE OST FESTIVAL, 히사이시 조 X 로열 필하모닉 오케스트라 스페셜 투어",Y,Royal Philharmonic Orchestra,UK,GBP,영화음악 투어,high,claude
