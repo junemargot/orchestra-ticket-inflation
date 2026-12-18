@@ -2,7 +2,7 @@
 KBS교향악단,52,KBS교향악단 초청 연주회 [용인],N,,,,,high,claude
 국립심포니,28,"통영국제음악제, 국립심포니오케스트라 with 마티아스 괴르네",N,,,,,high,claude
 빈 필하모닉,26,빈 필하모닉 앙상블 신년음악회,Y,Vienna Philharmonic,Austria,EUR,앙상블 공연 섞임,high,claude
-월드오케스트라,23,"월드오케스트라시리즈, 신포니에타 크라코비아",Y,Sinfonietta Cracovia,Poland,PLN,폴란드 크라쿠프를 거점으로 창단된 시립 체임버 오케스트라,high,human
+월드오케스트라,23,"월드오케스트라시리즈, 신포니에타 크라코비아",Y,,,,시리즈 이름 공연마다 다름,high,human
 드레스덴 슈타츠카펠레,15,정명훈 & 드레스덴 슈타츠카펠레,Y,Staatskapelle Dresden,Germany,EUR,,high,claude
 통영페스티벌오케스트라,11,"통영국제음악제, 통영페스티벌오케스트라 Ⅰ",N,,,,통영국제음악제가 꾸린 축제 악단,high,claude
 필하모닉스 내한공연,11,필하모닉스 내한공연 [서울],Y,Philharmonix,International,EUR,빈·베를린 필 단원 앙상블 (Philharmonix),high,claude
@@ -13,7 +13,7 @@ KBS교향악단,52,KBS교향악단 초청 연주회 [용인],N,,,,,high,claude
 빈 베를린 체임버 오케스트라,9,빈 베를린 체임버 오케스트라,Y,Chamber Orchestra Vienna-Berlin,International,EUR,빈·베를린 필 단원 연합 체임버 오케스트라,high,human
 베를린 필하모닉,8,"SAC on SCREEN, 베를린 필하모닉 카메라타",Y,Berlin Philharmonic,Germany,EUR,카메라타·스트링 콰르텟 등 앙상블 섞임,high,claude
 경기필하모닉,8,"경기필하모닉 마스터즈 시리즈 Ⅰ, 베토벤 교향곡 3번 [서울]",N,,,,,high,claude
-월드 오케스트라,8,"월드 오케스트라 시리즈, 무직콜레기움 빈터투어",Y,Musikkollegium Winterthur,Switzerland,CHF,스위스 빈터투어 거점의 교향악단,high,human
+월드 오케스트라,8,"월드 오케스트라 시리즈, 무직콜레기움 빈터투어",Y,,,,시리즈 이름 공연마다 악단 다름,high,human
 루체른 심포니,7,루체른 심포니 오케스트라 내한공연 [안동],Y,Lucerne Symphony Orchestra,Switzerland,CHF,,high,claude
 뉴욕 필하모닉,7,뉴욕 필하모닉 스트링 콰르텟 [제주],Y,New York Philharmonic,USA,USD,스트링 콰르텟 공연 섞임,high,claude
 우크라이나 유니온 챔버 오케스트라,7,"찾아가는 힐링콘서트, 우크라이나 유니온 챔버 오케스트라 초청 음악회 [제천]",Y,Ukraine Union Chamber Orchestra,Ukraine,UAH,,high,human
@@ -84,7 +84,7 @@ KNN방송교향악단,2,"제15회 마루국제음악제, KNN방송교향악단 �
 뉴욕필하모닉,2,뉴욕필하모닉 오케스트라 초청 공연: 뉴욕필하모닉 스트링 콰르텟 (현악 4중주) [완도],Y,New York Philharmonic,USA,USD,스트링 콰르텟 공연 섞임,high,claude
 브랜든 색소폰 오케스트라,2,제2회 브랜든 색소폰 오케스트라 정기연주회,N,,South Korea,KRW,국내 악단,high,human
 잉글리시 체임버 오케스트라,2,한수진 & 잉글리시 체임버 오케스트라 [인천],Y,English Chamber Orchestra,UK,GBP,,high,claude
-그랜드 오케스트라,2,"그랜드 오케스트라 위크, 일본 TPSO 스트링 앙상블 특별공연 [광주]",Y,TPSO String Ensemble,Japan,JPY,시리즈 이름 (일본 TPSO 스트링 앙상블),high,human
+그랜드 오케스트라,2,"그랜드 오케스트라 위크, 일본 TPSO 스트링 앙상블 특별공연 [광주]",Y,,,,시리즈 이름 공연마다 악단 다름,high,human
 군산시립교향악단,2,제72회 군산시립교향악단 특별기획연주회: 해설이 있는 교과서 음악회,N,,,,,high,claude
 국립슬로박필하모닉,2,선우예권 & 국립슬로박필하모닉 오케스트라,Y,Slovak Philharmonic,Slovakia,EUR,,high,claude
 평창페스티벌오케스트라,2,"제19회 평창대관령음악제, 평창페스티벌오케스트라 Ⅰ: 모차르트 협주곡의 밤",N,,,,평창대관령음악제 축제 악단,high,claude
