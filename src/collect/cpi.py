@@ -29,7 +29,6 @@ def main() -> None:
         raise RuntimeError(str(e).replace(key, "***")) from None
 
     # TODO 2: 응답이 리스트가 아니면(에러면 dict로 옴) 내용을 출력하고 RuntimeError
-    #         (주의: 에러 메시지에 key가 찍히지 않게. kopis.py에서 했던 것처럼)
     if not isinstance(data, list):
         message = str(data).replace(key, "***")
         raise RuntimeError(f"KOSIS API 오류 응답: {message}")

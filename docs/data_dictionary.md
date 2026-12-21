@@ -20,8 +20,8 @@
 ## KOSIS (통계청) — 소비자물가지수, H1
 - 키: `KOSIS_API_KEY` ✅ 2026-12-15 동작 확인
 - 요청 주소: `https://kosis.kr/openapi/Param/statisticsParameterData.do`
-- 파라미터: `method=getList, orgId=101, tblId=DT_1J22003, itmId=T, objL1=T10, prdSe=M, format=json, jsonVD=Y`
-- 통계표 `DT_1J22003`: 소비자물가지수(2020=100)
+- 파라미터: `method=getList, orgId=101, tblId=DT_1M25003, itmId=T, objL1=T10, prdSe=M, format=json, jsonVD=Y`
+- 통계표 `DT_1M25003`: 소비자물가지수(2025=100)
 - `itmId=T` 총지수, `objL1=T10` 전국 (`T11` 서울 …)
 - 주의: `objL1=0+` 같은 잘못된 코드는 `err 21 잘못된 요청 변수`
-- 예: 2024-01 전국 113.17
+- 예: 2024-01 전국 97.054
