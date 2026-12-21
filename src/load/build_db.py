@@ -1,0 +1,104 @@
+"""CSV들을 DuckDB 한 파일로 묶고 분석용 뷰를 만든다.
+실행: uv run python -m src.load.build_db
+"""
+from pathlib import Path
+
+import duckdb
+import pandas as pd
+
+from src.parse.orchestras import extract_orchestra
+
+ROOT = Path(__file__).resolve().parents[2]
+DB_PATH = ROOT / "data" / "orchestra.duckdb"
+DETAILS = ROOT / "data" / "interim" / "performance_details.csv"
+MAP = ROOT / "data" / "reference" / "orchestra_map.csv"
+PRICES = ROOT / "data" / "processed" / "prices_long.csv"
+CPI = ROOT / "data" / "processed" / "cpi_monthly.csv"
+FX = ROOT / "data" / "processed" / "fx_monthly.csv"
+
+# 공연 제목에 이 단어가 있으면 앙상블(실내악) 공연으로 봄
+ENSEMBLE_WORDS = ["앙상블", "콰르텟", "퀸텟", "트리오", "카메라타", "멤버", "첼리스트", "브라스", "듀오", "리사이틀"]
+SCREENING_WORDS = ["영상화", "상영", "SCREEN", "스크린"]
+
+
+def build_performances() -> pd.DataFrame:
+    d = pd.read_csv(DETAILS, keep_default_na=False)
+    # TODO 1: raw_name 열 — prfnm에 extract_orchestra 적용
+    d["raw_name"] = d["prfnm"].apply(extract_orchestra)
+
+    # TODO 2: ym 열 — prfpdfrom("2024.10.26")을 "202410"으로
+    d["ym"] = d["prfpdfrom"].str[:7].str.replace(".", "", regex=False)
+
+    # TODO 3: is_ensemble 열 — prfnm에 ENSEMBLE_WORDS 중 하나라도 있으면 True
+    pattern = "|".join(ENSEMBLE_WORDS)
+    d["is_ensemble"] = d["prfnm"].str.contains(pattern, na=False)
+    d["is_screening"] = d["prfnm"].str.contains("|".join(SCREENING_WORDS), case=False, na=False)
+
+    cols = ["mt20id", "prfnm", "prfpdfrom", "ym", "fcltynm", "area", "visit", "raw_name", "is_ensemble", "is_screening"]
+    return d[cols]
+
+
+def main() -> None:
+    if DB_PATH.exists():
+        DB_PATH.unlink()  # 매번 새로 만든다 (원본은 CSV, DB는 결과물)
+    con = duckdb.connect(str(DB_PATH))
+
+    perf = build_performances()
+    con.execute("CREATE TABLE performances AS SELECT * FROM perf")  # 파이썬 변수 perf를 그대로 읽음
+
+    # TODO 4: 나머지 CSV 4개를 테이블로 — orchestra_map, prices, cpi, fx
+    #   예) con.execute(f"CREATE TABLE cpi AS SELECT * FROM read_csv('{CPI}', types={{'ym': 'VARCHAR'}})")
+    #   cpi, fx는 ym을 VARCHAR로 읽어야 함 (이유는 아래 '생각해볼 점')
+    con.execute(f"CREATE TABLE orchestra_map AS SELECT * FROM read_csv('{MAP}')")
+    con.execute(f"CREATE TABLE prices AS SELECT * FROM read_csv('{PRICES}')")
+    con.execute(f"CREATE TABLE cpi AS SELECT * FROM read_csv('{CPI}', types={{'ym': 'VARCHAR'}})")
+    con.execute(f"CREATE TABLE fx AS SELECT * FROM read_csv('{FX}', types={{'ym': 'VARCHAR'}})")
+
+    # TODO 5: 분석용 뷰 foreign_prices 만들기 (SQL 직접 작성, 조건은 아래 표)
+    con.execute("""
+        CREATE VIEW foreign_prices AS
+        SELECT
+            p.mt20id,
+            p.prfnm,
+            p.prfpdfrom,
+            p.ym,
+            p.fcltynm,
+            p.area,
+            p.is_ensemble,
+            m.canonical_name,
+            m.country,
+            m.currency,
+            c.cpi,
+            pr.price * 100 / c.cpi AS real_price,
+            f.rate AS fx_rate
+        FROM performances p
+        JOIN orchestra_map m
+          ON p.raw_name = m.raw_name
+        JOIN prices pr
+          ON p.mt20id = pr.mt20id
+        LEFT JOIN cpi c
+          ON p.ym = c.ym
+        LEFT JOIN fx f
+          ON p.ym = f.ym AND m.currency = f.currency
+        WHERE m.is_foreign = 'Y'
+          AND (p.visit = 'Y' OR m.canonical_name IS NOT NULL)
+          AND NOT p.is_screening
+          AND pr.price > 0
+    """)
+
+    # TODO 6: 확인용 출력 (아래 '기대 결과'와 비교)
+    #   예) print(con.execute("SELECT COUNT(*), COUNT(DISTINCT mt20id) FROM foreign_prices").fetchone())
+    row_count, performance_count = con.execute(
+        "SELECT COUNT(*), COUNT(DISTINCT mt20id) FROM foreign_prices"
+    ).fetchone()
+    print(f"foreign_prices: 총 {row_count}행 / 공연 {performance_count}건")
+
+    for tbl in ["performances", "orchestra_map", "prices", "cpi", "fx"]:
+        count = con.execute(f"SELECT COUNT(*) FROM {tbl}").fetchone()[0]
+        print(f"   - {tbl}: {count}행")
+
+    con.close()
+
+
+if __name__ == "__main__":
+    main()
