@@ -17,8 +17,18 @@ CPI = ROOT / "data" / "processed" / "cpi_monthly.csv"
 FX = ROOT / "data" / "processed" / "fx_monthly.csv"
 
 # 공연 제목에 이 단어가 있으면 앙상블(실내악) 공연으로 봄
-ENSEMBLE_WORDS = ["앙상블", "콰르텟", "퀸텟", "트리오", "카메라타", "멤버", "첼리스트", "브라스", "듀오", "리사이틀"]
+ENSEMBLE_WORDS = ["앙상블", "콰르텟", "퀸텟", "트리오", "카메라타", "멤버", "첼리스트", "브라스", 
+                    "듀오", "리사이틀", "필하모닉스", "콰이어", "친구들",
+                    r"(필하모닉|카펠레|카펠라|심포니)\s*(체임버|챔버|쳄버)"]  # 큰 악단의 단원 체임버 투어
 SCREENING_WORDS = ["영상화", "상영", "SCREEN", "스크린"]
+
+# 규칙으로 못 잡는 예외 - 직접 확인한 공연만, 이유와 함께 표기
+MANUAL_EXCLUDE = {
+    "PF160341": "영상 상영회 (JCC 아트센터, 빈 필 신년음악회)",
+    "PF193578": "영상 상영회 (JCC 아트센터, 빈 필 여름 음악회)",
+    "PF232518": "영상 상영회 (JCC 아트센터, 빈 필 신년음악회)",
+    "PF241959": "국내 축제 악단 공연. 제목의 '빈 필하모닉의 뮤지션'으로 잘못 매칭",
+}
 
 
 def build_performances() -> pd.DataFrame:
@@ -33,8 +43,9 @@ def build_performances() -> pd.DataFrame:
     pattern = "|".join(ENSEMBLE_WORDS)
     d["is_ensemble"] = d["prfnm"].str.contains(pattern, na=False)
     d["is_screening"] = d["prfnm"].str.contains("|".join(SCREENING_WORDS), case=False, na=False)
+    d["is_excluded"] = d["mt20id"].isin(MANUAL_EXCLUDE.keys())
 
-    cols = ["mt20id", "prfnm", "prfpdfrom", "ym", "fcltynm", "area", "visit", "raw_name", "is_ensemble", "is_screening"]
+    cols = ["mt20id", "prfnm", "prfpdfrom", "ym", "fcltynm", "area", "visit", "raw_name", "is_ensemble", "is_screening", "is_excluded"]
     return d[cols]
 
 
@@ -85,6 +96,7 @@ def main() -> None:
         WHERE m.is_foreign = 'Y'
           AND (p.visit = 'Y' OR m.canonical_name IS NOT NULL)
           AND NOT p.is_screening
+          AND NOT p.is_excluded
           AND pr.price > 0
     """)
 
