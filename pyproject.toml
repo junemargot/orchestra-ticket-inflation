@@ -12,4 +12,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["jupyterlab>=4", "matplotlib>=3.8"]
+dev = [
+    "jupyterlab>=4",
+    "matplotlib>=3.8",
+]

@@ -10,3 +10,4 @@ data/interim/*
 !data/interim/.gitkeep
 *.duckdb
 *.duckdb.wal
+docs/pipeline.md
