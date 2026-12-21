@@ -68,6 +68,8 @@ def main() -> None:
             m.canonical_name,
             m.country,
             m.currency,
+            pr.seat,
+            pr.price,
             c.cpi,
             pr.price * 100 / c.cpi AS real_price,
             f.rate AS fx_rate
