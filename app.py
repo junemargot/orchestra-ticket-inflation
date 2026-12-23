@@ -71,9 +71,9 @@ c3.caption(f"{len(covid)}곳 중 {(covid['change_pct'] > 0).sum()}곳 상승")
 c4.metric("H2 환율이 내린 사례", f"{len(pairs)}쌍 중 {(pairs['fx_chg'] < 0).sum()}쌍")
 c4.caption("같은 악단의 연속된 두 내한")
 
-st.info("**2026년 12월 분석 기준 해석** · H1 부분적으로 그렇다 · H3 격차는 한쪽으로 벌어지지 않았다 · "
-        "R2 올랐지만 원인은 단정할 수 없다 · H2 사례가 부족해 판단 보류")
-
+with st.container(border=True):
+    st.markdown("**2026년 12월 분석 기준 해석** · H1 부분적으로 그렇다 · H3 격차는 한쪽으로 벌어지지 않았다 · "
+                "R2 올랐지만 원인은 단정할 수 없다 · H2 사례가 부족해 판단 보류")
 st.divider()
 
 # ── 2. 악단 하나 골라 보기 ───────────────────────────
@@ -99,7 +99,10 @@ points = alt.Chart(long).mark_circle(size=90, opacity=0.85).encode(
 st.altair_chart(points, width="stretch")
 
 with st.expander("표로 보기"):
-    st.dataframe(one[["year", "title", "venue", "top", "top_real"]], hide_index=True)
+    table = one[["year", "title", "venue", "top", "top_real"]].copy()
+    table["top_real"] = table["top_real"].round().astype(int)
+    table.columns = ["연도", "공연", "공연장", "명목 최고가 (원)", "실질 최고가 (원)"]
+    st.dataframe(table, hide_index=True)
 
 st.divider()
 
