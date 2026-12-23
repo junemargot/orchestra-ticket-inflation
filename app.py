@@ -1,0 +1,119 @@
+import altair as alt
+import duckdb
+import pandas as pd
+import streamlit as st
+
+from src.analysis.metrics import DB_PATH, h1, h2, h3, load_shows, r2
+
+UP, DOWN = "#e34948", "#2a78d6"   # 오름=빨강, 내림=파랑
+
+st.set_page_config(page_title="내한 오케스트라 티켓값", page_icon="🎻", layout="wide")
+
+
+@st.cache_data
+def load(db_mtime: float) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """db_mtime: DB 수정 시각. DB가 새로 만들어지면 값이 바뀌어 캐시를 다시 만든다"""
+    with duckdb.connect(str(DB_PATH), read_only=True) as con:
+        return load_shows(con), con.execute("SELECT ym, currency, rate FROM fx").df()
+
+
+all_shows, fx = load(DB_PATH.stat().st_mtime)
+shows = all_shows.dropna(subset=["top_real"])   # 물가가 발표된 달까지만
+n_no_cpi = len(all_shows) - len(shows)
+
+same = h1(shows)
+same["direction"] = same["change_pct"].gt(0).map({True: "상승", False: "하락"})
+gap, covid, pairs = h3(shows), r2(shows), h2(shows, fx)
+
+
+# ── 1. 제목과 핵심 결과 ─────────────────────────────
+st.title("내한 오케스트라 티켓값은 왜, 어떻게 오르는가")
+st.write("""
+  "해외 오케스트라 내한 공연 티켓값, 정말 매년 비싸지고 있을까?"  
+
+  이 대시보드는 KOPIS(공연예술통합전산망) 공연 데이터를 바탕으로, 물가 상승을 제외한 실제 티켓값 변화를 같은 악단끼리 비교해 보여줍니다.
+  아래에서 관심 있는 오케스트라 악단을 골라 당시 가격(명목)과 물가를 반영한 가격(실질)을 비교해 보세요.
+""")
+
+with st.expander("이 대시보드 읽는 법 · 데이터 안내"):
+  st.markdown("""
+    **이 대시보드는 무엇을 보여주나요?**
+    - 해외 오케스트라의 내한 공연 티켓값이 실제로 얼마나 올랐는지, 4가지 질문(H1 물가 제외 가격, H3
+    좌석 격차, R2 코로나 전후, H2 환율)으로 나눠 확인했습니다.
+    - 위쪽 **4개 카드**는 전체 분석의 핵심 결론이고, 아래 **두 차트**에서는 개별 악단의 티켓값 추이와
+    같은 악단의 처음·마지막 내한 비교를 직접 살펴볼 수 있습니다.
+
+    **차트를 볼 때 알아두면 좋은 개념**
+    - **명목 가격 vs 실질 가격**: 명목은 공연 당시 실제로 찍힌 정가이고, 실질은 소비자물가지수(CPI, 2025년=100)로 환산해 *"2025년 돈 가치로 따지면 얼마인지"* 맞춘 가격입니다.
+    - **왜 '같은 악단'끼리 비교하나요?**: 연도별 전체 평균은 그해 어떤 악단이 왔는지에 따라 크게 출렁이기 때문에, 같은 악단이 2개 연도 이상 방문한 경우만 모아 처음과 마지막 해를 비교했습니다.
+    - **대표 가격(최고가)**: 공연마다 좌석 등급 이름(VIP/R/S, 1층/2층 등)이 달라, 본 공연의 가장 비싼 좌석 가격을 기준으로 비교했습니다. 앙상블·실내악·영상상영회 등은 제외했습니다.
+
+    **읽을 때 주의할 점 (데이터 한계)**
+    - KOPIS에 등록된 **표시 정가**만 반영되어 있어, 할인·패키지·초대권 가격이나 실제 판매량(매진 여부)은 알 수 없습니다.
+    - 같은 악단이라도 **지휘자·협연자나 공연장**에 따라 티켓값이 달라질 수 있으며, 이 차이는 분리하지 않았습니다.
+    - H2(환율)와 R2(코로나 전후)는 표본과 하락기 데이터가 적어, 단정하지 않고 판단 보류 또는 제한적 해석으로 표기했습니다.
+    - 2019년 상반기는 KOPIS 등록이 덜 된 시기이고, 2020~2021년은 코로나로 내한 공연이 거의 없습니다.
+
+    **출처**: KOPIS 오픈API(공연 목록·상세), KOSIS(소비자물가지수), 한국은행 ECOS(월평균 환율)
+  """)
+
+st.caption(f"KOPIS {shows['month'].min():%Y-%m} ~ {shows['month'].max():%Y-%m} · 해외 오케스트라 내한 공연 {len(shows)}건 · "
+           f"실질 가격은 2025년 원화 기준 · 물가 미발표로 제외 {n_no_cpi}건")
+
+c1, c2, c3, c4 = st.columns(4)
+c1.metric("H1 같은 악단 실질 최고가", f"{same['change_pct'].median():+.1f}%")
+c1.caption(f"{len(same)}곳 중 {(same['change_pct'] > 0).sum()}곳 상승")
+wider, narrower = (gap["last_ratio"] > gap["first_ratio"]).sum(), (gap["last_ratio"] < gap["first_ratio"]).sum()
+c2.metric("H3 좌석 격차 커짐 / 작아짐", f"{wider} / {narrower}곳")
+c2.caption(f"같은 악단 {len(gap)}곳 비교")
+c3.metric("R2 코로나 전후 최고가", f"{covid['change_pct'].median():+.1f}%")
+c3.caption(f"{len(covid)}곳 중 {(covid['change_pct'] > 0).sum()}곳 상승")
+c4.metric("H2 환율이 내린 사례", f"{len(pairs)}쌍 중 {(pairs['fx_chg'] < 0).sum()}쌍")
+c4.caption("같은 악단의 연속된 두 내한")
+
+st.info("**2026년 12월 분석 기준 해석** · H1 부분적으로 그렇다 · H3 격차는 한쪽으로 벌어지지 않았다 · "
+        "R2 올랐지만 원인은 단정할 수 없다 · H2 사례가 부족해 판단 보류")
+
+st.divider()
+
+# ── 2. 악단 하나 골라 보기 ───────────────────────────
+st.subheader("악단별 티켓값")
+names = sorted(same["orchestra"])
+name = st.selectbox("악단", names, index=names.index("Vienna Philharmonic"))
+one = shows[shows["orchestra"] == name]
+
+long = one.melt(id_vars=["month", "title", "venue"], value_vars=["top", "top_real"],
+                var_name="kind", value_name="won")
+long["kind"] = long["kind"].map({"top": "명목 (당시 가격)", "top_real": "실질 (2025년 원화)"})
+long["man"] = long["won"] / 10000   # 만원 단위
+
+points = alt.Chart(long).mark_circle(size=90, opacity=0.85).encode(
+    x=alt.X("month:T", title=None, axis=alt.Axis(format="%Y", tickCount="year")),
+    y=alt.Y("man:Q", title="최고가 (만원)"),
+    color=alt.Color("kind:N", title=None, legend=alt.Legend(orient="top"),
+                    scale=alt.Scale(domain=["명목 (당시 가격)", "실질 (2025년 원화)"], range=["#2a78d6", "#eb6834"])),
+    tooltip=[alt.Tooltip("title", title="공연"), alt.Tooltip("venue", title="공연장"),
+             alt.Tooltip("month:T", title="시기", format="%Y-%m"),
+             alt.Tooltip("kind", title="구분"), alt.Tooltip("won:Q", title="최고가 (원)", format=",.0f")],
+)
+st.altair_chart(points, width="stretch")
+
+with st.expander("표로 보기"):
+    st.dataframe(one[["year", "title", "venue", "top", "top_real"]], hide_index=True)
+
+st.divider()
+
+# ── 3. H1 차트 ─────────────────────────────────────
+st.subheader("같은 악단, 처음 vs 마지막 내한 — 실질 최고가 변화")
+bars = alt.Chart(same).mark_bar(cornerRadiusEnd=4).encode(
+    x=alt.X("change_pct:Q", title="변화율 (%)"),
+    y=alt.Y("orchestra:N", title=None, sort="-x", axis=alt.Axis(labelLimit=300)),
+    color=alt.Color("direction:N", title=None, legend=alt.Legend(orient="top"),
+                    scale=alt.Scale(domain=["상승", "하락"], range=[UP, DOWN])),
+    tooltip=[alt.Tooltip("orchestra", title="악단"),
+             alt.Tooltip("first_year", title="처음"), alt.Tooltip("last_year", title="마지막"),
+             alt.Tooltip("first_real:Q", title="처음 실질가", format=",.0f"),
+             alt.Tooltip("last_real:Q", title="마지막 실질가", format=",.0f"),
+             alt.Tooltip("change_pct:Q", title="변화율 (%)", format="+.1f")],
+).properties(height=alt.Step(22))
+st.altair_chart(bars, width="stretch")

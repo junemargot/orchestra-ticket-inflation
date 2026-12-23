@@ -9,6 +9,8 @@ dependencies = [
     "python-dotenv>=1.0",
     "pandas>=2.2",
     "duckdb>=1.0",
+    "streamlit>=1.69.0",
+    "altair>=6.4.0",
 ]
 
 [dependency-groups]
