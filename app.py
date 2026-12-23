@@ -103,17 +103,69 @@ with st.expander("표로 보기"):
 
 st.divider()
 
-# ── 3. H1 차트 ─────────────────────────────────────
-st.subheader("같은 악단, 처음 vs 마지막 내한 — 실질 최고가 변화")
-bars = alt.Chart(same).mark_bar(cornerRadiusEnd=4).encode(
-    x=alt.X("change_pct:Q", title="변화율 (%)"),
-    y=alt.Y("orchestra:N", title=None, sort="-x", axis=alt.Axis(labelLimit=300)),
-    color=alt.Color("direction:N", title=None, legend=alt.Legend(orient="top"),
-                    scale=alt.Scale(domain=["상승", "하락"], range=[UP, DOWN])),
-    tooltip=[alt.Tooltip("orchestra", title="악단"),
-             alt.Tooltip("first_year", title="처음"), alt.Tooltip("last_year", title="마지막"),
-             alt.Tooltip("first_real:Q", title="처음 실질가", format=",.0f"),
-             alt.Tooltip("last_real:Q", title="마지막 실질가", format=",.0f"),
-             alt.Tooltip("change_pct:Q", title="변화율 (%)", format="+.1f")],
-).properties(height=alt.Step(22))
-st.altair_chart(bars, width="stretch")
+# ── 3. 가설별 차트 ───────────────────────────────────
+BEFORE, AFTER = "#8c8c8c", "#8763d8"   # 이전=회색, 이후=보라
+
+
+def dumbbell(df, before, after, labels, x_title, fmt):
+    """악단마다 이전 값과 이후 값을 점 두 개로 찍고 선으로 잇는다"""
+    order = df.sort_values(after, ascending=False)["orchestra"].tolist()
+    y = alt.Y("orchestra:N", title=None, sort=order, axis=alt.Axis(labelLimit=300))
+    tips = [alt.Tooltip("orchestra", title="악단"),
+            alt.Tooltip(f"{before}:Q", title=labels[0], format=fmt),
+            alt.Tooltip(f"{after}:Q", title=labels[1], format=fmt)]
+    line = alt.Chart(df).mark_rule(strokeWidth=2, color="#b5b5b5").encode(
+        x=alt.X(f"{before}:Q", title=x_title, axis=alt.Axis(orient="top", tickCount=8)),
+        x2=f"{after}:Q", y=y, tooltip=tips)
+    dots = alt.Chart(df).transform_fold([before, after], as_=["when", "value"]).transform_calculate(
+        label=f"datum.when === '{before}' ? '{labels[0]}' : '{labels[1]}'",
+    ).mark_circle(size=110, opacity=1).encode(
+        x="value:Q", y=y, tooltip=tips,
+        color=alt.Color("label:N", title=None, legend=alt.Legend(orient="top"),
+                        scale=alt.Scale(domain=labels, range=[BEFORE, AFTER])))
+    return (line + dots).properties(height=alt.Step(24))
+
+
+st.subheader("질문별로 자세히 보기")
+tab1, tab3, tab_r2, tab2 = st.tabs(["H1 물가보다 더 올랐나", "H3 좌석 격차", "R2 코로나 전후", "H2 환율"])
+
+with tab1:
+    st.caption("같은 악단이 처음 온 해와 마지막으로 온 해의 실질 최고가를 비교했습니다.")
+    bars = alt.Chart(same).mark_bar(cornerRadiusEnd=4).encode(
+        x=alt.X("change_pct:Q", title="변화율 (%)", axis=alt.Axis(orient="top", tickCount=8)),
+        y=alt.Y("orchestra:N", title=None, sort="-x", axis=alt.Axis(labelLimit=300)),
+        color=alt.Color("direction:N", title=None, legend=alt.Legend(orient="top"),
+                        scale=alt.Scale(domain=["상승", "하락"], range=[UP, DOWN])),
+        tooltip=[alt.Tooltip("orchestra", title="악단"),
+                 alt.Tooltip("first_year", title="처음"), alt.Tooltip("last_year", title="마지막"),
+                 alt.Tooltip("first_real:Q", title="처음 실질가", format=",.0f"),
+                 alt.Tooltip("last_real:Q", title="마지막 실질가", format=",.0f"),
+                 alt.Tooltip("change_pct:Q", title="변화율 (%)", format="+.1f")],
+    ).properties(height=alt.Step(22))
+    st.altair_chart(bars, width="stretch")
+
+with tab3:
+    st.caption("배율 = 최고가 ÷ 최저가. 보라색 점이 회색 점보다 오른쪽에 있으면 좌석 간 격차가 커진 악단입니다.")
+    st.altair_chart(dumbbell(gap, "first_ratio", "last_ratio", ["처음 내한", "마지막 내한"],
+                             "최고가 ÷ 최저가 (배)", ".2f"), width="stretch")
+
+with tab_r2:
+    st.caption(f"코로나 전후로 모두 온 악단은 {len(covid)}곳뿐입니다. 공연장이 바뀐 악단도 있어 원인을 단정할 수 없습니다.")
+    covid["before_man"] = covid["reg_top_before"] / 10000
+    covid["after_man"] = covid["reg_top_after"] / 10000
+    st.altair_chart(dumbbell(covid, "before_man", "after_man", ["코로나 이전", "이후 첫 내한"],
+                             "실질 최고가 (만원)", ".1f"), width="stretch")
+
+with tab2:
+    st.caption("점 하나는 같은 악단의 연속된 두 내한입니다. 세로선 왼쪽이 환율이 내린 경우입니다. "
+               "맨 위에 떨어져 있는 점은 해마다 공연장과 협연자가 크게 바뀌는 신년 투어 악단입니다.")
+    zero = pd.DataFrame({"zero": [0]})
+    vline = alt.Chart(zero).mark_rule(color="#8c8c8c").encode(x="zero:Q")
+    hline = alt.Chart(zero).mark_rule(color="#8c8c8c").encode(y="zero:Q")
+    dots = alt.Chart(pairs).mark_circle(size=90, opacity=0.8, color=AFTER).encode(
+        x=alt.X("fx_chg:Q", title="환율 변화 (%)", axis=alt.Axis(tickCount=8)),
+        y=alt.Y("real_chg:Q", title="실질 최고가 변화 (%)", axis=alt.Axis(tickCount=6)),
+        tooltip=[alt.Tooltip("orchestra", title="악단"), alt.Tooltip("year", title="다시 온 해"),
+                 alt.Tooltip("fx_chg:Q", title="환율 변화 (%)", format="+.1f"),
+                 alt.Tooltip("real_chg:Q", title="실질 최고가 변화 (%)", format="+.1f")])
+    st.altair_chart((vline + hline + dots).properties(height=420), width="stretch")
