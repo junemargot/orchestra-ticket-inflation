@@ -1,0 +1,83 @@
+/* 맨 위 여백을 없애고, 노란 영역이 화면 끝까지 차게 한다 */
+.stApp {
+	overflow-x: clip;
+}
+.stMainBlockContainer {
+	padding-top: 0;
+}
+.stAppHeader {
+	background: transparent;
+}
+
+.hero {
+	width: 100vw;
+	margin-left: calc(50% - 50vw);
+	margin-bottom: 2rem;
+	padding: 4.5rem 5rem 2rem;
+	box-sizing: border-box;
+	background: #ffd900;
+	color: #111;
+}
+.hero h1 {
+	margin: 0;
+	padding: 0;
+	font-family: "Noto Serif KR", serif;
+	font-size: clamp(2.4rem, 6.6vw, 6.5rem);
+	font-weight: 500;
+	line-height: 1.2;
+	letter-spacing: -0.04em;
+	word-break: keep-all;
+}
+.hero .lede {
+	max-width: 38rem;
+	margin: 2rem 0 4rem;
+	font-size: 1.05rem;
+	line-height: 1.7;
+	word-break: keep-all;
+}
+
+/* 핵심 숫자 네 개 */
+.facts {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 1.5rem 2rem;
+}
+.fact {
+	border-top: 1.5px solid #111;
+	padding-top: 0.75rem;
+}
+.fact .q {
+	font-size: 0.9rem;
+	font-weight: 600;
+}
+.fact .n {
+	margin: 0.5rem 0 0.25rem;
+	font-family: "Noto Serif KR", serif;
+	font-size: clamp(2rem, 4vw, 4rem);
+	font-weight: 500;
+	line-height: 1.2;
+	letter-spacing: -0.05em;
+	white-space: nowrap;
+}
+.fact .a {
+	font-size: 0.95rem;
+	font-weight: 600;
+	word-break: keep-all;
+}
+.fact .d {
+	font-size: 0.85rem;
+}
+.hero .period {
+	margin: 2.5rem 0 0;
+	font-size: 0.85rem;
+}
+
+@media (max-width: 800px) {
+	.hero {
+		padding-left: 1rem;
+		padding-right: 1rem;
+	}
+	.facts {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
