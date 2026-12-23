@@ -4,7 +4,9 @@ from pathlib import Path
 import duckdb
 import pandas as pd
 
-DB_PATH = Path(__file__).parents[2] / "data" / "orchestra.duckdb"
+ROOT = Path(__file__).resolve().parents[2]
+DB_PATH = ROOT / "data" / "orchestra.duckdb"
+DASHBOARD_DIR = ROOT / "data" / "dashboard"   # 배포용 CSV
 SPECIAL = "시야|학생|만원|휠체어|장애"   # 최저가 계산에서 뺄 특별 좌석
 
 

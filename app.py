@@ -1,9 +1,8 @@
 import altair as alt
-import duckdb
 import pandas as pd
 import streamlit as st
 
-from src.analysis.metrics import DB_PATH, h1, h2, h3, load_shows, r2
+from src.analysis.metrics import DASHBOARD_DIR, h1, h2, h3, r2
 
 UP, DOWN = "#e34948", "#2a78d6"   # 오름=빨강, 내림=파랑
 
@@ -11,13 +10,14 @@ st.set_page_config(page_title="내한 오케스트라 티켓값", page_icon="�
 
 
 @st.cache_data
-def load(db_mtime: float) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """db_mtime: DB 수정 시각. DB가 새로 만들어지면 값이 바뀌어 캐시를 다시 만든다"""
-    with duckdb.connect(str(DB_PATH), read_only=True) as con:
-        return load_shows(con), con.execute("SELECT ym, currency, rate FROM fx").df()
+def load(mtime: float) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """mtime: CSV 수정 시각. 파일이 바뀌면 캐시를 다시 만든다"""
+    shows = pd.read_csv(DASHBOARD_DIR / "shows.csv", dtype={"ym": str}, parse_dates=["month"])
+    fx = pd.read_csv(DASHBOARD_DIR / "fx.csv", dtype={"ym": str})
+    return shows, fx
 
 
-all_shows, fx = load(DB_PATH.stat().st_mtime)
+all_shows, fx = load((DASHBOARD_DIR / "shows.csv").stat().st_mtime)
 shows = all_shows.dropna(subset=["top_real"])   # 물가가 발표된 달까지만
 n_no_cpi = len(all_shows) - len(shows)
 
@@ -29,33 +29,33 @@ gap, covid, pairs = h3(shows), r2(shows), h2(shows, fx)
 # ── 1. 제목과 핵심 결과 ─────────────────────────────
 st.title("내한 오케스트라 티켓값은 왜, 어떻게 오르는가")
 st.write("""
-  "해외 오케스트라 내한 공연 티켓값, 정말 매년 비싸지고 있을까?"  
+"해외 오케스트라 내한 공연 티켓값, 정말 매년 비싸지고 있을까?"  
 
-  이 대시보드는 KOPIS(공연예술통합전산망) 공연 데이터를 바탕으로, 물가 상승을 제외한 실제 티켓값 변화를 같은 악단끼리 비교해 보여줍니다.
-  아래에서 관심 있는 오케스트라 악단을 골라 당시 가격(명목)과 물가를 반영한 가격(실질)을 비교해 보세요.
+이 대시보드는 KOPIS(공연예술통합전산망) 공연 데이터를 바탕으로, 물가 상승을 제외한 실제 티켓값 변화를 같은 악단끼리 비교해 보여줍니다.
+아래에서 관심 있는 오케스트라 악단을 골라 당시 가격(명목)과 물가를 반영한 가격(실질)을 비교해 보세요.
 """)
 
 with st.expander("이 대시보드 읽는 법 · 데이터 안내"):
-  st.markdown("""
-    **이 대시보드는 무엇을 보여주나요?**
-    - 해외 오케스트라의 내한 공연 티켓값이 실제로 얼마나 올랐는지, 4가지 질문(H1 물가 제외 가격, H3
-    좌석 격차, R2 코로나 전후, H2 환율)으로 나눠 확인했습니다.
-    - 위쪽 **4개 카드**는 전체 분석의 핵심 결론이고, 아래 **두 차트**에서는 개별 악단의 티켓값 추이와
-    같은 악단의 처음·마지막 내한 비교를 직접 살펴볼 수 있습니다.
+    st.markdown("""
+**이 대시보드는 무엇을 보여주나요?**
+- 해외 오케스트라의 내한 공연 티켓값이 실제로 얼마나 올랐는지, 4가지 질문(H1 물가 제외 가격, H3
+좌석 격차, R2 코로나 전후, H2 환율)으로 나눠 확인했습니다.
+- 위쪽 **4개 카드**는 전체 분석의 핵심 결론이고, 아래 **두 차트**에서는 개별 악단의 티켓값 추이와
+같은 악단의 처음·마지막 내한 비교를 직접 살펴볼 수 있습니다.
 
-    **차트를 볼 때 알아두면 좋은 개념**
-    - **명목 가격 vs 실질 가격**: 명목은 공연 당시 실제로 찍힌 정가이고, 실질은 소비자물가지수(CPI, 2025년=100)로 환산해 *"2025년 돈 가치로 따지면 얼마인지"* 맞춘 가격입니다.
-    - **왜 '같은 악단'끼리 비교하나요?**: 연도별 전체 평균은 그해 어떤 악단이 왔는지에 따라 크게 출렁이기 때문에, 같은 악단이 2개 연도 이상 방문한 경우만 모아 처음과 마지막 해를 비교했습니다.
-    - **대표 가격(최고가)**: 공연마다 좌석 등급 이름(VIP/R/S, 1층/2층 등)이 달라, 본 공연의 가장 비싼 좌석 가격을 기준으로 비교했습니다. 앙상블·실내악·영상상영회 등은 제외했습니다.
+**차트를 볼 때 알아두면 좋은 개념**
+- **명목 가격 vs 실질 가격**: 명목은 공연 당시 실제로 찍힌 정가이고, 실질은 소비자물가지수(CPI, 2025년=100)로 환산해 *"2025년 돈 가치로 따지면 얼마인지"* 맞춘 가격입니다.
+- **왜 '같은 악단'끼리 비교하나요?**: 연도별 전체 평균은 그해 어떤 악단이 왔는지에 따라 크게 출렁이기 때문에, 같은 악단이 2개 연도 이상 방문한 경우만 모아 처음과 마지막 해를 비교했습니다.
+- **대표 가격(최고가)**: 공연마다 좌석 등급 이름(VIP/R/S, 1층/2층 등)이 달라, 본 공연의 가장 비싼 좌석 가격을 기준으로 비교했습니다. 앙상블·실내악·영상상영회 등은 제외했습니다.
 
-    **읽을 때 주의할 점 (데이터 한계)**
-    - KOPIS에 등록된 **표시 정가**만 반영되어 있어, 할인·패키지·초대권 가격이나 실제 판매량(매진 여부)은 알 수 없습니다.
-    - 같은 악단이라도 **지휘자·협연자나 공연장**에 따라 티켓값이 달라질 수 있으며, 이 차이는 분리하지 않았습니다.
-    - H2(환율)와 R2(코로나 전후)는 표본과 하락기 데이터가 적어, 단정하지 않고 판단 보류 또는 제한적 해석으로 표기했습니다.
-    - 2019년 상반기는 KOPIS 등록이 덜 된 시기이고, 2020~2021년은 코로나로 내한 공연이 거의 없습니다.
+**읽을 때 주의할 점 (데이터 한계)**
+- KOPIS에 등록된 **표시 정가**만 반영되어 있어, 할인·패키지·초대권 가격이나 실제 판매량(매진 여부)은 알 수 없습니다.
+- 같은 악단이라도 **지휘자·협연자나 공연장**에 따라 티켓값이 달라질 수 있으며, 이 차이는 분리하지 않았습니다.
+- H2(환율)와 R2(코로나 전후)는 표본과 하락기 데이터가 적어, 단정하지 않고 판단 보류 또는 제한적 해석으로 표기했습니다.
+- 2019년 상반기는 KOPIS 등록이 덜 된 시기이고, 2020~2021년은 코로나로 내한 공연이 거의 없습니다.
 
-    **출처**: KOPIS 오픈API(공연 목록·상세), KOSIS(소비자물가지수), 한국은행 ECOS(월평균 환율)
-  """)
+**출처**: KOPIS 오픈API(공연 목록·상세), KOSIS(소비자물가지수), 한국은행 ECOS(월평균 환율)
+    """)
 
 st.caption(f"KOPIS {shows['month'].min():%Y-%m} ~ {shows['month'].max():%Y-%m} · 해외 오케스트라 내한 공연 {len(shows)}건 · "
            f"실질 가격은 2025년 원화 기준 · 물가 미발표로 제외 {n_no_cpi}건")
@@ -169,3 +169,6 @@ with tab2:
                  alt.Tooltip("fx_chg:Q", title="환율 변화 (%)", format="+.1f"),
                  alt.Tooltip("real_chg:Q", title="실질 최고가 변화 (%)", format="+.1f")])
     st.altair_chart((vline + hline + dots).properties(height=420), width="stretch")
+
+st.divider()
+st.caption("출처: (재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr) · KOSIS 소비자물가지수 · 한국은행 ECOS")
