@@ -19,6 +19,9 @@ def load_shows(con) -> pd.DataFrame:
             WHERE NOT is_ensemble AND canonical_name IS NOT NULL
         )
         SELECT mt20id, canonical_name AS orchestra, currency, prfnm AS title, fcltynm AS venue, ym,
+               CASE WHEN area = '서울특별시' THEN '서울'
+                    WHEN area IN ('경기도', '인천광역시') THEN '경기·인천'
+                    ELSE '비수도권' END                        AS zone,
                strptime(ym || '01', '%Y%m%d')                AS month,
                CAST(left(ym, 4) AS INT)                      AS year,
                MAX(price)                                    AS top,
@@ -85,6 +88,19 @@ def h2(shows: pd.DataFrame, fx: pd.DataFrame) -> pd.DataFrame:
     reps["real_chg"] = ((reps["top_real"] / g["top_real"].shift() - 1) * 100).round(1)
     return reps.dropna(subset=["fx_chg"])[["orchestra", "year", "fx_chg", "real_chg"]]
 
+def h6(shows: pd.DataFrame) -> pd.DataFrame:
+    """같은 악단, 같은 해의 지역별 최고가 배율. 같은 해끼리 비교하므로 명목 가격을 쓴다"""
+    d = shows.dropna(subset=["top_real"])
+    best = d.groupby(["orchestra", "year", "zone"])["top"].max().unstack()
+    best["서울 외 전체"] = best[["경기·인천", "비수도권"]].max(axis=1)
+    parts = []
+    for a, b in [("서울", "서울 외 전체"), ("서울", "경기·인천"), ("서울", "비수도권"), ("경기·인천", "비수도권")]:
+        both = best[[a, b]].dropna()   # 두 지역에 모두 온 경우만
+        parts.append(pd.DataFrame({"compare": f"{a} ÷ {b}", "price_a": both[a], "price_b": both[b],
+                                   "ratio": both[a] / both[b]}).reset_index())
+    return pd.concat(parts, ignore_index=True)
+
+
 
 if __name__ == "__main__":
     with duckdb.connect(str(DB_PATH), read_only=True) as con:
@@ -95,4 +111,6 @@ if __name__ == "__main__":
     print(f"H3 | {len(b)}곳, 커짐 {(b['last_ratio'] > b['first_ratio']).sum()} / 작아짐 {(b['last_ratio'] < b['first_ratio']).sum()}")
     print(f"R2 | {len(c)}곳, 중앙값 {c['change_pct'].median():+.1f}%, 상승 {(c['change_pct'] > 0).sum()}곳")
     print(f"H2 | {len(d)}쌍, 환율 하락 {(d['fx_chg'] < 0).sum()}쌍")
+    for name, g in h6(shows).groupby("compare", sort=False):
+        print(f"H6 | {name}: {len(g)}쌍, 중앙값 {g['ratio'].median():.2f}배, 앞쪽이 비쌈 {(g['ratio'] > 1).sum()}쌍")
     print(f"물가 미발표로 제외 | {shows['top_real'].isna().sum()}건")

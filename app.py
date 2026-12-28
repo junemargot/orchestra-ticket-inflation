@@ -1,9 +1,10 @@
 from pathlib import Path
 import altair as alt
+import numpy as np
 import pandas as pd
 import streamlit as st
 
-from src.analysis.metrics import DASHBOARD_DIR, h1, h2, h3, r2
+from src.analysis.metrics import DASHBOARD_DIR, h1, h2, h3, h6, r2
 
 UP, DOWN = "#e34948", "#2a78d6"   # 오름=빨강, 내림=파랑
 
@@ -24,8 +25,8 @@ n_no_cpi = len(all_shows) - len(shows)
 
 same = h1(shows)
 same["direction"] = same["change_pct"].gt(0).map({True: "상승", False: "하락"})
-gap, covid, pairs = h3(shows), r2(shows), h2(shows, fx)
-
+gap, covid, pairs, region = h3(shows), r2(shows), h2(shows, fx), h6(shows)
+seoul = region[region["compare"] == "서울 ÷ 서울 외 전체"]
 
 # ── 1. 제목과 핵심 결과 ─────────────────────────────
 st.html(Path(__file__).parent / "style.css")   # 색·글꼴·배치는 style.css에서 관리
@@ -41,15 +42,18 @@ facts = [
     f"같은 악단 {len(covid)}곳 중 {(covid['change_pct'] > 0).sum()}곳 상승"),
     ("H2 환율이 내리면 내리나", f"{(pairs['fx_chg'] < 0).sum()} / {len(pairs)}쌍", "사례가 부족해 판단 보류",
     "연속된 두 내한 중 환율이 내린 경우"),
+    ("H6 서울이 더 비싼가", f"{seoul['ratio'].median():.2f}배", "그렇다, 원인은 단정할 수 없다",
+    f"같은 악단·같은 해 {len(seoul)}쌍 중 {(seoul['ratio'] > 1).sum()}쌍"),
 ]
 cards = "".join(f'<div class="fact"><div class="q">{q}</div><div class="n">{n}</div>'
                 f'<div class="a">{a}</div><div class="d">{d}</div></div>' for q, n, a, d in facts)
 
 st.html(f"""
 <section class="hero">
-  <h1>내한 오케스트라 티켓값은 왜, 어떻게 오르는가</h1>
-  <p class="lede">해외 오케스트라 내한 공연 티켓값, 정말 매년 비싸지고 있을까?
-  KOPIS 공연 데이터에서 물가 상승을 빼고, 같은 악단끼리 비교했습니다.</p>
+  <h1>내한 오케스트라 티켓값은 왜, <br />어떻게 오르는가</h1>
+  <p class="lede">
+    해외 오케스트라 내한 공연 티켓값, 정말 매년 비싸지고 있을까? 공연 데이터에서 물가 상승을 빼고, 같은 악단끼리 비교했습니다.
+  </p>
   <div class="facts">{cards}</div>
   <p class="period">KOPIS {shows['month'].min():%Y-%m} ~ {shows['month'].max():%Y-%m} · 내한 공연 {len(shows)}건 ·
   실질 가격은 2025년 원화 기준 · 물가 미발표로 제외 {n_no_cpi}건 · 해석은 2026년 12월 분석 기준</p>
@@ -59,9 +63,9 @@ st.html(f"""
 with st.expander("이 대시보드 읽는 법 · 데이터 안내"):
     st.markdown("""
 **이 대시보드는 무엇을 보여주나요?**
-- 해외 오케스트라의 내한 공연 티켓값이 실제로 얼마나 올랐는지, 4가지 질문(H1 물가 제외 가격, H3
-좌석 격차, R2 코로나 전후, H2 환율)으로 나눠 확인했습니다.
-- 위쪽 **4개 카드**는 전체 분석의 핵심 결론이고, 아래 **두 차트**에서는 개별 악단의 티켓값 추이와
+- 해외 오케스트라의 내한 공연 티켓값이 실제로 얼마나 올랐는지, 5가지 질문(H1 물가 제외 가격, H3
+좌석 격차, R2 코로나 전후, H2 환율, H6 지역)으로 나눠 확인했습니다.
+- 위쪽 **5개 카드**는 전체 분석의 핵심 결론이고, 아래 **두 차트**에서는 개별 악단의 티켓값 추이와
 같은 악단의 처음·마지막 내한 비교를 직접 살펴볼 수 있습니다.
 
 **차트를 볼 때 알아두면 좋은 개념**
@@ -132,7 +136,7 @@ def dumbbell(df, before, after, labels, x_title, fmt):
 
 
 st.subheader("질문별로 자세히 보기")
-tab1, tab3, tab_r2, tab2 = st.tabs(["H1 물가보다 더 올랐나", "H3 좌석 격차", "R2 코로나 전후", "H2 환율"])
+tab1, tab3, tab_r2, tab2, tab6 = st.tabs(["H1 물가보다 더 올랐나", "H3 좌석 격차", "R2 코로나 전후", "H2 환율", "H6 지역"])
 
 with tab1:
     st.caption("같은 악단이 처음 온 해와 마지막으로 온 해의 실질 최고가를 비교했습니다.")
@@ -174,6 +178,27 @@ with tab2:
                  alt.Tooltip("fx_chg:Q", title="환율 변화 (%)", format="+.1f"),
                  alt.Tooltip("real_chg:Q", title="실질 최고가 변화 (%)", format="+.1f")])
     st.altair_chart((vline + hline + dots).properties(height=420), width="stretch")
+
+with tab6:
+    st.caption("점 하나는 같은 악단이 같은 해에 두 지역에서 연 공연의 최고가 배율입니다(명목 가격). "
+               "1배보다 오른쪽이면 앞쪽 지역이 더 비쌉니다. 검은 선은 중앙값입니다.")
+    order = region["compare"].unique().tolist()
+    region["jitter"] = np.random.default_rng(0).uniform(-1, 1, len(region))   # 점이 겹치지 않게 위아래로 흩는다
+    mid = region.groupby("compare", as_index=False)["ratio"].median()
+    mid["label"] = mid["ratio"].map("중앙값 {:.2f}배".format)
+    x = alt.X("ratio:Q", title="최고가 배율 (배, 로그 눈금)",
+              scale=alt.Scale(type="log", domain=[0.3, 15]), axis=alt.Axis(values=[0.5, 1, 2, 5, 10], format="~g"))
+    y = alt.Y("compare:N", title=None, sort=order, axis=alt.Axis(labelLimit=300))
+    dots = alt.Chart(region).mark_circle(size=70, opacity=0.55, color=AFTER).encode(
+        x=x, y=y, yOffset=alt.YOffset("jitter:Q", scale=alt.Scale(domain=[-2, 2])),
+        tooltip=[alt.Tooltip("orchestra", title="악단"), alt.Tooltip("year", title="연도"),
+                 alt.Tooltip("price_a:Q", title="앞쪽 지역 최고가 (원)", format=",.0f"),
+                 alt.Tooltip("price_b:Q", title="뒤쪽 지역 최고가 (원)", format=",.0f"),
+                 alt.Tooltip("ratio:Q", title="배율 (배)", format=".2f")])
+    one_line = alt.Chart(pd.DataFrame({"ratio": [1]})).mark_rule(color="#8c8c8c").encode(x="ratio:Q")
+    median = alt.Chart(mid).mark_tick(color="#111111", thickness=3, size=50).encode(x=x, y=y)
+    text = alt.Chart(mid).mark_text(dy=-36, color="#111111", fontWeight="bold").encode(x=x, y=y, text="label")
+    st.altair_chart((one_line + dots + median + text).properties(height=420), width="stretch")
 
 st.divider()
 st.caption("출처: (재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr) · KOSIS 소비자물가지수 · 한국은행 ECOS")
