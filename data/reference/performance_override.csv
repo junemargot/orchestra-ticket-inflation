@@ -1,0 +1,29 @@
+mt20id,canonical_name,country,currency,note
+PF154056,Sinfonietta Cracovia,Poland,PLN,월드오케스트라시리즈
+PF153473,Musikkollegium Winterthur,Switzerland,CHF,월드오케스트라시리즈
+PF153612,Trondheim Symphony Orchestra,Norway,NOK,월드오케스트라시리즈
+PF153486,Janáček Philharmonic Ostrava,Czech Republic,CZK,월드오케스트라시리즈
+PF153479,Vienna Symphony,Austria,EUR,월드오케스트라시리즈
+PF153528,Mariinsky Theatre Orchestra,Russia,RUB,월드오케스트라시리즈
+PF197881,Zurich Youth Symphony Orchestra,Switzerland,CHF,월드오케스트라시리즈
+PF197806,London Symphony Orchestra,UK,GBP,월드오케스트라시리즈
+PF201449,Europa Galante,Italy,EUR,월드오케스트라시리즈
+PF197880,Chamber Orchestra of Europe,International,EUR,월드오케스트라시리즈
+PF225335,Tonhalle Orchestra Zurich,Switzerland,CHF,월드오케스트라페스티벌
+PF225332,Czech Philharmonic,Czech Republic,CZK,월드오케스트라페스티벌
+PF225320,Hong Kong Philharmonic Orchestra,Hong Kong,HKD,월드오케스트라페스티벌
+PF225306,London Philharmonic Orchestra,UK,GBP,월드오케스트라페스티벌
+PF225301,Gewandhaus Orchestra,Germany,EUR,월드오케스트라페스티벌
+PF248123,Teatro La Fenice,Italy,EUR,월드오케스트라페스티벌
+PF248186,Sinfonia Varsovia,Poland,PLN,월드오케스트라페스티벌
+PF271213,Belgian National Orchestra,Belgium,EUR,월드오케스트라페스티벌
+PF271268,NDR Elbphilharmonie Orchestra,Germany,EUR,월드오케스트라페스티벌
+PF271269,Slovenian Philharmonic Orchestra,Slovenia,EUR,월드오케스트라페스티벌
+PF297779,Orchestre national de Metz Grand Est,France,EUR,월드오케스트라페스티벌
+PF297754,Estonian National Symphony Orchestra,Estonia,EUR,월드오케스트라페스티벌
+PF298805,Helsinki Philharmonic Orchestra,Finland,EUR,월드오케스트라페스티벌
+PF213171,Mozarteum Orchestra Salzburg,Austria,EUR,제목 오타(오케스트)로 이름 추출 실패
+PF186148,Orchestre national de Metz Grand Est,France,EUR,시리즈 이름 때문에 이름 추출 실패
+PF257250,Chamber Orchestra Vienna-Berlin,International,EUR,축제 이름의 '앙상블' 때문에 실내악으로 잘못 분류
+PF298868,English Chamber Orchestra,UK,GBP,월드오케스트라페스티벌
+PF298885,Orchestra da Camera di Mantova,Italy,EUR,월드오케스트라페스티벌

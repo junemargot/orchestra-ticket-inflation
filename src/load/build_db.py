@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DB_PATH = ROOT / "data" / "orchestra.duckdb"
 DETAILS = ROOT / "data" / "interim" / "performance_details.csv"
 MAP = ROOT / "data" / "reference" / "orchestra_map.csv"
+OVERRIDE = ROOT / "data" / "reference" / "performance_override.csv" # 악단 잘못 추출 수정
 PRICES = ROOT / "data" / "processed" / "prices_long.csv"
 CPI = ROOT / "data" / "processed" / "cpi_monthly.csv"
 FX = ROOT / "data" / "processed" / "fx_monthly.csv"
@@ -61,6 +62,7 @@ def main() -> None:
     #   예) con.execute(f"CREATE TABLE cpi AS SELECT * FROM read_csv('{CPI}', types={{'ym': 'VARCHAR'}})")
     #   cpi, fx는 ym을 VARCHAR로 읽어야 함 (이유는 아래 '생각해볼 점')
     con.execute(f"CREATE TABLE orchestra_map AS SELECT * FROM read_csv('{MAP}')")
+    con.execute(f"CREATE TABLE performance_override AS SELECT * FROM read_csv('{OVERRIDE}')")
     con.execute(f"CREATE TABLE prices AS SELECT * FROM read_csv('{PRICES}')")
     con.execute(f"CREATE TABLE cpi AS SELECT * FROM read_csv('{CPI}', types={{'ym': 'VARCHAR'}})")
     con.execute(f"CREATE TABLE fx AS SELECT * FROM read_csv('{FX}', types={{'ym': 'VARCHAR'}})")
@@ -75,26 +77,28 @@ def main() -> None:
             p.ym,
             p.fcltynm,
             p.area,
-            p.is_ensemble,
-            m.canonical_name,
-            m.country,
-            m.currency,
+            p.is_ensemble AND o.mt20id IS NULL AS is_ensemble,   -- 직접 확인한 공연은 앙상블 규칙보다 우선
+            COALESCE(o.canonical_name, m.canonical_name) AS canonical_name,   -- 바로잡은 값이 있으면 먼저 쓴다
+            COALESCE(o.country, m.country)               AS country,
+            COALESCE(o.currency, m.currency)             AS currency,
             pr.seat,
             pr.price,
             c.cpi,
             pr.price * 100 / c.cpi AS real_price,
             f.rate AS fx_rate
         FROM performances p
-        JOIN orchestra_map m
+        LEFT JOIN orchestra_map m
           ON p.raw_name = m.raw_name
+        LEFT JOIN performance_override o
+          ON p.mt20id = o.mt20id
         JOIN prices pr
           ON p.mt20id = pr.mt20id
         LEFT JOIN cpi c
           ON p.ym = c.ym
         LEFT JOIN fx f
-          ON p.ym = f.ym AND m.currency = f.currency
-        WHERE m.is_foreign = 'Y'
-          AND (p.visit = 'Y' OR m.canonical_name IS NOT NULL)
+          ON p.ym = f.ym AND COALESCE(o.currency, m.currency) = f.currency
+        WHERE (o.mt20id IS NOT NULL
+               OR (m.is_foreign = 'Y' AND (p.visit = 'Y' OR m.canonical_name IS NOT NULL)))
           AND NOT p.is_screening
           AND NOT p.is_excluded
           AND pr.price > 0
