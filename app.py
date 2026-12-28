@@ -60,7 +60,7 @@ st.html(f"""
 </section>
 """)
 
-with st.expander("이 대시보드 읽는 법 · 데이터 안내"):
+with st.expander("이 대시보드 읽는 법 · 데이터 안내", expanded=True):
     st.markdown("""
 **이 대시보드는 무엇을 보여주나요?**
 - 해외 오케스트라의 내한 공연 티켓값이 실제로 얼마나 올랐는지, 5가지 질문(H1 물가 제외 가격, H3
