@@ -4,12 +4,12 @@
 import duckdb
 
 from src.analysis.metrics import DASHBOARD_DIR, DB_PATH, load_shows
-
+from src.analysis.soloists import add_soloist_tiers
 
 def main() -> None:
     DASHBOARD_DIR.mkdir(parents=True, exist_ok=True)
     with duckdb.connect(str(DB_PATH), read_only=True) as con:
-        shows = load_shows(con)
+        shows = add_soloist_tiers(load_shows(con)).drop(columns="prfcast")   # 협연자 유무와 단계를 붙인다
         fx = con.execute("SELECT ym, currency, rate FROM fx ORDER BY currency, ym").df()
     shows.to_csv(DASHBOARD_DIR / "shows.csv", index=False)
     fx.to_csv(DASHBOARD_DIR / "fx.csv", index=False)
