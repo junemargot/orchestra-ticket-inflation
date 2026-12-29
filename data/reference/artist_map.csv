@@ -1,0 +1,400 @@
+﻿raw_name,count,example,canonical_name,role,label,label_type,label_from,competition,competition_rank,competition_from,competition_source,note,source,confidence,labeled_by
+조성진,31,사이먼 래틀 경 & 바이에른 방송교향악단 (11.20),조성진,soloist,Deutsche Grammophon,exclusive,201601,쇼팽,1,201510,https://en.wikipedia.org/wiki/International_Chopin_Piano_Competition,'조성지'는 오타로 보임,https://en.wikipedia.org/wiki/Seong-Jin_Cho,high,claude
+정명훈,29,정명훈 & 라 스칼라 필하모닉 with 니콜라이 루간스키,정명훈,conductor,,,,,,,,악기 연주자이기도 하지만 이 데이터에서는 지휘자로 봄,,high,claude
+손열음,21,사카리 오라모 & BBC 심포니 오케스트라 with 손열음 [부산],손열음,soloist,Decca,album,201601,반 클라이번,2,200906,https://en.wikipedia.org/wiki/Van_Cliburn_International_Piano_Competition,강주미와 함께 낸 2016년 음반. 2023년부터 Naive(메이저 아님). 2011년 차이콥스키 콩쿠르도 준우승(먼저 한 것을 적음),https://imgartists.com/news/yeol-eum-son-releases-profound-mozart-the-complete-sonatas-as-naive-classics-debut/,medium,claude
+선우예권,20,에스토니아 국립 오케스트라 with 선우예권,선우예권,soloist,Decca,album,202011,반 클라이번,1,201706,https://en.wikipedia.org/wiki/Van_Cliburn_International_Piano_Competition,음반은 냈지만 전속 계약은 확인 못 함,https://m.seoul.co.kr/news/2020/11/27/20201127023003,medium,claude
+임윤찬,20,파보 예르비 & 도이치 캄머필하모닉,임윤찬,soloist,Decca,exclusive,202310,반 클라이번,1,202206,https://en.wikipedia.org/wiki/Van_Cliburn_International_Piano_Competition,2023년 6~7월 루체른 심포니 공연은 계약 전,https://www.deccaclassics.com/en/artists/yunchan-lim/news/after-a-global-race-decca-classics-signs-yunchan-lim-271188,high,claude
+김선욱,18,밤베르크 심포니,김선욱,soloist,Deutsche Grammophon,album,,리즈,1,200609,https://en.wikipedia.org/wiki/Leeds_International_Piano_Competition,지휘 활동도 하지만 이 데이터에서는 피아노 협연으로 봄. 유럽 챔버 오케스트라 2025년은 지휘와 피아노를 함께 맡음(기사로 확인). 협주곡 음반만 DG. 독주 음반은 Accentus(메이저 아님),https://ram.ac.uk/people/sunwook-kim,medium,claude
+양인모,14,유카페카 사라스테 & 헬싱키 필하모닉 오케스트라,양인모,soloist,Deutsche Grammophon,album,201811,,,,,음반은 냈지만 전속 계약은 확인 못 함,https://www.intermusica.com/artist/Inmo-Yang,medium,claude
+한재민,13,"First Night of the Proms, BBC 스코틀랜드 심포니 오케스트라 & 한재민",한재민,soloist,Decca,album,202409,,,,,음반은 냈지만 전속 계약은 확인 못 함. 2023년에 DG 디지털 음원도 있음,https://www.kdschmid.de/en/news/detail/news/cellist-jaemin-han-veroeffentlicht-neues-album-und-debuetiert-im-concertgebouw-amsterdam,medium,claude
+스테판 플레브니악,11,베르사유 궁전 왕립 오페라 오케스트라 내한 공연,스테판 플레브니악,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+김현국,10,우크라이나 평화기원 체르니우치 챔버 필하모니 오케스트라 초청 콘서트,김현국,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+파보 예르비,10,파보 예르비 & 도이치 캄머필하모닉 (violin 클라라 주미 강),파보 예르비,conductor,,,,,,,,,,high,claude
+클라우스 메켈레,9,클라우스 메켈레 & 파리 오케스트라 (piano 임윤찬),클라우스 메켈레,conductor,,,,,,,,,,high,claude
+김봄소리,8,욘 스토르고르스 & BBC 필하모닉 (협연: 김봄소리),김봄소리,soloist,Deutsche Grammophon,exclusive,202102,,,,,,https://www.koreatimes.co.kr/lifestyle/arts-theater/20210225/star-violinist-joins-deutsche-grammophon,high,claude
+장한나,8,장한나 & 트론헤임 심포니 오케스트라,장한나,conductor,,,,,,,,악기 연주자이기도 하지만 이 데이터에서는 지휘자로 봄,,high,claude
+라이너 호넥,7,빈 베를린 체임버 오케스트라 [인천],라이너 호넥,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+문태국,7,브레멘 필하모닉 오케스트라 초청 내한공연 [부산],문태국,soloist,Warner Classics,album,201901,,,,,음반은 냈지만 전속 계약은 확인 못 함. 시작 월 모름(2019년),https://twig24.com/news/2026/02/27/20260227500048,medium,claude
+미하엘 잔데를링,7,드레스덴 필하모닉 & 율리아 피셔,미하엘 잔데를링,conductor,,,,,,,,,,high,claude
+신창용,7,체코 브르노필하모닉오케스트라 내한공연 [안동],신창용,soloist,,none,,,,,,Steinway(메이저 아님),https://www.steinway.com/music-and-artists/label/beethoven-liszt-chopin-changyong-shin,high,claude
+에드워드 가드너,7,런던 필하모닉,에드워드 가드너,conductor,,,,,,,,,,high,claude
+안드리스 넬손스,6,안드리스 넬손스 & 라이프치히 게반트하우스 오케스트라 (11.15),안드리스 넬손스,conductor,,,,,,,,,,high,claude
+알렉상드르 캉토로프,6,프랑스 국립 오케스트라 내한공연 (04.30) [서울],알렉상드르 캉토로프,soloist,,none,,차이콥스키,1,201906,https://en.wikipedia.org/wiki/International_Tchaikovsky_Competition,BIS 전속(메이저 아님),https://www.salzburgerfestspiele.at/en/a/alexandre-kantorow,high,claude
+토마스 체헤트마이어,6,클래식시리즈 2. 프랑스 오베르뉴론알프 국립 오케스트라 with 심준호,토마스 체헤트마이어,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+강주미,5,파보 예르비 & 도이치 캄머필하모닉,강주미,soloist,Decca,album,201101,,,,,음반은 냈지만 전속 계약은 확인 못 함. 시작 월 모름(2011년). 최근 음반은 Accentus(메이저 아님),https://en.wikipedia.org/wiki/Clara-Jumi_Kang,medium,claude
+구스타보 히메노,5,룩셈부르크 필하모닉 with 한재민 [서울],구스타보 히메노,conductor,,,,,,,,,,high,claude
+김서현,5,구미 월드오케스트라 시리즈: WDR쾰른방송오케스트라 내한 공연 [구미],김서현,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+다니엘 로자코비치,5,"클래시컬 브릿지 국제 음악 페스티벌, 라흐마니노프 인터내셔널 오케스트라 (06.11)",다니엘 로자코비치,soloist,Warner Classics,exclusive,202404,,,,,2016~2024년은 Deutsche Grammophon 전속,https://thestrad.com/news/violinist-daniel-lozakovich-signs-to-warner-classics/17934.article,high,claude
+다비트 라일란트,5,프랑스 메츠 국립오케스트라 내한공연 [익산],다비트 라일란트,conductor,,,,,,,,,,high,claude
+라하브 샤니,5,라하브 샤니 & 뮌헨 필하모닉 (05.05),라하브 샤니,conductor,,,,,,,,,,high,claude
+레이 첸,5,블라디미르 유롭스키 & 베를린 방송교향악단,레이 첸,soloist,Decca,exclusive,201701,퀸 엘리자베스,1,200905,https://en.wikipedia.org/wiki/Queen_Elisabeth_Competition,2025년까지 유지됐는지는 확인 못 함,https://www.gramophone.co.uk/classical-music-news/ray-chen-signs-to-decca-classics,medium,claude
+르노 카퓌송,5,"명연주시리즈, 르노 카퓌송 & 스위스 로잔 챔버 오케스트라 [대구]",르노 카퓌송,soloist,Deutsche Grammophon,exclusive,202209,,,,,"로잔 체임버에서는 지휘 겸 협연. ""파트너십"" 계약으로 발표. 그 전에는 Erato(Warner) 전속",https://gramophone.co.uk/articles/renaud-capucon-moves-to-deutsche-grammophon,medium,claude
+백혜선,5,백혜선 X 벨기에국립오케스트라 내한공연 [공주],백혜선,soloist,,unknown,,차이콥스키,3,199406,https://en.wikipedia.org/wiki/International_Tchaikovsky_Competition,음반사 확인 못 함. 1994년 차이콥스키는 1위 없는 공동 3위. 월은 확인 못 함,,low,claude
+사카리 오라모,5,사카리 오라모 & BBC 심포니 오케스트라 with 손열음 [부산],사카리 오라모,conductor,,,,,,,,,,high,claude
+신지아,5,뮌헨 체임버 오케스트라 내한공연 [울산],신지아,soloist,,unknown,,퀸 엘리자베스,3,201205,https://en.wikipedia.org/wiki/Queen_Elisabeth_Competition,음반사 확인 못 함. 콩쿠르 기록은 옛 이름 신현수(Hyun Su Shin),,low,claude
+안토니 헤르무스,5,백혜선 X 벨기에국립오케스트라 내한공연 [공주],안토니 헤르무스,conductor,,,,,,,,,,high,claude
+야쿠프 흐루샤,5,밤베르크 심포니,야쿠프 흐루샤,conductor,,,,,,,,,,high,claude
+올렉산드라 진첸코,5,우크라이나 유니온 챔버 오케스트라 내한공연: 희망의 울림 콘서트 [안동],올렉산드라 진첸코,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+윤홍천,5,뮌헨 체임버 오케스트라 내한공연 [울산],윤홍천,soloist,,none,,,,,,주로 Oehms로 기억함. 검색으로 확인하지 않음,,low,claude
+크리스티안 틸레만,5,크리스티안 틸레만 & 베를린 슈타츠카펠레 [롯데콘서트홀],크리스티안 틸레만,conductor,,,,,,,,,,high,claude
+클라라 주미 강,5,파보 예르비 & 도이치 캄머필하모닉 (violin 클라라 주미 강),강주미,soloist,Decca,album,201101,,,,,음반은 냈지만 전속 계약은 확인 못 함. 시작 월 모름(2011년). 최근 음반은 Accentus(메이저 아님),https://en.wikipedia.org/wiki/Clara-Jumi_Kang,medium,claude
+키릴 페트렌코,5,키릴 페트렌코 & 베를린 필하모닉 (11.11),키릴 페트렌코,conductor,,,,,,,,,,high,claude
+피에타리 잉키넨,5,도이치방송오케스트라 with 손열음 [세종],피에타리 잉키넨,conductor,,,,,,,,,,high,claude
+다니엘 기글베르거,4,뮌헨 체임버 오케스트라 내한공연 [울산],다니엘 기글베르거,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+데이비드 브뤼세-랄리,4,스위스 취리히 유스 심포니 오케스트라 내한 공연,데이비드 브뤼세-랄리,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+라파엘 파야레,4,몬트리올 심포니 오케스트라 내한공연 with 선우예권,라파엘 파야레,conductor,,,,,,,,,,high,claude
+마린 알솝,4,필라델피아 오케스트라 마린 알솝 & 임윤찬 [인천],마린 알솝,conductor,,,,,,,,,,high,claude
+발보나 나쿠,4,신년 음악회: 비엔나 바로크 오케스트라 [창원],발보나 나쿠,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+브루스 리우,4,"재개관기념 명품시리즈 Ⅲ, 장한나, 브루스 리우 & 빈 심포니",브루스 리우,soloist,Deutsche Grammophon,exclusive,202203,쇼팽,1,202110,https://en.wikipedia.org/wiki/International_Chopin_Piano_Competition,,https://www.deutschegrammophon.com/en/artists/bruce-liu/news/deutsche-grammophon-signs-bruce-liu-on-world-piano-day-265967,high,claude
+사무엘 마리뇨,4,베르사유 궁전 왕립 오페라 오케스트라 내한 공연,사무엘 마리뇨,singer,,,,,,,,,,high,claude
+사이먼 래틀,4,사이먼 래틀 경 & 바이에른 방송교향악단 (11.20),사이먼 래틀,conductor,,,,,,,,,,high,claude
+세묜 비치코프,4,체코 필하모닉,세묜 비치코프,conductor,,,,,,,,,,high,claude
+손민수,4,손민수 & 슬로베니안 필하모닉,손민수,soloist,Sony Classical,album,202009,,,,,베토벤 소나타 전집(9CD),https://www.yes24.com/Product/Goods/91922286,high,claude
+안드리스 포가,4,"낙동아트센터 개관 페스티벌, 쾰른 (WDR) 방송오케스트라 내한공연 [부산]",안드리스 포가,conductor,,,,,,,,,,high,claude
+예핌 브론프만,4,로열 콘세르트헤바우 오케스트라,예핌 브론프만,soloist,Sony Classical,album,,,,,,1990년대 Sony 전속. 최근 음반은 다른 음반사. 시작일 모름,https://www.qobuz.com/ca-en/interpreter/yefim-bronfman/51208,medium,claude
+요하네스 빌트너,4,"빈 요한 슈트라우스 오케스트라, 신년음악회 [강릉]",요하네스 빌트너,conductor,,,,,,,,,,high,claude
+이반 피셔,4,부다페스트 페스티벌 오케스트라 & 조성진 초청공연,이반 피셔,conductor,,,,,,,,,,high,claude
+이진상,4,"명연주시리즈, 르노 카퓌송 & 스위스 로잔 챔버 오케스트라 [대구]",이진상,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+임동혁,4,장한나 & 트론헤임 심포니 오케스트라,임동혁,soloist,Warner Classics,album,200101,쇼팽,3,200510,https://en.wikipedia.org/wiki/International_Chopin_Piano_Competition,2001년 EMI(지금의 Warner) 데뷔. 2019년 전속 여부 확인 못 함. 쇼팽은 공동 3위(2위 없음),https://classical.music.apple.com/us/artist/1049582128,medium,claude
+임지영,4,브레멘 필하모닉 오케스트라 초청 내한공연 [부산],임지영,soloist,Warner Classics,album,201707,퀸 엘리자베스,1,201505,https://en.wikipedia.org/wiki/Queen_Elisabeth_Competition,음반은 냈지만 전속 계약은 확인 못 함,https://www.warnerclassics.com/release/mozart-beethoven-violin-sonatas,medium,claude
+정시만,4,베르사유 궁전 왕립 오페라 오케스트라 내한 공연,정시만,singer,,,,,,,,,,high,claude
+조수미,4,카타르 필하모닉 오케스트라 초청공연 with 조수미,조수미,singer,,,,,,,,'조수경'은 오타로 보임(공연 제목은 조수미),,high,claude
+크리스티안 마첼라루,4,프랑스 국립 오케스트라 내한공연 (04.30) [서울],크리스티안 마첼라루,conductor,,,,,,,,,,high,claude
+토마스 손더가드,4,덴마크 로열 오케스트라 & 선우예권 [대전],토마스 손더가드,conductor,,,,,,,,,,high,claude
+투간 소키에프,4,빈 필하모닉 내한공연 (11.7),투간 소키에프,conductor,,,,,,,,,,high,claude
+한수진,4,잉글리시 체임버 오케스트라 with 한수진 [통영],한수진,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+휴 커팅,4,베르사유 궁전 왕립 오페라 오케스트라 내한 공연,휴 커팅,singer,,,,,,,,,,high,claude
+힐러리 한,4,"Last Night of the Proms, BBC 스코틀랜드 심포니 오케스트라 & 힐러리 한, 김태한",힐러리 한,soloist,Deutsche Grammophon,exclusive,200301,,,,,시작 월 모름(2003년 첫 음반),https://en.wikipedia.org/wiki/Hilary_Hahn,medium,claude
+강민석,3,우즈베키스탄 국립 심포니 오케스트라 열린클래식 음악회 [김제],강민석,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+구스타보 두다멜,3,구스타보 두다멜&LA필하모닉 오케스트라,구스타보 두다멜,conductor,,,,,,,,,,high,claude
+다니엘 라이스킨,3,슬로박 필하모닉 오케스트라 내한공연 with 선우예권 [울산],다니엘 라이스킨,conductor,,,,,,,,,,high,claude
+다비드 라일란트,3,프랑스 메츠 국립오케스트라 내한공연,다비트 라일란트,conductor,,,,,,,,,,high,claude
+데니스 러셀 데이비스,3,체코 브르노필하모닉오케스트라 내한공연 [안동],데니스 러셀 데이비스,conductor,,,,,,,,,,high,claude
+로베르토 곤잘레스 몬하스,3,"2023월드오케스트라페스티벌, 홍콩필하모닉오케스트라 [대구]",로베르토 곤잘레스 몬하스,conductor,,,,,,,,,,high,claude
+로베르토 곤잘레스-몬하스,3,양인모 & 잘츠부르크 모차르테움 오케스트라 [서울 서초구],로베르토 곤잘레스 몬하스,conductor,,,,,,,,,,high,claude
+루카스 본드라첵,3,야나첵 필하모닉 오케스트라 내한공연,루카스 본드라첵,soloist,,none,,퀸 엘리자베스,1,201605,https://en.wikipedia.org/wiki/Queen_Elisabeth_Competition,Supraphon 등,https://supraphon.com/articles/455-lukas-vondracek,medium,claude
+리오 쿠오크만,3,"리오 쿠오크만, 선우예권 & 홍콩필하모닉오케스트라",리오 쿠오크만,conductor,,,,,,,,,,high,claude
+리카르도 무티,3,빈 필하모닉 & 리카르도 무티,리카르도 무티,conductor,,,,,,,,,,high,claude
+막시밀리안 슈미트,3,"프라이부르크 바로크 오케스트라, 마태 수난곡",막시밀리안 슈미트,singer,,,,,,,,,,high,claude
+막심 에멜리아니체프,3,선우예권 with 오케스트라 드 챔버 드 파리 [춘천],막심 에멜리아니체프,conductor,,,,,,,,,,high,claude
+백건우,3,러시아 국립 스베틀라노프 심포니 & 백건우 [수원],백건우,soloist,Deutsche Grammophon,album,,,,,,음반은 냈지만 전속 계약은 확인 못 함. Decca 음반도 있음,https://www.munhwa.com/article/11125417,medium,claude
+블라디미르 유롭스키,3,블라디미르 유롭스키 & 베를린 방송교향악단,블라디미르 유롭스키,conductor,,,,,,,,런던 필 2023년 [부천] 1건은 소개에만 나온 것으로 보임(그 공연은 가드너 지휘),,high,claude
+사이먼 래틀 경,3,사이먼 래틀 경 & 바이에른 방송교향악단 (11.21),사이먼 래틀,conductor,,,,,,,,,,high,claude
+산드로 쿠투렐로,3,비엔나 왈츠 오케스트라,산드로 쿠투렐로,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+아담 피셔,3,모차르테움 오케스트라 내한 초청 공연 [경기 광주],아담 피셔,conductor,,,,,,,,,,high,claude
+아우구스틴 하델리히,3,루체른 심포니,아우구스틴 하델리히,soloist,Warner Classics,exclusive,201712,,,,,,https://theviolinchannel.com/?p=70278,high,claude
+안드레아스 볼프,3,"프라이부르크 바로크 오케스트라, 마태 수난곡",안드레아스 볼프,singer,,,,,,,,,,high,claude
+양성원,3,"BAC 프라임클래식, 프랑스 오베르뉴론알프 국립 오케스트라",양성원,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+에사페카 살로넨,3,에사페카 살로넨 & 뉴욕 필하모닉 Ⅱ,에사페카 살로넨,conductor,,,,,,,,,,high,claude
+올라리 엘츠,3,에스토니아 국립 오케스트라 with 선우예권,올라리 엘츠,conductor,,,,,,,,,,high,claude
+올리비에 베르네,3,프랑스 메츠 국립오케스트라 내한공연 [익산],올리비에 베르네,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+욘 스토르고르스,3,욘 스토르고르스 & BBC 필하모닉 (협연: 김봄소리),욘 스토르고르스,conductor,,,,,,,,,,high,claude
+이경선,3,독일 슈투트가르트 필하모닉 오케스트라 첫 내한공연,이경선,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+임선혜,3,"르네 야콥스와 B'Rock 오케스트라, 헨델의 오라토리오: 시간과 깨달음의 승리",임선혜,singer,,,,,,,,,,high,claude
+임현재,3,"월드 오케스트라 페스티벌, 임현재 & 만토바 챔버 오케스트라 [대구]",임현재,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+카테리나 카스페르,3,"르네 야콥스와 B'Rock 오케스트라, 헨델의 오라토리오: 시간과 깨달음의 승리",카테리나 카스퍼,singer,,,,,,,,,,high,claude
+크리스티안 테츨라프,3,런던 필하모닉,크리스티안 테츨라프,soloist,Warner Classics,album,199101,,,,,Virgin Classics(지금의 Warner) 음반. 2013년부터 Ondine. 시작 월 모름,https://www.qobuz.com/us-en/interpreter/christian-tetzlaff/36208/page/2,medium,claude
+황성훈,3,우크라이나 이바노프랭키 필하모니 챔버 오케스트라 초청 음악회,황성훈,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+Lang Lang,2,빈 필하모닉 내한공연 (11.7),랑랑,soloist,Deutsche Grammophon,exclusive,201702,,,,,"2017년 복귀 계약. 기사에 ""전속""이라는 말은 없음",https://gramophone.co.uk/articles/lang-lang-returns-to-universal-music-group,medium,claude
+강소연,2,독일 슈투트가르트 필하모닉 오케스트라 첫 내한공연,강소연,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+강형규,2,ACI 신년음악회: 빈 슈트라우스 페스티벌 오케스트라 [인천],강형규,singer,,,,,,,,,,high,claude
+고티에 카퓌송,2,미하일 플레트네프& 고티에 카퓌송 & 라흐마니노프 인터네셔널 오케스트라 [대구],고티에 카퓌송,soloist,Warner Classics,exclusive,,,,,,Erato(Warner 산하) 전속. 시작일 모름,https://warnerclassics.com/artist/gautier-capucon,high,claude
+김영근,2,"금정문화회관 국제교류음악제, 우크라이나 유니온 챔버 오케스트라 초청 음악회 [부산 금정]",김영근,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김은혜,2,우즈베키스탄 국립 심포니 오케스트라 열린클래식 음악회 [김제],김은혜,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김응수,2,대구콘서트하우스 특별음악회: 광저우 심포니 오케스트라 [대구],김응수,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+김종완,2,우크라이나 평화기원 체르니우치 챔버 필하모니 오케스트라 초청 콘서트,김종완,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+노태철,2,모스크바 국립 심포니 오케스트라 나눔 초청공연,노태철,conductor,,,,,,,,,,high,claude
+니콜라이 루간스키,2,정명훈 & 라 스칼라 필하모닉 with 니콜라이 루간스키,니콜라이 루간스키,soloist,,none,,차이콥스키,2,199406,https://en.wikipedia.org/wiki/International_Tchaikovsky_Competition,주로 harmonia mundi로 기억함. 검색으로 확인하지 않음. 1994년 차이콥스키는 1위 없는 2위. 월은 확인 못 함,,low,claude
+다니엘 뮐러-쇼트,2,구미 월드오케스트라 시리즈: WDR쾰른방송오케스트라 내한 공연 [구미],다니엘 뮐러쇼트,soloist,,none,,,,,,주로 Orfeo로 기억함. 검색으로 확인하지 않음,,low,claude
+드레스덴 슈타츠카펠레,2,정명훈 & 드레스덴 슈타츠카펠레,드레스덴 슈타츠카펠레,other,,,,,,,,사람이 아니라 악단 이름,,high,claude
+라라 쿠스트리히,2,라 필하모니카 첫 내한공연 [경기 광주],라라 쿠스트리히,other,,,,,,,,악단 단원으로 추정,,medium,claude
+라이언 위글스워스,2,"First Night of the Proms, BBC 스코틀랜드 심포니 오케스트라 & 한재민",라이언 위글스워스,conductor,,,,,,,,,,high,claude
+라파엘 누스바우머,2,스위스 취리히 유스 심포니 오케스트라 내한공연 [안성],라파엘 누스바우머,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+라파우 블레하츠,2,"예술의전당 교향악축제, 베르비에 페스티벌 체임버 오케스트라 (04.07)",라파우 블레하츠,soloist,Deutsche Grammophon,exclusive,200605,쇼팽,1,200510,https://en.wikipedia.org/wiki/International_Chopin_Piano_Competition,2006년 계약은 5년짜리. 이후에도 DG에서 계속 음반(2023년),https://en.wikipedia.org/wiki/Rafa%C5%82_Blechacz,medium,claude
+레오스 스바로프스키,2,"월드 오케스트라 시리즈, 야나첵 필하모닉 오케스트라",레오스 스바로프스키,conductor,,,,,,,,,,high,claude
+루시 니코프,2,강원영동CBS 비엔나바로크 오케스트라 내한공연,루시 니코프,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+르네 야콥스,2,"르네 야콥스와 B'Rock 오케스트라, 헨델의 오라토리오: 시간과 깨달음의 승리",르네 야콥스,conductor,,,,,,,,,,high,claude
+마르셀 요하네스 키츠,2,파보 예르비 & 에스토니안 페스티벌 오케스트라,마르셀 요하네스 키츠,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+마르코 레토냐,2,"한경arte 더클래식, 브레멘필하모닉 내한공연",마르코 레토냐,conductor,,,,,,,,,,high,claude
+마리아 두에냐스,2,구스타보 히메노 & 룩셈부르크 필하모닉,마리아 두에냐스,soloist,Deutsche Grammophon,exclusive,202209,,,,,,https://thestrad.com/news/19-year-old-violinist-maria-duenas-signs-with-deutsche-grammophon/15499.article,high,claude
+미하일 플레트네프,2,미하일 플레트네프& 고티에 카퓌송 & 라흐마니노프 인터네셔널 오케스트라 [대구],미하일 플레트네프,conductor,,,,,,,,악기 연주자이기도 하지만 이 데이터에서는 지휘자로 봄,,high,claude
+바르바라 로디오,2,라 필하모니카 첫 내한공연 [경기 광주],바르바라 로디오,other,,,,,,,,악단 단원으로 추정,,medium,claude
+박현진,2,"제22회 대한민국-우크라이나 국제교류음악제, 우크라이나 유니온 챔버 오케스트라 초청 공연: 우크라이나 평화 기원 콘서트 [부산]",박현진,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+발레리 게르기예프,2,발레리 게르기예프 & 마린스키 오케스트라,발레리 게르기예프,conductor,,,,,,,,,,high,claude
+소피 데르보,2,라 필하모니카 첫 내한공연 [경기 광주],소피 데르보,other,,,,,,,,악단 단원으로 추정,,medium,claude
+송일도,2,"정명훈 & 라 페니체 오케스트라, 라 트라비아타",송일도,singer,,,,,,,,,,high,claude
+아델라 프라시네아누-모리슨,2,라 필하모니카 첫 내한공연 [경기 광주],아델라 프라시네아누-모리슨,other,,,,,,,,악단 단원으로 추정,,medium,claude
+아엘렌 파울라모제,2,한오수교130주년기념 비엔나바로크오케스트라 내한공연,아엘렌 파울라모제,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+아지즈 쇼카키모프,2,프랑스 스트라스부르 국립 오케스트라 with 손열음,아지즈 쇼하키모프,conductor,,,,,,,,,,high,claude
+안나 그루흐만,2,라 필하모니카 첫 내한공연 [경기 광주],안나 그루흐만,other,,,,,,,,악단 단원으로 추정,,medium,claude
+안드레스 오로즈코 에스트라다,2,한오수교 130주년 기념 빈 심포니 내한공연 [부산],안드레스 오로스코 에스트라다,conductor,,,,,,,,,,high,claude
+안드레아 괴치,2,라 필하모니카 첫 내한공연 [경기 광주],안드레아 괴치,other,,,,,,,,악단 단원으로 추정,,medium,claude
+안제이 보레이코,2,바르샤바 필하모닉 오케스트라,안제이 보레이코,conductor,,,,,,,,,,high,claude
+안토니오 파파노,2,안토니오 파파노 & 런던 심포니 오케스트라 [대전],안토니오 파파노,conductor,,,,,,,,,,high,claude
+알렉산더 멜니코프,2,테오도르 쿠렌치스 & 유토피아 오케스트라 (11.18),알렉산더 멜니코프,soloist,,none,,,,,,주로 harmonia mundi(메이저 아님),https://www.salzburgerfestspiele.at/en/a/alexander-melnikov,medium,claude
+알렉산더 셸리,2,캐나다 국립 아트센터 오케스트라 with 손열음 [부산],알렉산더 셸리,conductor,,,,,,,,,,high,claude
+앨런 길버트,2,앨런 길버트 & NDR 엘프필하모니 오케스트라,앨런 길버트,conductor,,,,,,,,,,high,claude
+야니크 데부스,2,"통영국제음악제, 프라이부르크 바로크 오케스트라의 마태수난곡",야니크 데부스,singer,,,,,,,,,,high,claude
+야닉 네제 세갱,2,메트로폴리탄 오페라 오케스트라,야닉 네제 세갱,conductor,,,,,,,,,,high,claude
+엘리아후 인발,2,타이베이 심포니 오케스트라 with 백건우 [통영],엘리아후 인발,conductor,,,,,,,,,,high,claude
+요하네스 빌드너,2,"ACI 신년음악회, 비엔나 요한 슈트라우스 오케스트라",요하네스 빌트너,conductor,,,,,,,,,,high,claude
+우르줄라 벡스,2,라 필하모니카 첫 내한공연 [경기 광주],우르줄라 벡스,other,,,,,,,,악단 단원으로 추정,,medium,claude
+윌슨 응,2,카타르 필하모닉 오케스트라 초청공연 with 조수미,윌슨 응,conductor,,,,,,,,,,high,claude
+유자 왕,2,"런던 심포니 오케스트라, 안토니오 파파노 & 유자 왕",유자 왕,soloist,Deutsche Grammophon,exclusive,200901,,,,,,https://www.deutschegrammophon.com/en/artists/yujawang/biography,high,claude
+유자왕,2,안토니오 파파노 & 런던 심포니 오케스트라 with 유자 왕 [경기 광주],유자 왕,soloist,Deutsche Grammophon,exclusive,200901,,,,,,https://www.deutschegrammophon.com/en/artists/yujawang/biography,high,claude
+유진 아메스만,2,제2회 비엔나 바로크 오케스트라 내한 공연 [서울],유진 아메스만,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+유카-페카 사라스테,2,양인모 & 헬싱키 필하모닉 오케스트라 [대전],유카페카 사라스테,conductor,,,,,,,,,,high,claude
+율리아 피셔,2,율리아 피셔 & 드레스덴 필하모닉,율리아 피셔,soloist,Decca,album,200801,,,,,"2008년부터 Decca 전속, 2017년부터 자기 플랫폼. 시작 월 모름",https://cso.org/experience/article/22632/violinist-julia-fischer-launches-the-online-j,high,claude
+이나래,2,우크라이나 유니온 챔버 오케스트라 내한공연: 희망의 울림 콘서트 [안동],이나래,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+이영철,2,마드리드 솔로이스츠 챔버 오케스트라 내한공연,이영철,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+재닌 얀센,2,클라우스 메켈레 & 오슬로 필하모닉,재닌 얀센,soloist,Decca,exclusive,,,,,,Decca에서 계속 음반(2024년 포함). 전속 문구와 시작일은 확인 못 함,https://deccaclassics.com/en/artists/janinejansen,medium,claude
+재커리 와일더,2,"프라이부르크 바로크 오케스트라, 마태 수난곡",재커리 와일더,singer,,,,,,,,,,high,claude
+조나단 노트,2,스위스 로망드 오케스트라,조나단 노트,conductor,,,,,,,,,,high,claude
+조슈아 벨,2,앨런 길버트 & NDR 엘프필하모니 오케스트라,조슈아 벨,soloist,Sony Classical,exclusive,,,,,,시작일 모름,https://joshuabell.com/,high,claude
+조야 페트로바,2,신년음악회: 비엔나 왈츠 오케스트라,조야 페트로바,singer,,,,,,,,성악가로 추정,,medium,claude
+진윤희,2,"찾아가는 힐링콘서트, 우크라이나 유니온 챔버 오케스트라 초청 음악회 [제천]",진윤희,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+카키 솔롬니쉬빌리,2,손민수 & 슬로베니안 필하모닉,카키 솔롬니쉬빌리,conductor,,,,,,,,,,high,claude
+카테리나 카스퍼,2,"프라이부르크 바로크 오케스트라, 마태 수난곡",카테리나 카스퍼,singer,,,,,,,,,,high,claude
+케빈 존 에두제이,2,뮌헨 심포니 오케스트라 [오산],케빈 존 에두제이,conductor,,,,,,,,,,high,claude
+키릴 카라비츠,2,김선욱 & 유럽 챔버 오케스트라 (11.05),키릴 카라비츠,conductor,,,,,,,,,,high,claude
+테오도르 쿠렌치스,2,테오도르 쿠렌치스 & 유토피아 오케스트라 (11.18),테오도르 쿠렌치스,conductor,,,,,,,,,,high,claude
+토마시 브라우너,2,프라하 심포니 오케스트라,토마시 브라우너,conductor,,,,,,,,,,high,claude
+페데리코 코르테제,2,하버드 래드클리프 오케스트라 내한공연,페데리코 코르테제,conductor,,,,,,,,,,high,claude
+페트르 포펠카,2,빈 심포니 내한공연 (05.26),페트르 포펠카,conductor,,,,,,,,,,high,claude
+폴 피기에,2,"르네 야콥스와 B'Rock 오케스트라, 헨델의 오라토리오: 시간과 깨달음의 승리",폴 피기에,singer,,,,,,,,,,high,claude
+프란체스코 코르티,2,"통영국제음악제, 프라이부르크 바로크 오케스트라 with 앙투안 타메스티",프란체스코 코르티,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+프리훗코 안젤라,2,우크라이나 평화기원 체르니우치 챔버 필하모니 오케스트라 초청 콘서트,프리훗코 안젤라,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+필리프 헤레베허,2,필리프 헤레베허 & 샹젤리제 오케스트라,필리프 헤레베허,conductor,,,,,,,,,,high,claude
+필립 자루스키,2,"프라이부르크 바로크 오케스트라, 마태 수난곡",필리프 자루스키,singer,,,,,,,,,,high,claude
+황이,2,대구콘서트하우스 특별음악회: 광저우 심포니 오케스트라 [대구],황이,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+후지타 마오,2,체코 필하모닉,후지타 마오,soloist,Sony Classical,exclusive,202111,차이콥스키,2,201906,https://en.wikipedia.org/wiki/International_Tchaikovsky_Competition,차이콥스키는 공동 2위,https://www.salzburgerfestspiele.at/en/a/mao-fujita,high,claude
+R.Zulkhaya,1,"한.우즈벡 문화교류 시리즈1, 우즈베키스탄 국립 심포니 오케스트라",R.Zulkhaya,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+가보르 터카치-너지,1,"예술의전당 교향악축제, 베르비에 페스티벌 체임버 오케스트라 (04.07)",가보르 터카치-너지,conductor,,,,,,,,,,high,claude
+강민승,1,"제22회 대한민국-우크라이나 국제교류음악제, 우크라이나 유니온 챔버 오케스트라 초청 공연: 우크라이나 평화 기원 콘서트 [부산]",강민승,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+강혜정,1,ACI 신년음악회: 빈 슈트라우스 페스티벌 오케스트라 [인천],강혜정,singer,,,,,,,,,,high,claude
+권나경,1,마드리드 솔로이스츠 챔버 오케스트라 내한공연,권나경,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+권성은,1,우크라이나 이바노프랭키 필하모니 챔버 오케스트라 초청 음악회,권성은,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+기윰 실렘,1,"제21회 평창대관령음악제, Concert #7: 프랑스 오베르뉴론알프 국립 오케스트라",기윰 실렘,soloist,,unknown,,,,,,악단 단원이 협연한 것으로 추정. 음반사 확인 못 함,,low,claude
+길 데 갈베스,1,"스페니쉬 스트링 오케스트라, 콘체르토 말라가 [수원]",길 데 갈베스,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+김경진,1,우크라이나 유니온 챔버 오케스트라 초청 공연: 희망의 울림 [울산],김경진,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김계희,1,"마카오 오케스트라, 리오 쿠오크만 & 김계희 [성남]",김계희,soloist,,unknown,,차이콥스키,1,202306,https://en.wikipedia.org/wiki/International_Tchaikovsky_Competition,음반사 확인 못 함,,low,claude
+김기량,1,이바노프랭키 필하모니 쳄버오케스트라 초청음악회,김기량,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김동원,1,CSUSB 오케스트라 첫 내한공연,김동원,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김동현,1,"월드오케스트라시리즈, 김동현 & 스위스 취리히 유스 오케스트라",김동현,soloist,,unknown,,차이콥스키,3,201906,https://en.wikipedia.org/wiki/International_Tchaikovsky_Competition,음반사 확인 못 함,,low,claude
+김버들,1,"우즈베키스탄 국립 챔버 필하모닉 오케스트라 내한공연, 클래식 & 락 심포니 [대구]",김버들,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김범수,1,프란츠리스트체임버오케스트라 내한공연,김범수,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김수인,1,"홍콩위크, 홍콩 차이니즈 오케스트라",김수인,singer,,,,,,,,성악가로 추정,,medium,claude
+김유빈,1,"통영국제음악제, 베르비에 페스티벌 체임버 오케스트라 with 니콜라스 알트슈태트 & 김유빈",김유빈,soloist,Sony Classical,album,202408,,,,,음반은 냈지만 전속 계약은 확인 못 함,https://cm.asiae.co.kr/en/article/2024081116510200979,medium,claude
+김재일,1,"정명훈 & 라 페니체 오케스트라, 라 트라비아타",김재일,singer,,,,,,,,성악가로 추정,,medium,claude
+김정미,1,정명훈 & 도쿄필하모닉 내한공연,김정미,singer,,,,,,,,,,high,claude
+김정아,1,"우즈베키스탄 국립 챔버 필하모닉 오케스트라 내한공연, 클래식 & 락 심포니 [대구]",김정아,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김준연,1,"금정문화회관 국제교류음악제, 우크라이나 유니온 챔버 오케스트라 초청 음악회 [부산 금정]",김준연,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김준현,1,우크라이나 유니온 챔버 오케스트라: 영혼의 울림 [부산],김준현,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김지민,1,마드리드 솔로이스츠 챔버 오케스트라 내한공연,김지민,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김지혜,1,우크라이나 유니온 챔버 오케스트라 초청 공연: 희망의 울림 [울산],김지혜,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김철준,1,"정명훈 & 라 페니체 오케스트라, 라 트라비아타",김철준,singer,,,,,,,,성악가로 추정,,medium,claude
+김태한,1,"Last Night of the Proms, BBC 스코틀랜드 심포니 오케스트라 & 힐러리 한, 김태한",김태한,singer,,,,,,,,,,high,claude
+김판주,1,우크라이나 유니온 쳄버 오케스트라 내한공연: 희망의 울림 콘서트 [안동],이판주,unknown,,,,,,,,"'김판주'와 같은 사람으로 추정(같은 악단, 같은 도시)",,low,claude
+김호섭,1,우즈베키스탄 국립 심포니 오케스트라 열린클래식 음악회 [김제],김호섭,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김홍기,1,"제21회 평창대관령음악제, 4색 콘서트: 튀르키예 대통령 심포니 오케스트라 & 피아니스트 김홍기 [춘천]",김홍기,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+김홍민,1,우크라이나 유니온 챔버 오케스트라 초청 공연: 희망의 울림 [울산],김홍민,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+김화라,1,뮌헨 심포니 오케스트라 [인천],김화라,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+나탄나엘 말누리,1,베르사유 궁전 왕립 오페라 오케스트라 솔리스트 내한 공연 [안동],나탄나엘 말누리,other,,,,,,,,악단 단원으로 추정,,medium,claude
+남주은,1,마드리드 솔로이스츠 챔버 오케스트라 내한공연,남주은,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+니콜라스 알트슈태트,1,"통영국제음악제, 베르비에 페스티벌 체임버 오케스트라 with 니콜라스 알트슈태트 & 김유빈",니콜라스 알트슈태트,soloist,,none,,,,,,주로 Alpha,https://en.wikipedia.org/wiki/Nicolas_Altstaedt,medium,claude
+니콜라스 크라우제,1,오케스트라챔버누벨유럽,니콜라스 크라우제,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+다니엘 뭘러쇼트,1,WDR쾰른방송오케스트라 [진주],다니엘 뮐러쇼트,soloist,,none,,,,,,주로 Orfeo로 기억함. 검색으로 확인하지 않음,,low,claude
+다니엘 뮐러쇼트,1,"BAC 클래식 시리즈, WDR 쾰른 방송 오케스트라 [부천]",다니엘 뮐러쇼트,soloist,,none,,,,,,주로 Orfeo로 기억함. 검색으로 확인하지 않음,,low,claude
+다니엘 뮐로-쇼트,1,"낙동아트센터 개관 페스티벌, 쾰른 (WDR) 방송오케스트라 내한공연 [부산]",다니엘 뮐러쇼트,soloist,,none,,,,,,주로 Orfeo로 기억함. 검색으로 확인하지 않음,,low,claude
+다니엘 하딩,1,다니엘 하딩 & 산타 체칠리아 오케스트라,다니엘 하딩,conductor,,,,,,,,,,high,claude
+다비데 알로냐,1,"제16회 부산마루국제음악제, 프롬나드콘서트 Ⅱ: 샤먼 필하모닉 오케스트라",다비데 알로냐,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+도널드 러니클스,1,드레스덴 필하모닉 & 제임스 에네스 [부천],도널드 러니클스,conductor,,,,,,,,,,high,claude
+드미트리 트시린,1,마드리드 솔로이스츠 챔버 오케스트라 내한공연,드미트리 트시린,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+라이어 호넥,1,빈 베를린 체임버 오케스트라와 함께하는 신년음악회 [제주],라이너 호넥,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+레오스 스바로브스키,1,야나첵 필하모닉 오케스트라 내한공연,레오스 스바로프스키,conductor,,,,,,,,,,high,claude
+레오시 스바로프스키,1,야나체크 필하모닉 오케스트라 [통영],레오스 스바로프스키,conductor,,,,,,,,,,high,claude
+레이첸,1,잘츠부르크 모차르테움 오케스트라 내한공연 [수원],레이 첸,soloist,Decca,exclusive,201701,퀸 엘리자베스,1,200905,https://en.wikipedia.org/wiki/Queen_Elisabeth_Competition,2025년까지 유지됐는지는 확인 못 함,https://www.gramophone.co.uk/classical-music-news/ray-chen-signs-to-decca-classics,medium,claude
+레이첼 포저,1,레이첼 포저 & 계몽시대 오케스트라,레이첼 포저,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+로라 미넨,1,제2회 비엔나 바로크 오케스트라 내한 공연 [서울],로라 미넨,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+로렌스 포스터,1,"로잔 체임버 오케스트라 with 르노 카퓌송, 한재민 & 이진상 [통영]",로렌스 포스터,other,,,,,,,,로잔 체임버의 역대 지휘자 소개로 보임. 이 공연 출연자가 아님,,medium,claude
+루시 루이스,1,CSUSB 오케스트라 첫 내한공연,루시 루이스,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+루시 크로,1,사이먼 래틀 경 & 바이에른 방송교향악단 (11.13),루시 크로,singer,,,,,,,,,,high,claude
+루실 돌라,1,"한국-프랑스 수교140주년 기념, 프랑스 메스 그랑테스트 국립 오케스트라 초청공연 [부산]",루실 돌라,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+루카 치알라,1,루카 치알라 솔로 오케스트라: 우아한 초대,루카 치알라,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+루카시 본드라체크,1,야나체크 필하모닉 오케스트라 [통영],루카스 본드라첵,soloist,,none,,퀸 엘리자베스,1,201605,https://en.wikipedia.org/wiki/Queen_Elisabeth_Competition,Supraphon 등,https://supraphon.com/articles/455-lukas-vondracek,medium,claude
+리제트 오로페사,1,메트로폴리탄 오페라 오케스트라,리제트 오로페사,singer,,,,,,,,,,high,claude
+리차드 폰치우스,1,아시아청년관현악단(AYO) 아시아 투어,리차드 폰치우스,conductor,,,,,,,,,,high,claude
+리처드 형기 주,1,"대만 내셔널 심포니 유스 오케스트라 부산 공연: 꿈의 공명, 환상의 랩소디",리처드 형기 주,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+마렉 야노프스키,1,쾰른 서독일 방송 교향악단 마렉 야노프스키 & 김선욱 [성남],마렉 야노프스키,conductor,,,,,,,,,,high,claude
+마르코레토냐,1,브레멘 필하모닉 오케스트라 초청 내한공연 [세종],마르코 레토냐,conductor,,,,,,,,,,high,claude
+마르쿠스 포슈너,1,한국-오스트리아 수교 130주년 기념: 브루크너 오케스트라 린츠 내한공연,마르쿠스 포슈너,conductor,,,,,,,,,,high,claude
+마리 브뢰유,1,ACI 신년음악회: 빈 슈트라우스 페스티벌 오케스트라 [인천],마리 브뢰유,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+마리아 마호스카,1,"부산마루국제음악제, 텔-아비브 솔로이스츠 오케스트라",마리아 마호스카,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+막심 벤게로프,1,"정명훈, 막심 벤게로프 & 도쿄 필하모닉 [부산]",막심 벤게로프,soloist,Warner Classics,album,199201,,,,,"1990년대 Teldec, 2000년부터 EMI 전속(둘 다 지금의 Warner). 2026년 현재 전속은 아닌 것으로 봄. 시작 월 모름",https://www.kennedy-center.org/artists/v/va-vn/maxim-vengerov2/,high,claude
+모혜경,1,"한.우즈벡 문화교류 시리즈1, 우즈베키스탄 국립 심포니 오케스트라",모혜경,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+문보하,1,스위스 취리히 유스 심포니 오케스트라 내한 공연,문보하,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+문현주,1,"정명훈 & 라 페니체 오케스트라, 라 트라비아타",문현주,singer,,,,,,,,성악가로 추정,,medium,claude
+미샤 마이스키,1,"월드 오케스트라 시리즈, 무직콜레기움 빈터투어",미샤 마이스키,soloist,Deutsche Grammophon,exclusive,198501,,,,,오래된 전속. 2019년에도 유지됐는지는 확인 못 함,https://classical.music.apple.com/us/artist/4317514,medium,claude
+미셸 베로프,1,애들레이드 심포니 오케스트라 with 미셸 베로프 [통영],미셸 베로프,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+미하엘 잔덜링,1,루체른 심포니 오케스트라 with 아우구스틴 하델리히 [통영],미하엘 잔데를링,conductor,,,,,,,,,,high,claude
+미하일 플레트네프 둥,1,"클래시컬 브릿지 국제 음악 페스티벌, 고티에 카퓌송, 엘렌 메르시에, 다니엘 로자코비치, 미하일 플레트네프 & 라흐마니노프 인터네셔널 오케스트라",미하일 플레트네프,conductor,,,,,,,,악기 연주자이기도 하지만 이 데이터에서는 지휘자로 봄,,high,claude
+바락 탈,1,"부산마루국제음악제, 텔-아비브 솔로이스츠 오케스트라",바락 탈,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+박경희,1,우크라이나 유니온 챔버 오케스트라 초청 음악회 [부산],박경희,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+박승주,1,정명훈 & 도쿄필하모닉 내한공연,박승주,singer,,,,,,,,성악가로 추정,,medium,claude
+박재홍,1,카타르 필하모닉 오케스트라 초청공연 with 박재홍,박재홍,soloist,Decca,album,202408,,,,,음반은 냈지만 전속 계약은 확인 못 함,https://v.daum.net/v/20240814172646053,medium,claude
+박종성,1,오케스트라챔버누벨유럽,박종성,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+박준호,1,"홍콩위크, 홍콩 차이니즈 오케스트라",박준호,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+발로나 나쿠,1,한오수교130주년기념 비엔나바로크오케스트라 내한공연,발보나 나쿠,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+배현희,1,우크라이나 유니온 챔버 오케스트라 초청 공연: 희망의 울림 [울산],배현희,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+백소영,1,우크라이나 유니온 챔버 오케스트라 초청 음악회 [부산],백소영,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+백주영,1,"월드오케스트라페스티벌, 알렉산더 리브라이히 & 신포니아 바르소비아 [대구]",백주영,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+베그조트 사디코프,1,우즈베키스탄 국립교향악단 초청 명품 클래식 열린음악회 [고창],베그조트 사디코프,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+베르나르도 히베이루,1,ACI 신년음악회: 빈 슈트라우스 페스티벌 오케스트라 [인천],베르나르도 히베이루,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+베스 테일러,1,구스타보 두다멜 & LA 필하모닉 오케스트라 Ⅰ,베스 테일러,singer,,,,,,,,,,high,claude
+빌리 뷔흘러,1,ACI 신년음악회: 빈 슈트라우스 페스티벌 오케스트라 [인천],빌리 뷔흘러,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+산투 마티아스 루발리,1,산투 마티아스 루발리 & 필하모니아 오케스트라 [서울],산투 마티아스 루발리,conductor,,,,,,,,,,high,claude
+샤흐노자 요쿠브조노바,1,우즈베키스탄 국립교향악단 초청 명품 클래식 열린음악회 [고창],샤흐노자 요쿠브조노바,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+서형민,1,부산국제음악제 메인콘서트 Ⅱ. 광저우심포니오케스트라,서형민,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+세르게이 리자노프,1,"제22회 대한민국-우크라이나 국제교류음악제, 우크라이나 유니온 챔버 오케스트라 초청 공연: 우크라이나 평화 기원 콘서트 [부산]",세르게이 리자노프,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+손녕현,1,마드리드 솔로이스츠 챔버 오케스트라 내한공연,손녕현,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+손호정,1,우크라이나 유니온 챔버 오케스트라 초청 음악회 [부산],손호정,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+송지아,1,"한.우즈벡 문화교류 시리즈1, 우즈베키스탄 국립 심포니 오케스트라",송지아,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+스티븐 윌리엄스 앤드류 맥웨이드,1,시드니 콘서바토리와 서울대학교 음악대학이 함께하는 관악 오케스트라 합동 연주회,스티븐 윌리엄스 앤드류 맥웨이드,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+시릴 메르시에,1,"제21회 평창대관령음악제, Concert #7: 프랑스 오베르뉴론알프 국립 오케스트라",시릴 메르시에,soloist,,unknown,,,,,,악단 단원이 협연한 것으로 추정. 음반사 확인 못 함,,low,claude
+시몬 칼리노프스키,1,베르사유 궁전 왕립 오페라 오케스트라 솔리스트 내한 공연 [안동],시몬 칼리노프스키,other,,,,,,,,악단 단원으로 추정,,medium,claude
+신선미,1,"찾아가는 힐링콘서트, 우크라이나 유니온 챔버 오케스트라 초청 음악회 [제천]",신선미,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+신성희,1,"정명훈 & 라 페니체 오케스트라, 라 트라비아타",신성희,singer,,,,,,,,성악가로 추정,,medium,claude
+신지화,1,CSUSB 오케스트라 첫 내한공연,신지화,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+심관섭,1,마드리드 솔로이스츠 챔버 오케스트라 내한공연,심관섭,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+심준호,1,클래식시리즈 2. 프랑스 오베르뉴론알프 국립 오케스트라 with 심준호,심준호,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+아나스타샤 코베키나,1,빈 심포니 내한공연 (05.25),아나스타샤 코베키나,soloist,Sony Classical,exclusive,202305,차이콥스키,3,201906,https://en.wikipedia.org/wiki/International_Tchaikovsky_Competition,,https://thestrad.com/news/cellist-anastasia-kobekina-signs-with-sony-classical/16518.article,high,claude
+아담피셔,1,잘츠부르크 모차르테움 오케스트라 내한공연 [수원],아담 피셔,conductor,,,,,,,,,,high,claude
+아드리안 프라바바,1,독일 슈투트가르트 필하모닉 오케스트라 첫 내한공연,아드리안 프라바바,conductor,,,,,,,,,,high,claude
+아드리안 프리바바,1,슈투트가르트 필하모닉 오케스트라 [대전],아드리안 프라바바,conductor,,,,,,,,,,high,claude
+아르망 티그라니얀,1,러시아 국립 스베틀라노프 심포니 & 백건우 [수원],아르망 티그라니얀,conductor,,,,,,,,,,high,claude
+아르맹 요르당,1,"로잔 체임버 오케스트라 with 르노 카퓌송, 한재민 & 이진상 [통영]",아르맹 요르당,other,,,,,,,,로잔 체임버의 역대 지휘자 소개로 보임. 이 공연 출연자가 아님,,medium,claude
+아멜렌 파울라모제,1,강원영동CBS 비엔나바로크 오케스트라 내한공연,아엘렌 파울라모제,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+아지즈 쇼하키모프,1,스트라스부르필하모닉오케스트라 내한공연 [서울],아지즈 쇼하키모프,conductor,,,,,,,,,,high,claude
+아크촐 멜데베코프,1,우즈베키스탄 국립 심포니 오케스트라 초청 오페라 갈라콘서트 [김천],아크촐 멜데베코프,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+아키벡 피야조프,1,우즈베키스탄 국립 심포니 오케스트라 초청 오페라 갈라콘서트 [김천],아키벡 피야조프,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+악졸 멜데베코비치 멜데베코프,1,우즈베키스탄 국립교향악단 초청 명품 클래식 열린음악회 [고창],아크촐 멜데베코프,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+안대현,1,"정명훈 & 라 페니체 오케스트라, 라 트라비아타",안대현,singer,,,,,,,,성악가로 추정,,medium,claude
+안드라스 쉬프,1,안드라스 쉬프 & 카펠라 안드레아 바르카 오케스트라 [인천],안드라스 쉬프,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+안드레스 오로스코 에스트라다,1,"월드 오케스트라 시리즈, 빈 심포니 오케스트라",안드레스 오로스코 에스트라다,conductor,,,,,,,,,,high,claude
+안드레스 포가,1,구미 월드오케스트라 시리즈: WDR쾰른방송오케스트라 내한 공연 [구미],안드리스 포가,conductor,,,,,,,,,,high,claude
+안토니 비트,1,제19회 쇼팽 국제 피아노 콩쿠르 위너스 갈라 콘서트 with 바르샤바 필하모닉,안토니 비트,conductor,,,,,,,,,,high,claude
+안토니오 파파노 경,1,"런던 심포니 오케스트라, 안토니오 파파노 & 유자 왕",안토니오 파파노,conductor,,,,,,,,,,high,claude
+안토니오 파파노경,1,안토니오 파파노 경 & 런던 심포니,안토니오 파파노,conductor,,,,,,,,,,high,claude
+알렉산더 리브리이히,1,"월드오케스트라페스티벌, 알렉산더 리브라이히 & 신포니아 바르소비아 [대구]",알렉산더 리브리이히,conductor,,,,,,,,,,high,claude
+알렉산더 셀리,1,캐나다 국립 아트센터 오케스트라 with 손열음,알렉산더 셸리,conductor,,,,,,,,,,high,claude
+앙투안 타메스티,1,"통영국제음악제, 프라이부르크 바로크 오케스트라 with 앙투안 타메스티",앙투안 타메스티,soloist,,none,,,,,,주로 harmonia mundi로 기억함. 검색으로 확인하지 않음,,low,claude
+야니크 네제 세갱,1,필라델피아 오케스트라,야닉 네제 세갱,conductor,,,,,,,,,,high,claude
+야닉 데부스,1,"프라이부르크 바로크 오케스트라, 마태 수난곡",야니크 데부스,singer,,,,,,,,,,high,claude
+야스미나 오마르문,1,우즈베키스탄 국립교향악단 초청 명품 클래식 열린음악회 [고창],야스미나 오마르문,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+양성식,1,프란츠 리스트 체임버 오케스트라 내한공연 [서울 영등포],양성식,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+양욱진,1,우크라이나 이바노프랭키 필하모니 챔버 오케스트라 초청 음악회,양욱진,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+에릭 루,1,제19회 쇼팽 국제 피아노 콩쿠르 위너스 갈라 콘서트 with 바르샤바 필하모닉,에릭 루,soloist,Warner Classics,exclusive,201901,리즈,1,201809,https://en.wikipedia.org/wiki/Leeds_International_Piano_Competition,시작 월 모름(2019년). 2025년 쇼팽 콩쿠르도 우승(먼저 우승한 리즈를 적음),https://pianistmagazine.com/news/eric-lu-signs-exclusive-contract-with-warner-classics,high,claude
+에마뉘엘 세이송,1,"LOTTE OST FESTIVAL, 히사이시 조 X 로열 필하모닉 오케스트라 스페셜 투어",에마뉘엘 세이송,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+에핌 브론프만,1,"월드 오케스트라 시리즈, 빈 심포니 오케스트라",예핌 브론프만,soloist,Sony Classical,album,,,,,,1990년대 Sony 전속. 최근 음반은 다른 음반사. 시작일 모름,https://www.qobuz.com/ca-en/interpreter/yefim-bronfman/51208,medium,claude
+엘렌 메르시에,1,"클래시컬 브릿지 국제 음악 페스티벌, 고티에 카퓌송, 엘렌 메르시에, 다니엘 로자코비치, 미하일 플레트네프 & 라흐마니노프 인터네셔널 오케스트라",엘렌 메르시에,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+엘리나 가랑차,1,메트로폴리탄 오페라 오케스트라,엘리나 가랑차,singer,,,,,,,,,,high,claude
+여미혜,1,독일 슈투트가르트 필하모닉 오케스트라 첫 내한공연,여미혜,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+옌후이창,1,"홍콩위크, 홍콩 차이니즈 오케스트라",옌후이창,conductor,,,,,,,,,,high,claude
+오슬로 필하모닉,1,클라우스 메켈레 & 오슬로 필하모닉,오슬로 필하모닉,other,,,,,,,,사람이 아니라 악단 이름,,high,claude
+올렉산드라 진 첸코,1,"금정문화회관 국제교류음악제, 우크라이나 유니온 챔버 오케스트라 초청 음악회 [부산 금정]",올렉산드라 진첸코,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+왕유자,1,안토니오 파파노 & 런던 심포니 오케스트라 [대전],유자 왕,soloist,Deutsche Grammophon,exclusive,200901,,,,,,https://www.deutschegrammophon.com/en/artists/yujawang/biography,high,claude
+왕쯔통,1,제19회 쇼팽 국제 피아노 콩쿠르 위너스 갈라 콘서트 with 바르샤바 필하모닉,왕쯔통,soloist,,unknown,,쇼팽,3,202510,https://en.wikipedia.org/wiki/International_Chopin_Piano_Competition,음반사 확인 못 함,,low,claude
+요한네스 빌드너,1,조수미 & 요한슈트라우스오케스트라 내한공연 [울산],요하네스 빌트너,conductor,,,,,,,,,,high,claude
+원형준,1,하버드 래드클리프 오케스트라 내한공연,원형준,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+월슨 응,1,BAC × 홍콩예술발전국: 윌슨 응과 함께하는 아시안 현대 심포니 오케스트라,윌슨 응,conductor,,,,,,,,,,high,claude
+위안 지에,1,대구콘서트하우스 특별음악회: 광저우 심포니 오케스트라 [대구],위안 지에,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+윌리엄 양,1,제19회 쇼팽 국제 피아노 콩쿠르 위너스 갈라 콘서트 with 바르샤바 필하모닉,윌리엄 양,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+유리 바이셰프,1,모스크바 국립 심포니 오케스트라 내한공연 [평택],유리 바이셰프,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+유카페카 사라스테,1,유카페카 사라스테 & 헬싱키 필하모닉 오케스트라,유카페카 사라스테,conductor,,,,,,,,,,high,claude
+윤태현,1,정명훈 & 도쿄필하모닉 내한공연,윤태현,singer,,,,,,,,성악가로 추정,,medium,claude
+이 장,1,"교향악축제, 중국 국가대극원 오케스트라",이 장,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+이반루딘,1,모스크바 국립 심포니 오케스트라 나눔 초청공연,이반루딘,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+이상미,1,우크라이나 평화기원 체르니우치 챔버 필하모니 오케스트라 초청 콘서트,이상미,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+이윤석,1,"스페니쉬 스트링 오케스트라, 콘체르토 말라가 [수원]",이윤석,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+이지혜,1,정명훈 & 도쿄필하모닉 내한공연,이지혜,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+이찬희,1,마드리드 솔로이스츠 챔버 오케스트라 내한공연,이찬희,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+이판주,1,우크라이나 유니온 챔버 오케스트라 내한공연: 희망의 울림 콘서트 [안동],이판주,unknown,,,,,,,,"'김판주'와 같은 사람으로 추정(같은 악단, 같은 도시)",,low,claude
+이하윤,1,프란츠리스트체임버오케스트라 내한공연,이하윤,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+이홍길,1,우크라이나 유니온 챔버 오케스트라 초청 음악회 [부산],이홍길,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+인종지에,1,"제16회 부산마루국제음악제, 프롬나드콘서트 Ⅱ: 샤먼 필하모닉 오케스트라",인종지에,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+임형록,1,"한.우즈벡 문화교류 시리즈1, 우즈베키스탄 국립 심포니 오케스트라",임형록,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+임형주,1,이태리 만토바 체임버 오케스트라 with 테너 임형주 [서울],임형주,singer,,,,,,,,,,high,claude
+잉키넨 피에타리,1,도이치 방송 오케스트라 with 손열음 내한공연 [광주],피에타리 잉키넨,conductor,,,,,,,,,,high,claude
+자난드레아 노세다,1,"예술의전당 국제음악제, 자난드레아 노세다 & 클라라 주미 강 with 미국 내셔널 유스 오케스트라",자난드레아 노세다,conductor,,,,,,,,,,high,claude
+장윤영,1,마드리드 솔로이스츠 챔버 오케스트라 내한공연,장윤영,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+재커리 윌더,1,"통영국제음악제, 프라이부르크 바로크 오케스트라의 마태수난곡",재커리 와일더,singer,,,,,,,,,,high,claude
+전효원,1,"한.우즈벡 문화교류 시리즈1, 우즈베키스탄 국립 심포니 오케스트라",전효원,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+정동민,1,우즈베키스탄 국립 심포니 오케스트라 초청 오페라 갈라콘서트 [김천],정동민,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+정재훈,1,제2회 비엔나 바로크 오케스트라 내한 공연 [서울],정재훈,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+제임스 에네스,1,드레스덴 필하모닉 & 제임스 에네스 [부천],제임스 에네스,soloist,Sony Classical,album,,,,,,Sony 음반이 있다고 나오나 시기 모름. 주로 Onyx,https://thecanadianencyclopedia.ca/article/james-ehnes-emc,medium,claude
+조나돈 램지,1,시드니 콘서바토리와 서울대학교 음악대학이 함께하는 관악 오케스트라 합동 연주회,조나돈 램지,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+조서연,1,마드리드 솔로이스츠 챔버 오케스트라 내한공연,조서연,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+조성지,1,"월드오케스트라시리즈, 조성진, 사이먼 래틀 & 런던 심포니 오케스트라",조성진,soloist,Deutsche Grammophon,exclusive,201601,쇼팽,1,201510,https://en.wikipedia.org/wiki/International_Chopin_Piano_Competition,'조성지'는 오타로 보임,https://en.wikipedia.org/wiki/Seong-Jin_Cho,high,claude
+조수경,1,"충청남도문화예술회관 신년음악회, 요한슈트라우스 오케스트라 with 조수미 [예산]",조수미,singer,,,,,,,,'조수경'은 오타로 보임(공연 제목은 조수미),,high,claude
+조슈아 와일러스타인,1,"로잔 체임버 오케스트라 with 르노 카퓌송, 한재민 & 이진상 [통영]",조슈아 와일러스타인,other,,,,,,,,로잔 체임버의 역대 지휘자 소개로 보임. 이 공연 출연자가 아님,,medium,claude
+조윤범,1,국립 슬로박 필하모닉 오케스트라 & 선우예권 [인천],조윤범,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+조윤환,1,우크라이나 평화기원 체르니우치 챔버 필하모니 오케스트라 초청 콘서트,조윤환,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+조재혁,1,한국-오스트리아 수교 130주년 기념: 브루크너 오케스트라 린츠 내한공연,조재혁,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+주미 강,1,"월드 오케스트라 시리즈, 마린스키 오케스트라",강주미,soloist,Decca,album,201101,,,,,음반은 냈지만 전속 계약은 확인 못 함. 시작 월 모름(2011년). 최근 음반은 Accentus(메이저 아님),https://en.wikipedia.org/wiki/Clara-Jumi_Kang,medium,claude
+준 메르클,1,"대만 내셔널 심포니 유스 오케스트라 부산 공연: 꿈의 공명, 환상의 랩소디",준 메르클,conductor,,,,,,,,,,high,claude
+지안 왕,1,"교향악축제, 중국 국가대극원 오케스트라",지안 왕,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+차승우,1,마드리드 솔로이스츠 챔버 오케스트라 내한공연,차승우,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+천이웨이,1,"홍콩위크, 홍콩 차이니즈 오케스트라",천이웨이,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+첸 레이스,1,구스타보 두다멜 & LA 필하모닉 오케스트라 Ⅰ,첸 레이스,singer,,,,,,,,,,high,claude
+최나경,1,한오수교130주년기념 비엔나바로크오케스트라 내한공연,최나경,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+최대승,1,"우즈베키스탄 국립 챔버 필하모닉 오케스트라 내한공연, 클래식 & 락 심포니 [대구]",최대승,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+카디차 이만나자로바,1,우즈베키스탄 국립 심포니 오케스트라 초청 오페라 갈라콘서트 [김천],카디차 이만나자로바,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+카리나 카넬라키스,1,런던 필하모닉 [부천],카리나 카넬라키스,other,,,,,,,,런던 필 소개에 나온 지휘자로 보임. 이 공연은 에드워드 가드너 지휘,,medium,claude
+카릴 카라비츠,1,김선욱 & 유럽 챔버 오케스트라 (11.08),키릴 카라비츠,conductor,,,,,,,,,,high,claude
+카말리딘 우린바예프,1,우즈베키스탄 국립 심포니 오케스트라 초청 오페라 갈라콘서트 [김천],카몰리딘 우린바예프,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+카몰리딘 우린바에프,1,우즈베키스탄 국립교향악단 오케스트라 내한공연 [고창],카몰리딘 우린바예프,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+카몰리딘 우린바예프,1,우즈베키스탄 국립교향악단 초청 명품 클래식 열린음악회 [고창],카몰리딘 우린바예프,conductor,,,,,,,,지휘(또는 악장)로 추정,,medium,claude
+카카 솔롬니쉬빌리,1,"월드오케스트라페스티벌, 손민수 & 슬로베니안 필하모닉 [대구]",카키 솔롬니쉬빌리,conductor,,,,,,,,,,high,claude
+카타르지나 치혼,1,베르사유 궁전 왕립 오페라 오케스트라 솔리스트 내한 공연 [안동],카타르지나 치혼,other,,,,,,,,악단 단원으로 추정,,medium,claude
+캐런 카길,1,사이먼 래틀 경 & 바이에른 방송교향악단 (11.13),캐런 카길,singer,,,,,,,,,,high,claude
+케빈 첸,1,제19회 쇼팽 국제 피아노 콩쿠르 위너스 갈라 콘서트 with 바르샤바 필하모닉,케빈 첸,soloist,,unknown,,쇼팽,2,202510,https://en.wikipedia.org/wiki/International_Chopin_Piano_Competition,음반사 확인 못 함,,low,claude
+쿠와하라 시오리,1,제19회 쇼팽 국제 피아노 콩쿠르 위너스 갈라 콘서트 with 바르샤바 필하모닉,쿠와하라 시오리,soloist,,unknown,,,,,,음반사 확인 못 함,,low,claude
+크리스티안 반 혼,1,메트로폴리탄 오페라 오케스트라,크리스티안 반 혼,singer,,,,,,,,,,high,claude
+크리스티안 지메르만,1,에사페카 살로넨 & 뉴욕 필하모닉 with 크리스티안 지메르만 [인천],크리스티안 지메르만,soloist,Deutsche Grammophon,exclusive,197701,쇼팽,1,197510,https://en.wikipedia.org/wiki/International_Chopin_Piano_Competition,시작 월 모름(1977년 첫 음반),https://en.wikipedia.org/wiki/Krystian_Zimerman,high,claude
+크리스티안 짐머만,1,에사페카 살로넨 & 뉴욕 필하모닉 Ⅰ,크리스티안 지메르만,soloist,Deutsche Grammophon,exclusive,197701,쇼팽,1,197510,https://en.wikipedia.org/wiki/International_Chopin_Piano_Competition,시작 월 모름(1977년 첫 음반),https://en.wikipedia.org/wiki/Krystian_Zimerman,high,claude
+크리스티안 차하리아스,1,"로잔 체임버 오케스트라 with 르노 카퓌송, 한재민 & 이진상 [통영]",크리스티안 차하리아스,other,,,,,,,,로잔 체임버의 역대 지휘자 소개로 보임. 이 공연 출연자가 아님,,medium,claude
+키릴 게르스타인,1,클라우스 메켈레 & 로열 콘세르트헤바우 오케스트라 (11.05),키릴 게르스타인,soloist,Deutsche Grammophon,album,202002,,,,,아데스 피아노 협주곡 음반. 주로 myrios,https://www.deutschegrammophon.com/en/catalogue/products/ades-conducts-ades-thomas-ades-11910,high,claude
+토마스 워커,1,"르네 야콥스와 B'Rock 오케스트라, 헨델의 오라토리오: 시간과 깨달음의 승리",토마스 워커,singer,,,,,,,,,,high,claude
+토마스 체트마이어,1,"월드 오케스트라 시리즈, 무직콜레기움 빈터투어",토마스 체헤트마이어,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+토마스 체헤트 마이어,1,"제21회 평창대관령음악제, Concert #7: 프랑스 오베르뉴론알프 국립 오케스트라",토마스 체헤트마이어,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+토머스 워커,1,"통영국제음악제, B'Rock 오케스트라 with 르네 야콥스",토마스 워커,singer,,,,,,,,,,high,claude
+트랜 루벨,1,에스토니안 페스티벌 오케스트라 & 파보 예르비 [수원],트린 루벨,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+트린 루벨,1,파보 예르비 & 에스토니안 페스티벌 오케스트라,트린 루벨,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+파보 에르비,1,파보 예르비 & 에스토니안 페스티벌 오케스트라 [인천],파보 예르비,conductor,,,,,,,,,,high,claude
+파블로 카메세예,1,신년 음악회: 비엔나 바로크 오케스트라 [창원],파블로 카메세예,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+파블로 페란데스,1,"통영국제음악제, 베르비에 페스티벌 체임버 오케스트라 with 파비앵 가벨",파블로 페란데스,soloist,Sony Classical,exclusive,202007,,,,,,https://www.thestrad.com/news/spanish-cellist-pablo-ferrandez-signs-to-sony-classical/10931.article,high,claude
+파비앵 가벨,1,"통영국제음악제, 베르비에 페스티벌 체임버 오케스트라 with 파비앵 가벨",파비앵 가벨,conductor,,,,,,,,,,high,claude
+파비오 루이지,1,로열 콘세르트헤바우 오케스트라,파비오 루이지,conductor,,,,,,,,,,high,claude
+파비오 비온디,1,"월드오케스트라시리즈, 파비오 비온디 & 에우로파 갈란테",파비오 비온디,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+파트리샤 솔로트루코바,1,비엔나 왈츠 오케스트라,파트리샤 솔로트루코바,singer,,,,,,,,성악가로 추정,,medium,claude
+표트르 알렉세비치,1,제19회 쇼팽 국제 피아노 콩쿠르 위너스 갈라 콘서트 with 바르샤바 필하모닉,표트르 알렉세비치,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+프라스코비아 게라시모바,1,모스크바 국립 심포니 오케스트라 내한공연 [평택],프라스코비아 게라시모바,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+프란츠 벨저-뫼스트,1,빈 필하모닉 & 프란츠 벨저-뫼스트 (11.03),프란츠 벨저-뫼스트,conductor,,,,,,,,,,high,claude
+플라카 고란치,1,신년 음악회: 비엔나 바로크 오케스트라 [창원],플라카 고란치,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+피에타리 인키넨,1,도이치 방송 오케스트라 with 손열음 [통영],피에타리 잉키넨,conductor,,,,,,,,,,high,claude
+핀커스 주커만,1,애들레이드 심포니 오케스트라 with 미셸 베로프 [통영],핀커스 주커만,leader,,,,,,,,직접 연주하면서 악단을 이끄는 사람. 협연자로 셀지 정해야 함,,medium,claude
+필리프 자루스키,1,"통영국제음악제, 프라이부르크 바로크 오케스트라의 마태수난곡",필리프 자루스키,singer,,,,,,,,,,high,claude
+필리프 조르당,1,한오수교 130주년 기념 빈 심포니 내한공연 [서울],필리프 조르당,conductor,,,,,,,,,,high,claude
+필리프 헤러베허,1,상젤리제 오케스트라 with 필리프 헤레베허 [통영],필리프 헤레베허,conductor,,,,,,,,,,high,claude
+하바타 디아나,1,우크라이나 평화기원 체르니우치 챔버 필하모니 오케스트라 초청 콘서트,하바타 디아나,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+하토리 모네,1,아시아청년관현악단(AYO) 아시아 투어,하토리 모네,soloist,,unknown,,,,,,악기 협연자로 추정. 음반사 확인 못 함,,low,claude
+한연숙,1,우크라이나 유니온 챔버 오케스트라 초청 공연: 희망의 울림 [울산],한연숙,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+함다모바 사비나,1,우즈베키스탄 국립 심포니 오케스트라 열린클래식 음악회 [김제],함다모바 사비나,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+헤수스 로페스 코보스,1,"로잔 체임버 오케스트라 with 르노 카퓌송, 한재민 & 이진상 [통영]",헤수스 로페스 코보스,other,,,,,,,,로잔 체임버의 역대 지휘자 소개로 보임. 이 공연 출연자가 아님,,medium,claude
+호르세 사데 스카프,1,우즈베키스탄 국립교향악단 초청 명품 클래식 열린음악회 [고창],호르세 사데 스카프,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+황상혁,1,하버드 래드클리프 오케스트라 내한공연,황상혁,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+황수미,1,정명훈 & 도쿄필하모닉 내한공연,황수미,singer,,,,,,,,,,high,claude
+황이준,1,마드리드 솔로이스츠 챔버 오케스트라 내한공연,황이준,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+황자정,1,BAC × 홍콩예술발전국: 윌슨 응과 함께하는 아시안 현대 심포니 오케스트라,황자정,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+후안 카를로 도스 산토스,1,우즈베키스탄 국립 심포니 오케스트라 열린클래식 음악회 [김제],후안 카를로 도스 산토스,unknown,,,,,,,,"누구인지, 역할이 무엇인지 확인 못 함",,low,claude
+히사이시 조,1,"LOTTE OST FESTIVAL, 히사이시 조 X 로열 필하모닉 오케스트라 스페셜 투어",히사이시 조,conductor,,,,,,,,,,high,claude
