@@ -39,7 +39,7 @@
 /* 핵심 숫자 네 개 */
 .facts {
 	display: grid;
-	grid-template-columns: repeat(5, 1fr);
+	grid-template-columns: repeat(3, 1fr);
 	gap: 1.5rem 2rem;
 }
 .fact {
@@ -70,6 +70,11 @@
 .hero .period {
 	margin: 2.5rem 0 0;
 	font-size: 0.85rem;
+}
+
+/* 탭마다 차트 길이가 달라도 화면이 위로 밀리지 않게 최소 높이를 준다 */
+[data-testid="stTabPanel"] {
+	min-height: 80vh;
 }
 
 @media (max-width: 800px) {

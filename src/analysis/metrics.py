@@ -88,6 +88,30 @@ def h2(shows: pd.DataFrame, fx: pd.DataFrame) -> pd.DataFrame:
     reps["real_chg"] = ((reps["top_real"] / g["top_real"].shift() - 1) * 100).round(1)
     return reps.dropna(subset=["fx_chg"])[["orchestra", "year", "fx_chg", "real_chg"]]
 
+def h5(shows: pd.DataFrame) -> pd.DataFrame:
+    """같은 악단의 서울 공연: 협연자 유무(A), 유명도(B)에 따른 실질 최고가 배율"""
+    seoul_shows = shows[(shows["zone"] == "서울") & shows["top_real"].notna()]
+    known_status_shows = seoul_shows[seoul_shows["soloist_status"] != "제외"]
+    known_tier_shows = seoul_shows[seoul_shows["tier"].isin(["1", "2", "0"])]
+    questions = [
+        ("A. 협연자 있음 ÷ 없음", known_status_shows, known_status_shows["soloist_status"] == "있음"),
+        ("B. 1단계 ÷ 나머지 협연자", known_tier_shows, known_tier_shows["tier"] == "1"),
+    ]
+    results = []
+    for question, question_shows, is_first_group in questions:
+        group_name = is_first_group.map({True: "price_a", False: "price_b"}).rename("group")
+        for period, group_columns in [("모든 연도", ["orchestra"]), ("같은 해끼리", ["orchestra", "year"])]:
+            median_prices = question_shows.groupby([*group_columns, group_name])["top_real"].median().unstack()
+            comparison = median_prices.dropna().reset_index()   # 두 그룹이 모두 있는 악단만
+            if period == "모든 연도":
+                comparison["year"] = period   # 여러 해를 합쳐 비교하므로 연도 하나로 적을 수 없다
+            comparison["compare"] = f"{question} ({period})"
+            comparison["ratio"] = comparison["price_a"] / comparison["price_b"]
+            results.append(comparison)
+    return pd.concat(results, ignore_index=True)[["compare", "orchestra", "year", "price_a", "price_b", "ratio"]]
+
+
+
 def h6(shows: pd.DataFrame) -> pd.DataFrame:
     """같은 악단, 같은 해의 지역별 최고가 배율. 같은 해끼리 비교하므로 명목 가격을 쓴다"""
     d = shows.dropna(subset=["top_real"])
