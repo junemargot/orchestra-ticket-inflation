@@ -12,3 +12,5 @@ data/interim/*
 *.duckdb.wal
 docs/pipeline.md
 test.ipynb
+dbt/target
+dbt/logs/
