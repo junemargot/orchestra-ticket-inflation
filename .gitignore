@@ -14,3 +14,4 @@ docs/pipeline.md
 test.ipynb
 dbt/target
 dbt/logs/
+dbt/.user.yml
