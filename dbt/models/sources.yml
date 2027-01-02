@@ -1,0 +1,8 @@
+sources:
+  - name: orchestra
+    database: source_db
+    schema: main
+    tables:
+      - name: orchestra_map
+      - name: performance_override
+      - name: foreign_prices
