@@ -1,0 +1,7 @@
+name: orchestra
+version: "1.0"
+profile: orchestra
+model-paths: ["models"]
+models:
+  orchestra:
+    +materialized: table

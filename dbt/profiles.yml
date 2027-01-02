@@ -1,0 +1,10 @@
+orchestra:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/dbt.duckdb
+      attach:
+        - path: ../data/orchestra.duckdb
+          alias: source_db
+          read_only: true
